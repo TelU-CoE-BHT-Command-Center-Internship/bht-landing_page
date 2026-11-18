@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+public/maplibre/
+
+# agent and skill folders are never pushed
+.claude/
+skills-lock.json
+AGENTS.md
+CLAUDE.md

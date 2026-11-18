@@ -1,0 +1,63 @@
+import { SHOW_FUNDING } from "@configs/site";
+import { Section } from "@/components/blocks/section";
+import { Badge } from "@/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import type { Locale } from "@/i18n/locales";
+import { home, t } from "@/lib/content";
+
+type Source = "research" | "community";
+
+// Cards with a year or status badge, a title and labelled facts (funder, scheme, leader, team, partner).
+export function ProjectsBlock({
+  anchor,
+  locale,
+  source,
+  tone = "plain",
+}: {
+  anchor: string;
+  locale: Locale;
+  source: Source;
+  tone?: "plain" | "muted";
+}) {
+  const data = home[source];
+
+  return (
+    <Section anchor={anchor} title={t(data.heading, locale)} tone={tone}>
+      <div className="grid gap-6 md:grid-cols-2">
+        {data.items.map((project) => (
+          <Card key={project.title.en}>
+            <CardHeader>
+              {project.year ? (
+                <Badge className="w-fit" variant="secondary">
+                  {t(project.year, locale)}
+                </Badge>
+              ) : null}
+              <CardTitle className="leading-snug">
+                {t(project.title, locale)}
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[9rem_1fr]">
+                {project.fields
+                  .filter((field) => SHOW_FUNDING || field.label.en !== "Fund")
+                  .map((field) => (
+                    <div
+                      className="contents"
+                      key={`${field.label.en}-${field.value.en}`}
+                    >
+                      <dt className="font-semibold text-primary">
+                        {t(field.label, locale)}
+                      </dt>
+                      <dd className="text-muted-foreground">
+                        {t(field.value, locale)}
+                      </dd>
+                    </div>
+                  ))}
+              </dl>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </Section>
+  );
+}

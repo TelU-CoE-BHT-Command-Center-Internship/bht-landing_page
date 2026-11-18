@@ -1,0 +1,27 @@
+{
+  "nav": [
+    { "menu": 0, "anchor": "top" },
+    { "menu": 1, "anchor": "about" },
+    { "menu": 2, "anchor": "training" },
+    { "menu": 3, "anchor": "research" },
+    { "menu": 4, "anchor": "community" },
+    { "menu": 5, "anchor": "partner" },
+    { "menu": 6, "anchor": "members" },
+    { "menu": 7, "anchor": "contact" }
+  ],
+  "blocks": [
+    { "type": "hero", "anchor": "top" },
+    { "type": "about", "anchor": "about" },
+    {
+      "type": "gallery",
+      "anchor": "training",
+      "source": "training",
+      "layout": "carousel"
+    },
+    { "type": "projects", "anchor": "research", "source": "research" },
+    { "type": "projects", "anchor": "community", "source": "community" },
+    { "type": "partners", "anchor": "partner" },
+    { "type": "members", "anchor": "members" },
+    { "type": "contact", "anchor": "contact" }
+  ]
+}

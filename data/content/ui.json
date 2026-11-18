@@ -1,0 +1,64 @@
+{
+  "siteName": {
+    "en": "Center of Excellence Biomedical & Healthcare Technology",
+    "id": "Center of Excellence Biomedical & Healthcare Technology"
+  },
+  "skipToContent": {
+    "en": "Skip to main content",
+    "id": "Lewati ke konten utama"
+  },
+  "homeLabel": { "en": "CoE BHT home", "id": "Beranda CoE BHT" },
+  "openMenu": { "en": "Open main menu", "id": "Buka menu utama" },
+  "closeMenu": { "en": "Close main menu", "id": "Tutup menu utama" },
+  "mainNavigation": { "en": "Main navigation", "id": "Navigasi utama" },
+  "languageLabel": { "en": "Choose language", "id": "Pilih bahasa" },
+  "nexusLabel": { "en": "BHT-Nexus", "id": "BHT-Nexus" },
+  "telkomUniversity": { "en": "Telkom University", "id": "Telkom University" },
+  "rights": {
+    "en": "Center of Excellence Biomedical & Healthcare Technology, Telkom University",
+    "id": "Center of Excellence Biomedical & Healthcare Technology, Telkom University"
+  },
+  "posterOpen": { "en": "Open poster", "id": "Buka poster" },
+  "posterClose": { "en": "Close", "id": "Tutup" },
+  "carouselPrevious": { "en": "Previous", "id": "Sebelumnya" },
+  "carouselNext": { "en": "Next", "id": "Berikutnya" },
+  "directions": { "en": "Open in Maps", "id": "Buka di Peta" },
+  "addressLabel": { "en": "Address", "id": "Alamat" },
+  "phoneLabel": { "en": "Phone", "id": "Telepon" },
+  "emailLabel": { "en": "Email", "id": "Email" },
+  "instagramLabel": { "en": "Instagram", "id": "Instagram" },
+  "whatsappLabel": { "en": "WhatsApp", "id": "WhatsApp" },
+  "mapLoading": {
+    "en": "Preparing the interactive map",
+    "id": "Menyiapkan peta interaktif"
+  },
+  "mapError": {
+    "en": "The map could not be loaded",
+    "id": "Peta tidak dapat dimuat"
+  },
+  "mapLabel": {
+    "en": "Map of the CoE BHT location at Telkom University",
+    "id": "Peta lokasi CoE BHT di Telkom University"
+  },
+  "markerLabel": { "en": "CoE BHT location", "id": "Lokasi CoE BHT" },
+  "membersPageDescription": {
+    "en": "The members of the Center of Excellence Biomedical & Healthcare Technology, Telkom University.",
+    "id": "Anggota Center of Excellence Biomedical & Healthcare Technology, Telkom University."
+  },
+  "profileLinks": { "en": "Profiles", "id": "Profil" },
+  "scholar": { "en": "Google Scholar", "id": "Google Scholar" },
+  "sinta": { "en": "SINTA ID", "id": "SINTA ID" },
+  "linkedin": { "en": "LinkedIn", "id": "LinkedIn" },
+  "nexusTitle": {
+    "en": "BHT-Nexus is being restarted",
+    "id": "BHT-Nexus sedang dipersiapkan ulang"
+  },
+  "nexusBody": {
+    "en": "The CoE BHT dashboard, recap and data review platform is not available right now. Contact us for data requests or collaboration.",
+    "id": "Platform dasbor, rekapitulasi, dan peninjauan data CoE BHT belum dapat diakses saat ini. Hubungi kami untuk kebutuhan data atau kolaborasi."
+  },
+  "nexusOpen": { "en": "Open BHT-Nexus", "id": "Buka BHT-Nexus" },
+  "backHome": { "en": "Back to home", "id": "Kembali ke beranda" },
+  "contactUs": { "en": "Contact CoE BHT", "id": "Hubungi CoE BHT" },
+  "notFoundTitle": { "en": "Page not found", "id": "Halaman tidak ditemukan" }
+}

@@ -1,0 +1,601 @@
+{
+  "menu": [
+    {
+      "en": "HOME",
+      "id": "BERANDA"
+    },
+    {
+      "en": "ABOUT",
+      "id": "TENTANG"
+    },
+    {
+      "en": "TRAINING/SEMINAR",
+      "id": "PELATIHAN/SEMINAR"
+    },
+    {
+      "en": "RESEARCH",
+      "id": "RISET"
+    },
+    {
+      "en": "COMMUNITY SERVICE",
+      "id": "PENGABDIAN KEPADA MASYARAKAT"
+    },
+    {
+      "en": "PARTNER",
+      "id": "MITRA"
+    },
+    {
+      "en": "MEMBER",
+      "id": "ANGGOTA"
+    },
+    {
+      "en": "CONTACT",
+      "id": "KONTAK"
+    }
+  ],
+  "hero": {
+    "eyebrow": {
+      "en": "Center of Excellence",
+      "id": "Center of Excellence"
+    },
+    "title": {
+      "en": "BIOMEDICAL & HEALTHCARE TECHNOLOGY",
+      "id": "BIOMEDICAL & HEALTHCARE TECHNOLOGY"
+    },
+    "institution": {
+      "en": "TELKOM UNIVERSITY",
+      "id": "TELKOM UNIVERSITY"
+    },
+    "rotating": [
+      {
+        "en": "Biomedical Engineering",
+        "id": "Teknik Biomedis"
+      },
+      {
+        "en": "Medical Information Systems",
+        "id": "Sistem Informasi Medis"
+      }
+    ],
+    "cta": {
+      "label": {
+        "en": "Learn More",
+        "id": "Pelajari Lebih Lanjut"
+      },
+      "href": "#about"
+    },
+    "image": "hero-bg.png"
+  },
+  "about": {
+    "heading": {
+      "en": "About",
+      "id": "Tentang"
+    },
+    "facts": [
+      {
+        "label": {
+          "en": "Name",
+          "id": "Nama"
+        },
+        "value": {
+          "en": "Biomedical & Healthcare Technology",
+          "id": "Biomedical & Healthcare Technology"
+        }
+      },
+      {
+        "label": {
+          "en": "Profile",
+          "id": "Profil"
+        },
+        "value": {
+          "en": "Center of Excellence (CoE) Telkom University",
+          "id": "Center of Excellence (CoE) Telkom University"
+        }
+      },
+      {
+        "label": {
+          "en": "Head",
+          "id": "Ketua"
+        },
+        "value": {
+          "en": "Ir. Miftadi Sudjai, M,Sc., Ph.D.",
+          "id": "Ir. Miftadi Sudjai, M,Sc., Ph.D."
+        }
+      },
+      {
+        "label": {
+          "en": "Email",
+          "id": "Email"
+        },
+        "value": {
+          "en": "coe.bht@gmail.com",
+          "id": "coe.bht@gmail.com"
+        }
+      },
+      {
+        "label": {
+          "en": "Focus Area",
+          "id": "Bidang Fokus"
+        },
+        "value": {
+          "en": "Digital Health, Social and Wellness",
+          "id": "Kesehatan Digital, Sosial, dan Kesejahteraan"
+        }
+      },
+      {
+        "label": {
+          "en": "Sub Focus Area",
+          "id": "Sub Bidang Fokus"
+        },
+        "value": {
+          "en": "Intelligent Biomedical Engineering,Digital Healthcare System,Psychological Well-being.",
+          "id": "Teknik Biomedis Cerdas, Sistem Layanan Kesehatan Digital, Kesejahteraan Psikologis."
+        }
+      },
+      {
+        "label": {
+          "en": "Expertise",
+          "id": "Keahlian"
+        },
+        "value": {
+          "en": "Biomedical Instrumentations, Innovative therapeutic design, ICT for Healthcare solutions, Techno-economic analysis of healthcare technology, Social engineering for health promotions, Social & psychological wellbeing engineering",
+          "id": "Instrumentasi Biomedis, Desain terapi inovatif, TIK untuk solusi layanan kesehatan, Analisis tekno-ekonomi teknologi kesehatan, Rekayasa sosial untuk promosi kesehatan, Rekayasa kesejahteraan sosial dan psikologis"
+        },
+        "list": [
+          {
+            "en": "Biomedical Instrumentations",
+            "id": "Instrumentasi Biomedis"
+          },
+          {
+            "en": "Innovative therapeutic design",
+            "id": "Desain terapi inovatif"
+          },
+          {
+            "en": "ICT for Healthcare solutions",
+            "id": "TIK untuk solusi layanan kesehatan"
+          },
+          {
+            "en": "Techno-economic analysis of healthcare technology",
+            "id": "Analisis tekno-ekonomi teknologi kesehatan"
+          },
+          {
+            "en": "Social engineering for health promotions",
+            "id": "Rekayasa sosial untuk promosi kesehatan"
+          },
+          {
+            "en": "Social & psychological wellbeing engineering",
+            "id": "Rekayasa kesejahteraan sosial dan psikologis"
+          }
+        ]
+      }
+    ],
+    "paragraphs": [
+      {
+        "en": "The following is information about the Center of Excellence (CoE) Biomedical & Healthcare Technology Telkom University:",
+        "id": "Berikut adalah informasi tentang Center of Excellence (CoE) Biomedical & Healthcare Technology Telkom University:"
+      },
+      {
+        "en": "This CoE will focus on research and innovation in biomedical engineering and healthcare technology, emphasizing the socio-economic and psychological wellbeing of patients or communities.",
+        "id": "CoE ini akan berfokus pada riset dan inovasi di bidang teknik biomedis dan teknologi layanan kesehatan, dengan penekanan pada kesejahteraan sosial-ekonomi dan psikologis pasien atau masyarakat."
+      },
+      {
+        "en": "Basic and applied research, as well as innovations in the field will be carried out collaboratively with various stakeholders in the field of Health such as with the Faculty of Medicine & Health of the National University (Academic); NHS Industry, Hospitals, Clinics etc. (Business); Ministry of Health, (Government); and Medical & Health Professional Associations (Society).",
+        "id": "Riset dasar dan terapan, serta inovasi di bidang ini akan dilaksanakan secara kolaboratif dengan berbagai pemangku kepentingan di bidang kesehatan, seperti Fakultas Kedokteran & Kesehatan Universitas Nasional (Akademik); industri NHS, rumah sakit, klinik, dan lainnya (Bisnis); Kementerian Kesehatan (Pemerintah); serta Asosiasi Profesi Medis & Kesehatan (Masyarakat)."
+      }
+    ]
+  },
+  "training": {
+    "heading": {
+      "en": "TRAINING/SEMINAR",
+      "id": "PELATIHAN/SEMINAR"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Seminar Nasional Biomedical & Healthcare Technology",
+          "id": "Seminar Nasional Biomedical & Healthcare Technology"
+        },
+        "status": {
+          "en": "Closed",
+          "id": "Ditutup"
+        },
+        "poster": "poster-semnas.png"
+      },
+      {
+        "title": {
+          "en": "Basic Training Ultrasonography (USG)",
+          "id": "Pelatihan Dasar Ultrasonografi (USG)"
+        },
+        "status": {
+          "en": "Coming Soon",
+          "id": "Segera Hadir"
+        },
+        "poster": "poster-usg.png"
+      },
+      {
+        "title": {
+          "en": "A Short Course on How to Develop a Telemedicine System",
+          "id": "Kursus Singkat Cara Mengembangkan Sistem Telemedisin"
+        },
+        "status": {
+          "en": "Coming Soon",
+          "id": "Segera Hadir"
+        },
+        "poster": "poster-telemedicine.png"
+      }
+    ]
+  },
+  "research": {
+    "heading": {
+      "en": "RESEARCH",
+      "id": "RISET"
+    },
+    "items": [
+      {
+        "year": {
+          "en": "2nd Yr",
+          "id": "Tahun ke-2"
+        },
+        "title": {
+          "en": "Tide Eye - AI/IoT-powered Airborne System for Monitoring Water Level and Tidal Floods in North Coast of Central Java.",
+          "id": "Tide Eye - Sistem Udara Berbasis AI/IoT untuk Memantau Tinggi Muka Air dan Banjir Rob di Pantai Utara Jawa Tengah."
+        },
+        "fields": [
+          {
+            "label": {
+              "en": "Funder",
+              "id": "Pendana"
+            },
+            "value": {
+              "en": "KONEKSI-DFAT",
+              "id": "KONEKSI-DFAT"
+            }
+          },
+          {
+            "label": {
+              "en": "Skema",
+              "id": "Skema"
+            },
+            "value": {
+              "en": "Indonesia-Australia",
+              "id": "Indonesia-Australia"
+            }
+          },
+          {
+            "label": {
+              "en": "Leader",
+              "id": "Ketua"
+            },
+            "value": {
+              "en": "Assoc.Prof. Le Chung Tran",
+              "id": "Assoc.Prof. Le Chung Tran"
+            }
+          },
+          {
+            "label": {
+              "en": "Co-Leader",
+              "id": "Ko-Ketua"
+            },
+            "value": {
+              "en": "Miftadi S",
+              "id": "Miftadi S"
+            }
+          },
+          {
+            "label": {
+              "en": "Team Member",
+              "id": "Anggota Tim"
+            },
+            "value": {
+              "en": "A. Adya P, Asep Suhendi, & Erna Sri Sugesti",
+              "id": "A. Adya P, Asep Suhendi, & Erna Sri Sugesti"
+            }
+          },
+          {
+            "label": {
+              "en": "Partner",
+              "id": "Mitra"
+            },
+            "value": {
+              "en": "University of Wollongong (UOW) Australia",
+              "id": "University of Wollongong (UOW) Australia"
+            }
+          }
+        ]
+      },
+      {
+        "year": {
+          "en": "1st Yr",
+          "id": "Tahun ke-1"
+        },
+        "title": {
+          "en": "An Innovative System of Fall Risk Mitigation in the Elderly to Improve Their Life Expectancy.",
+          "id": "Sistem Inovatif Mitigasi Risiko Jatuh pada Lansia untuk Meningkatkan Harapan Hidup Mereka."
+        },
+        "fields": [
+          {
+            "label": {
+              "en": "Funder",
+              "id": "Pendana"
+            },
+            "value": {
+              "en": "KONEKSI-Digital T.",
+              "id": "KONEKSI-Digital T."
+            }
+          },
+          {
+            "label": {
+              "en": "Skema",
+              "id": "Skema"
+            },
+            "value": {
+              "en": "Kolaboratif Riset Indonesia-Australia",
+              "id": "Kolaboratif Riset Indonesia-Australia"
+            }
+          },
+          {
+            "label": {
+              "en": "Leader",
+              "id": "Ketua"
+            },
+            "value": {
+              "en": "Husneni Mukhtar",
+              "id": "Husneni Mukhtar"
+            }
+          },
+          {
+            "label": {
+              "en": "Team Member",
+              "id": "Anggota Tim"
+            },
+            "value": {
+              "en": "Willy AC, Wahmisari Priharti, Dien Rahmawati, Suto Setiyadi, Heru Syah Putra, Hesty Susanti, & Than Le Hoang",
+              "id": "Willy AC, Wahmisari Priharti, Dien Rahmawati, Suto Setiyadi, Heru Syah Putra, Hesty Susanti, & Than Le Hoang"
+            }
+          },
+          {
+            "label": {
+              "en": "Co-Leader",
+              "id": "Ko-Ketua"
+            },
+            "value": {
+              "en": "Prof. Son Lam Phung",
+              "id": "Prof. Son Lam Phung"
+            }
+          },
+          {
+            "label": {
+              "en": "Partner",
+              "id": "Mitra"
+            },
+            "value": {
+              "en": "University of Wollongong (UOW) Australia",
+              "id": "University of Wollongong (UOW) Australia"
+            }
+          },
+          {
+            "label": {
+              "en": "Stakeholder",
+              "id": "Pemangku Kepentingan"
+            },
+            "value": {
+              "en": "Dinas Sosial PPGL, F-Keperawatan UNPAD, Rehabilitasi Medik RSHS, IPEGERI",
+              "id": "Dinas Sosial PPGL, F-Keperawatan UNPAD, Rehabilitasi Medik RSHS, IPEGERI"
+            }
+          }
+        ]
+      },
+      {
+        "year": {
+          "en": "1st Yr",
+          "id": "Tahun ke-1"
+        },
+        "title": {
+          "en": "PLAN : Poertable Low-cost AI-guided Tool for Assistive Navigation of Vision-impaired People.",
+          "id": "PLAN : Alat Portabel Berbiaya Rendah Berpemandu AI untuk Navigasi Penyandang Tunanetra."
+        },
+        "fields": [
+          {
+            "label": {
+              "en": "Funder",
+              "id": "Pendana"
+            },
+            "value": {
+              "en": "KONEKSI-Digital T.",
+              "id": "KONEKSI-Digital T."
+            }
+          },
+          {
+            "label": {
+              "en": "Skema",
+              "id": "Skema"
+            },
+            "value": {
+              "en": "Kolaboratif Riset Indonesia-Australia",
+              "id": "Kolaboratif Riset Indonesia-Australia"
+            }
+          },
+          {
+            "label": {
+              "en": "Leader",
+              "id": "Ketua"
+            },
+            "value": {
+              "en": "Prof. Son Lam Phung",
+              "id": "Prof. Son Lam Phung"
+            }
+          },
+          {
+            "label": {
+              "en": "Co-Leader",
+              "id": "Ko-Ketua"
+            },
+            "value": {
+              "en": "Husneni Mukhtar",
+              "id": "Husneni Mukhtar"
+            }
+          },
+          {
+            "label": {
+              "en": "Team Member",
+              "id": "Anggota Tim"
+            },
+            "value": {
+              "en": "Thanh Le Hoang, Willy Anugrah Cahyadi,& Dien Rahmawati",
+              "id": "Thanh Le Hoang, Willy Anugrah Cahyadi,& Dien Rahmawati"
+            }
+          }
+        ]
+      },
+      {
+        "year": {
+          "en": "1st Yr",
+          "id": "Tahun ke-1"
+        },
+        "title": {
+          "en": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-2045",
+          "id": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-2045"
+        },
+        "fields": [
+          {
+            "label": {
+              "en": "Funder",
+              "id": "Pendana"
+            },
+            "value": {
+              "en": "DRTPM.",
+              "id": "DRTPM."
+            }
+          },
+          {
+            "label": {
+              "en": "Skema",
+              "id": "Skema"
+            },
+            "value": {
+              "en": "Fundamental",
+              "id": "Fundamental"
+            }
+          },
+          {
+            "label": {
+              "en": "Leader",
+              "id": "Ketua"
+            },
+            "value": {
+              "en": "Willy Anugrah Cahyadi",
+              "id": "Willy Anugrah Cahyadi"
+            }
+          },
+          {
+            "label": {
+              "en": "Team Member",
+              "id": "Anggota Tim"
+            },
+            "value": {
+              "en": "Husneni Mukhtar, Dita Puspitasari, & Suto Setiyadi",
+              "id": "Husneni Mukhtar, Dita Puspitasari, & Suto Setiyadi"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "community": {
+    "heading": {
+      "en": "COMMUNITY SERVICE",
+      "id": "PENGABDIAN KEPADA MASYARAKAT"
+    },
+    "items": [
+      {
+        "year": null,
+        "title": {
+          "en": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung.",
+          "id": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung."
+        },
+        "fields": [
+          {
+            "label": {
+              "en": "Funder",
+              "id": "Pendana"
+            },
+            "value": {
+              "en": "Telkom University",
+              "id": "Telkom University"
+            }
+          },
+          {
+            "label": {
+              "en": "Year",
+              "id": "Tahun"
+            },
+            "value": {
+              "en": "2023",
+              "id": "2023"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "partners": {
+    "heading": {
+      "en": "PARTNER",
+      "id": "MITRA"
+    },
+    "domestic": {
+      "en": "Domestic Partner",
+      "id": "Mitra Dalam Negeri"
+    },
+    "international": {
+      "en": "International Partner",
+      "id": "Mitra Internasional"
+    }
+  },
+  "contact": {
+    "heading": {
+      "en": "Contact",
+      "id": "Kontak"
+    },
+    "moreInfoTitle": {
+      "en": "More Information",
+      "id": "Informasi Lebih Lanjut"
+    },
+    "intro": {
+      "en": "Please visit our IG account for more information about us, or contact our representative via the phone and email below:",
+      "id": "Kunjungi akun Instagram kami untuk informasi lebih lanjut tentang kami, atau hubungi perwakilan kami melalui telepon dan email di bawah ini:"
+    },
+    "address": {
+      "en": "Jl. Telekomunikasi. 1, Terusan Buahbatu - Bojongsoang, Telkom University, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa Barat 40257",
+      "id": "Jl. Telekomunikasi. 1, Terusan Buahbatu - Bojongsoang, Telkom University, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa Barat 40257"
+    },
+    "phone": "0822-9597-7713",
+    "emails": [
+      "coe.bht@gmail.com",
+      "coe.bht@telkomuniversity.ac.id"
+    ],
+    "instagram": "https://www.instagram.com/coe.bht/",
+    "whatsapp": "https://wa.me/6282295977713",
+    "name": {
+      "en": "Center of Excellence Biomedical & Healthcare Technology",
+      "id": "Center of Excellence Biomedical & Healthcare Technology"
+    }
+  },
+  "labels": {
+    "members": {
+      "en": "Member",
+      "id": "Anggota"
+    },
+    "noImage": {
+      "en": "No photo",
+      "id": "Tidak ada foto"
+    },
+    "viewProfile": {
+      "en": "View profile",
+      "id": "Lihat profil"
+    },
+    "back": {
+      "en": "Back to members",
+      "id": "Kembali ke anggota"
+    }
+  }
+}

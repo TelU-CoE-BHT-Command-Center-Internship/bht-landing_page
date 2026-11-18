@@ -1,0 +1,206 @@
+{
+  "heading": {
+    "en": "Member",
+    "id": "Anggota"
+  },
+  "columns": {
+    "no": {
+      "en": "No",
+      "id": "No"
+    },
+    "name": {
+      "en": "Name",
+      "id": "Nama"
+    },
+    "competence": {
+      "en": "Mapping Competance",
+      "id": "Pemetaan Kompetensi"
+    },
+    "major": {
+      "en": "Major",
+      "id": "Jurusan"
+    }
+  },
+  "rows": [
+    {
+      "no": "1",
+      "name": {
+        "en": "Ir. Miftadi Sudjai, M,Sc., Ph.D.",
+        "id": "Ir. Miftadi Sudjai, M,Sc., Ph.D."
+      },
+      "competence": {
+        "en": "Wireless Communication Networks, Telemedicine Networks & Healthcare Apps, & Techno-economic Analysis & Regulation of HealthTech",
+        "id": "Jaringan Komunikasi Nirkabel, Jaringan Telemedisin & Aplikasi Layanan Kesehatan, serta Analisis Tekno-ekonomi & Regulasi Teknologi Kesehatan"
+      },
+      "major": {
+        "en": "Telecomunication",
+        "id": "Teknik Telekomunikasi"
+      },
+      "slug": null,
+      "portrait": null,
+      "brokenLink": null
+    },
+    {
+      "no": "2",
+      "name": {
+        "en": "Prof. Dr. Achmad Rizal",
+        "id": "Prof. Dr. Achmad Rizal"
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Biomedical Signal Processing",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Pengolahan Sinyal Biomedis"
+      },
+      "major": {
+        "en": "Electrical Engineering",
+        "id": "Teknik Elektro"
+      },
+      "slug": null,
+      "portrait": null,
+      "brokenLink": null
+    },
+    {
+      "no": "3",
+      "name": {
+        "en": "Dr. Eng. Willy Anugrah C., S.T., M.T.",
+        "id": "Dr. Eng. Willy Anugrah C., S.T., M.T."
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Social and Psychological Wellbeing of Ageing society and Disability",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Kesejahteraan Sosial dan Psikologis Masyarakat Lanjut Usia dan Penyandang Disabilitas"
+      },
+      "major": {
+        "en": "Electrical Engineering",
+        "id": "Teknik Elektro"
+      },
+      "slug": "wac",
+      "portrait": "wac.jpg",
+      "brokenLink": null
+    },
+    {
+      "no": "4",
+      "name": {
+        "en": "Husneni Mukhtar, S.Si., M.T., Ph.D.",
+        "id": "Husneni Mukhtar, S.Si., M.T., Ph.D."
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Social and Psychological Wellbeing of Ageing society and Disability",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Kesejahteraan Sosial dan Psikologis Masyarakat Lanjut Usia dan Penyandang Disabilitas"
+      },
+      "major": {
+        "en": "Electrical Engineering",
+        "id": "Teknik Elektro"
+      },
+      "slug": "mkh",
+      "portrait": "mkh.jpeg",
+      "brokenLink": null
+    },
+    {
+      "no": "5",
+      "name": {
+        "en": "Dr. Hesty Susanti, S.T., M.T.",
+        "id": "Dr. Hesty Susanti, S.T., M.T."
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
+      },
+      "major": {
+        "en": "Biomedical Engineering",
+        "id": "Teknik Biomedis"
+      },
+      "slug": "hts",
+      "portrait": "hts.jpg",
+      "brokenLink": null
+    },
+    {
+      "no": "6",
+      "name": {
+        "en": "Dita Puspitasari, S.T., B.Sc., M.T.",
+        "id": "Dita Puspitasari, S.T., B.Sc., M.T."
+      },
+      "competence": {
+        "en": "Medical Rehabilitation Engineering & Ultrasound Diagnostics.",
+        "id": "Teknik Rehabilitasi Medis & Diagnostik Ultrasonografi."
+      },
+      "major": {
+        "en": "Biomedical Engineering",
+        "id": "Teknik Biomedis"
+      },
+      "slug": null,
+      "portrait": null,
+      "brokenLink": "dus.html"
+    },
+    {
+      "no": "7",
+      "name": {
+        "en": "Suto Setiyadi, S.T.,M.T.",
+        "id": "Suto Setiyadi, S.T.,M.T."
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
+      },
+      "major": {
+        "en": "Electrical Engineering",
+        "id": "Teknik Elektro"
+      },
+      "slug": "sod",
+      "portrait": "sod.png",
+      "brokenLink": null
+    },
+    {
+      "no": "7",
+      "name": {
+        "en": "dr. FENTY ALIA, M.Kes.A3M.",
+        "id": "dr. FENTY ALIA, M.Kes.A3M."
+      },
+      "competence": {
+        "en": "National Medicinal Resources (Bio-diversity) Database, National Anthropometry & Genetic Database, and Social & Psychological Wellbeing of Ageing society and Disability",
+        "id": "Basis Data Sumber Daya Obat Nasional (Keanekaragaman Hayati), Basis Data Antropometri & Genetik Nasional, serta Kesejahteraan Sosial dan Psikologis Masyarakat Lanjut Usia dan Penyandang Disabilitas"
+      },
+      "major": {
+        "en": "Biomedical Engineering",
+        "id": "Teknik Biomedis"
+      },
+      "slug": null,
+      "portrait": null,
+      "brokenLink": "fea.html"
+    },
+    {
+      "no": "8",
+      "name": {
+        "en": "Dien Rahmawati, S.Si., M.T.",
+        "id": "Dien Rahmawati, S.Si., M.T."
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
+      },
+      "major": {
+        "en": "Electrical Engineering",
+        "id": "Teknik Elektro"
+      },
+      "slug": "ien",
+      "portrait": "ien.jpg",
+      "brokenLink": null
+    },
+    {
+      "no": "9",
+      "name": {
+        "en": "Wahmisari Priharti, M.Sc., Ph.D.",
+        "id": "Wahmisari Priharti, M.Sc., Ph.D."
+      },
+      "competence": {
+        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
+      },
+      "major": {
+        "en": "Electrical Engineering",
+        "id": "Teknik Elektro"
+      },
+      "slug": "whm",
+      "portrait": "whm.jpg",
+      "brokenLink": null
+    }
+  ]
+}

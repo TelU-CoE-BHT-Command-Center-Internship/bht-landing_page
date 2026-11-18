@@ -1,0 +1,1632 @@
+{
+  "wac": {
+    "name": {
+      "en": "Dr.Eng. Willy Anugrah Cahyadi, S.T., M.T.",
+      "id": "Dr.Eng. Willy Anugrah Cahyadi, S.T., M.T."
+    },
+    "roles": [
+      {
+        "en": "Lecturer",
+        "id": "Dosen"
+      },
+      {
+        "en": "Telkom University",
+        "id": "Telkom University"
+      }
+    ],
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=9gXICtwAAAAJ&amp;hl=id",
+      "sinta": "https://sinta.kemdikbud.go.id/authors/profile/6703963",
+      "linkedin": "https://www.linkedin.com/in/willyac/?originalSubdomain=id"
+    },
+    "tables": [
+      {
+        "title": {
+          "en": "Educational Background",
+          "id": "Latar Belakang Pendidikan"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Level",
+              "id": "Jenjang"
+            },
+            {
+              "en": "Major",
+              "id": "Jurusan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "S1",
+              "id": "S1"
+            },
+            {
+              "en": "Electronics, Electrical Engineering, Institut Teknologi Bandung",
+              "id": "Elektronika, Teknik Elektro, Institut Teknologi Bandung"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S2",
+              "id": "S2"
+            },
+            {
+              "en": "Microelectronics, Electrical Engineering, Institut Teknologi Bandung",
+              "id": "Mikroelektronika, Teknik Elektro, Institut Teknologi Bandung"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S3",
+              "id": "S3"
+            },
+            {
+              "en": "Information and Communications Engineering; Pukyong National University, Korea",
+              "id": "Teknik Informasi dan Komunikasi; Pukyong National University, Korea"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Career Track",
+          "id": "Rekam Jejak Karier"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Period",
+              "id": "Periode"
+            },
+            {
+              "en": "Description",
+              "id": "Keterangan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "2024-Now",
+              "id": "2024-Sekarang"
+            },
+            {
+              "en": "Head of Curriculum Formation Team in School of Electrical Engineering",
+              "id": "Ketua Tim Penyusunan Kurikulum di Sekolah Teknik Elektro"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "2020-Now",
+              "id": "2020-Sekarang"
+            },
+            {
+              "en": "Head of Electronics Devices and Embedded System Laboratory",
+              "id": "Kepala Laboratorium Perangkat Elektronika dan Sistem Embedded"
+            }
+          ],
+          [
+            {
+              "en": "3",
+              "id": "3"
+            },
+            {
+              "en": "2019-Now",
+              "id": "2019-Sekarang"
+            },
+            {
+              "en": "Lecturer in Department of Electrical Engineering",
+              "id": "Dosen di Departemen Teknik Elektro"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Research & Publication",
+          "id": "Riset & Publikasi"
+        },
+        "rows": [
+          [
+            {
+              "en": "Yrs.",
+              "id": "Tahun"
+            },
+            {
+              "en": "2022-2028",
+              "id": "2022-2028"
+            },
+            {
+              "en": "2020-2027",
+              "id": "2020-2027"
+            },
+            {
+              "en": "2020-2028",
+              "id": "2020-2028"
+            },
+            {
+              "en": "2022-2029",
+              "id": "2022-2029"
+            }
+          ],
+          [
+            {
+              "en": "No./Themes",
+              "id": "No./Tema"
+            },
+            {
+              "en": "ULTRASOUND BASED-MEASUREMENT",
+              "id": "PENGUKURAN BERBASIS ULTRASONOGRAFI"
+            },
+            {
+              "en": "HEALTH DIAGNOSTICS DEVICES",
+              "id": "PERANGKAT DIAGNOSTIK KESEHATAN"
+            },
+            {
+              "en": "IN/OUT-BUILDING INTEGRATED HEALTH MONITORING SYSTEM",
+              "id": "SISTEM PEMANTAUAN KESEHATAN TERPADU DALAM/LUAR RUANGAN"
+            },
+            {
+              "en": "HEALTH AIDS",
+              "id": "ALAT BANTU KESEHATAN"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "TELE-USG",
+              "id": "TELE-USG"
+            },
+            {
+              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "id": "Tumbuh Kembang Balita & Deteksi Stunting"
+            },
+            {
+              "en": "Elderly Mitigation And Fall Prevention System",
+              "id": "Sistem Mitigasi dan Pencegahan Jatuh pada Lansia"
+            },
+            {
+              "en": "In Home Patient Bed With Auxiliary Modes",
+              "id": "Tempat Tidur Pasien di Rumah dengan Mode Tambahan"
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-5, ITB Collab.",
+              "id": "Tingkat Kesiapan Teknologi 5, Kolaborasi ITB"
+            },
+            {
+              "en": "Industrial License, Technology Readiness Level-7",
+              "id": "Lisensi Industri, Tingkat Kesiapan Teknologi 7"
+            },
+            {
+              "en": "Technology Readiness Level-6, License",
+              "id": "Tingkat Kesiapan Teknologi 6, Lisensi"
+            },
+            {
+              "en": "Technology Readiness Level-5",
+              "id": "Tingkat Kesiapan Teknologi 5"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Wearable 5 Human Vital Signs",
+              "id": "Wearable 5 Tanda Vital Manusia"
+            },
+            {
+              "en": "Safe-Human Model for Leakage Gas",
+              "id": "Model Manusia Aman untuk Kebocoran Gas"
+            },
+            {
+              "en": "Vein Scanner",
+              "id": "Pemindai Vena"
+            }
+          ],
+          [
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Granted Patent, Technology Readiness Level-6",
+              "id": "Paten Diberikan, Tingkat Kesiapan Teknologi 6"
+            },
+            {
+              "en": "Technology Readiness Level-3, International Collab.",
+              "id": "Tingkat Kesiapan Teknologi 3, Kolaborasi Internasional"
+            },
+            {
+              "en": "Technology Readiness Level-4",
+              "id": "Tingkat Kesiapan Teknologi 4"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "mkh": {
+    "name": {
+      "en": "Husneni Mukhtar, S.Si., M.T., Ph.D.",
+      "id": "Husneni Mukhtar, S.Si., M.T., Ph.D."
+    },
+    "roles": [
+      {
+        "en": "Lecturer",
+        "id": "Dosen"
+      },
+      {
+        "en": "Telkom University",
+        "id": "Telkom University"
+      }
+    ],
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=mOHTk84AAAAJ&amp;hl=id",
+      "sinta": "https://sinta.kemdikbud.go.id/authors/profile/6662847",
+      "linkedin": "https://www.linkedin.com/in/husneni-mukhtar-60a07144/?originalSubdomain=id"
+    },
+    "tables": [
+      {
+        "title": {
+          "en": "Educational Background",
+          "id": "Latar Belakang Pendidikan"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Level",
+              "id": "Jenjang"
+            },
+            {
+              "en": "Major",
+              "id": "Jurusan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "S1",
+              "id": "S1"
+            },
+            {
+              "en": "Physics - Instrumentation & Electronics, Universitas Padjajaran",
+              "id": "Fisika - Instrumentasi & Elektronika, Universitas Padjajaran"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S2",
+              "id": "S2"
+            },
+            {
+              "en": "Instrumentation & Control, Institut Teknologi Bandung",
+              "id": "Instrumentasi & Kontrol, Institut Teknologi Bandung"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S3",
+              "id": "S3"
+            },
+            {
+              "en": "Electronics, Microelectronics, and Photonics; Université de Strasbourg, France",
+              "id": "Elektronika, Mikroelektronika, dan Fotonika; Université de Strasbourg, Prancis"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Career Track",
+          "id": "Rekam Jejak Karier"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Period",
+              "id": "Periode"
+            },
+            {
+              "en": "Description",
+              "id": "Keterangan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "2023-Now",
+              "id": "2023-Sekarang"
+            },
+            {
+              "en": "Head of Electrical Engineering Study Program",
+              "id": "Kepala Program Studi Teknik Elektro"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "2023-Now",
+              "id": "2023-Sekarang"
+            },
+            {
+              "en": "LPDP (Indonesia Endowment Fund for Education Agency) Schoolarship Interviewer",
+              "id": "Pewawancara Beasiswa LPDP (Lembaga Pengelola Dana Pendidikan)"
+            }
+          ],
+          [
+            {
+              "en": "3",
+              "id": "3"
+            },
+            {
+              "en": "2020-2023",
+              "id": "2020-2023"
+            },
+            {
+              "en": "Head of Secretariat Affairs School of Electrical Engineering",
+              "id": "Kepala Urusan Sekretariat Sekolah Teknik Elektro"
+            }
+          ],
+          [
+            {
+              "en": "4",
+              "id": "4"
+            },
+            {
+              "en": "2019-2023",
+              "id": "2019-2023"
+            },
+            {
+              "en": "Head of Advanced Electrical Engineering Laboratory",
+              "id": "Kepala Laboratorium Teknik Elektro Lanjut"
+            }
+          ],
+          [
+            {
+              "en": "5",
+              "id": "5"
+            },
+            {
+              "en": "2019-2020",
+              "id": "2019-2020"
+            },
+            {
+              "en": "Secretary of Control, Electronics, & Intelligent System (CEIS) Research Division",
+              "id": "Sekretaris Divisi Riset Control, Electronics, & Intelligent System (CEIS)"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Research & Publication",
+          "id": "Riset & Publikasi"
+        },
+        "rows": [
+          [
+            {
+              "en": "Yrs.",
+              "id": "Tahun"
+            },
+            {
+              "en": "2020-2027",
+              "id": "2020-2027"
+            },
+            {
+              "en": "2020-2028",
+              "id": "2020-2028"
+            },
+            {
+              "en": "2022-2029",
+              "id": "2022-2029"
+            },
+            {
+              "en": "2022-2028",
+              "id": "2022-2028"
+            }
+          ],
+          [
+            {
+              "en": "No./Themes",
+              "id": "No./Tema"
+            },
+            {
+              "en": "HEALTH DIAGNOSTICS DEVICES",
+              "id": "PERANGKAT DIAGNOSTIK KESEHATAN"
+            },
+            {
+              "en": "IN/OUT-BUILDING INTEGRATED HEALTH MONITORING SYSTEM",
+              "id": "SISTEM PEMANTAUAN KESEHATAN TERPADU DALAM/LUAR RUANGAN"
+            },
+            {
+              "en": "HEALTH AIDS",
+              "id": "ALAT BANTU KESEHATAN"
+            },
+            {
+              "en": "Based-Measurement",
+              "id": "Berbasis Pengukuran"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "id": "Tumbuh Kembang Balita & Deteksi Stunting"
+            },
+            {
+              "en": "Elderly Mitigation And Fall Prevention System",
+              "id": "Sistem Mitigasi dan Pencegahan Jatuh pada Lansia"
+            },
+            {
+              "en": "In Home Patient Bed With Auxiliary Modes",
+              "id": "Tempat Tidur Pasien di Rumah dengan Mode Tambahan"
+            },
+            {
+              "en": "Bone Density Measurement",
+              "id": "Pengukuran Kepadatan Tulang"
+            }
+          ],
+          [
+            {
+              "en": "Industrial License, Technology Readiness Level-7",
+              "id": "Lisensi Industri, Tingkat Kesiapan Teknologi 7"
+            },
+            {
+              "en": "Technology Readiness Level-6, License",
+              "id": "Tingkat Kesiapan Teknologi 6, Lisensi"
+            },
+            {
+              "en": "Technology Readiness Level-5",
+              "id": "Tingkat Kesiapan Teknologi 5"
+            },
+            {
+              "en": "Technology Readiness Level-3",
+              "id": "Tingkat Kesiapan Teknologi 3"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "Wearable 5 Human Vital Signs",
+              "id": "Wearable 5 Tanda Vital Manusia"
+            },
+            {
+              "en": "Safe-Human Model for Leakage Gas",
+              "id": "Model Manusia Aman untuk Kebocoran Gas"
+            },
+            {
+              "en": "Pressure Ulcer Healing Therapy",
+              "id": "Terapi Penyembuhan Luka Tekan"
+            }
+          ],
+          [
+            {
+              "en": "Granted Patent, Technology Readiness Level-6",
+              "id": "Paten Diberikan, Tingkat Kesiapan Teknologi 6"
+            },
+            {
+              "en": "Technology Readiness Level-3, International Collab.",
+              "id": "Tingkat Kesiapan Teknologi 3, Kolaborasi Internasional"
+            },
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "3",
+              "id": "3"
+            },
+            {
+              "en": "Glucose Prediction",
+              "id": "Prediksi Glukosa"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Vein Scanner",
+              "id": "Pemindai Vena"
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Technology Readiness Level-4",
+              "id": "Tingkat Kesiapan Teknologi 4"
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "4",
+              "id": "4"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Medicine Box",
+              "id": "Kotak Obat"
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Technology Readiness Level-4",
+              "id": "Tingkat Kesiapan Teknologi 4"
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "hts": {
+    "name": {
+      "en": "Dr. Hesty Susanti, S.T., M.T.",
+      "id": "Dr. Hesty Susanti, S.T., M.T."
+    },
+    "roles": [
+      {
+        "en": "Lecturer",
+        "id": "Dosen"
+      },
+      {
+        "en": "Telkom University",
+        "id": "Telkom University"
+      }
+    ],
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=50-QZvoAAAAJ&amp;hl=id",
+      "sinta": "https://sinta.kemdikbud.go.id/authors/profile/6774098",
+      "linkedin": "https://www.linkedin.com/in/hestysusanti/?originalSubdomain=id"
+    },
+    "tables": [
+      {
+        "title": {
+          "en": "Educational Background",
+          "id": "Latar Belakang Pendidikan"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Level",
+              "id": "Jenjang"
+            },
+            {
+              "en": "Major",
+              "id": "Jurusan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "S1",
+              "id": "S1"
+            },
+            {
+              "en": "Engineering Physics, Institut Teknologi Bandung",
+              "id": "Fisika Teknik, Institut Teknologi Bandung"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S2",
+              "id": "S2"
+            },
+            {
+              "en": "Instrumentation & Control, Institut Teknologi Bandung",
+              "id": "Instrumentasi & Kontrol, Institut Teknologi Bandung"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S3",
+              "id": "S3"
+            },
+            {
+              "en": "Engineering Physics, Institut Teknologi Bandung",
+              "id": "Fisika Teknik, Institut Teknologi Bandung"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Career Track",
+          "id": "Rekam Jejak Karier"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Period",
+              "id": "Periode"
+            },
+            {
+              "en": "Description",
+              "id": "Keterangan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "2024-Now",
+              "id": "2024-Sekarang"
+            },
+            {
+              "en": "Head of Biomedical Instrumentation and Intelligent Biomedical Systems Laboratory",
+              "id": "Kepala Laboratorium Instrumentasi Biomedis dan Sistem Biomedis Cerdas"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Research & Publication",
+          "id": "Riset & Publikasi"
+        },
+        "rows": [
+          [
+            {
+              "en": "Yrs.",
+              "id": "Tahun"
+            },
+            {
+              "en": "2022-2028",
+              "id": "2022-2028"
+            },
+            {
+              "en": "2020-2027",
+              "id": "2020-2027"
+            },
+            {
+              "en": "2022-2029",
+              "id": "2022-2029"
+            }
+          ],
+          [
+            {
+              "en": "No./Themes",
+              "id": "No./Tema"
+            },
+            {
+              "en": "ULTRASOUND BASED-MEASUREMENT",
+              "id": "PENGUKURAN BERBASIS ULTRASONOGRAFI"
+            },
+            {
+              "en": "HEALTH DIAGNOSTICS DEVICES",
+              "id": "PERANGKAT DIAGNOSTIK KESEHATAN"
+            },
+            {
+              "en": "HEALTH AIDS",
+              "id": "ALAT BANTU KESEHATAN"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "Bone Density Measurement",
+              "id": "Pengukuran Kepadatan Tulang"
+            },
+            {
+              "en": "Glucose Prediction",
+              "id": "Prediksi Glukosa"
+            },
+            {
+              "en": "Medicine Box",
+              "id": "Kotak Obat"
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-3",
+              "id": "Tingkat Kesiapan Teknologi 3"
+            },
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            },
+            {
+              "en": "Technology Readiness Level-4",
+              "id": "Tingkat Kesiapan Teknologi 4"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "TELE-USG",
+              "id": "TELE-USG"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-5, ITB Collab.",
+              "id": "Tingkat Kesiapan Teknologi 5, Kolaborasi ITB"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "3",
+              "id": "3"
+            },
+            {
+              "en": "Penusukan Jarum Dengan Bantuan USG",
+              "id": "Penusukan Jarum Dengan Bantuan USG"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-3",
+              "id": "Tingkat Kesiapan Teknologi 3"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "sod": {
+    "name": {
+      "en": "Suto Setiyadi, S.T., M.T.",
+      "id": "Suto Setiyadi, S.T., M.T."
+    },
+    "roles": [
+      {
+        "en": "Lecturer",
+        "id": "Dosen"
+      },
+      {
+        "en": "Telkom University",
+        "id": "Telkom University"
+      }
+    ],
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=bMIp0uQAAAAJ&amp;hl=id",
+      "sinta": "https://sinta.kemdikbud.go.id/authors/profile/6878791",
+      "linkedin": "https://www.linkedin.com/in/suto-setiyadi-2a7336188/?originalSubdomain=id"
+    },
+    "tables": [
+      {
+        "title": {
+          "en": "Educational Background",
+          "id": "Latar Belakang Pendidikan"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Level",
+              "id": "Jenjang"
+            },
+            {
+              "en": "Major",
+              "id": "Jurusan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "S1",
+              "id": "S1"
+            },
+            {
+              "en": "Electrical Engineering, Telkom University",
+              "id": "Teknik Elektro, Telkom University"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S2",
+              "id": "S2"
+            },
+            {
+              "en": "Electrical Engineering, Telkom University",
+              "id": "Teknik Elektro, Telkom University"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Career Track",
+          "id": "Rekam Jejak Karier"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Period",
+              "id": "Periode"
+            },
+            {
+              "en": "Description",
+              "id": "Keterangan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "2024-Now",
+              "id": "2024-Sekarang"
+            },
+            {
+              "en": "PIC Microprocessor & Interface Laboratory",
+              "id": "PIC Laboratorium Mikroprosesor & Antarmuka"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "2024-Now",
+              "id": "2024-Sekarang"
+            },
+            {
+              "en": "Lecturer in Department of Electrical Engineering",
+              "id": "Dosen di Departemen Teknik Elektro"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Research & Publication",
+          "id": "Riset & Publikasi"
+        },
+        "rows": [
+          [
+            {
+              "en": "Yrs.",
+              "id": "Tahun"
+            },
+            {
+              "en": "2022-2028",
+              "id": "2022-2028"
+            },
+            {
+              "en": "2020-2027",
+              "id": "2020-2027"
+            },
+            {
+              "en": "2020-2028",
+              "id": "2020-2028"
+            },
+            {
+              "en": "2022-2029",
+              "id": "2022-2029"
+            }
+          ],
+          [
+            {
+              "en": "No./Themes",
+              "id": "No./Tema"
+            },
+            {
+              "en": "ULTRASOUND BASED-MEASUREMENT",
+              "id": "PENGUKURAN BERBASIS ULTRASONOGRAFI"
+            },
+            {
+              "en": "HEALTH DIAGNOSTICS DEVICES",
+              "id": "PERANGKAT DIAGNOSTIK KESEHATAN"
+            },
+            {
+              "en": "IN/OUT-BUILDING INTEGRATED HEALTH MONITORING SYSTEM",
+              "id": "SISTEM PEMANTAUAN KESEHATAN TERPADU DALAM/LUAR RUANGAN"
+            },
+            {
+              "en": "HEALTH AIDS",
+              "id": "ALAT BANTU KESEHATAN"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "id": "Tumbuh Kembang Balita & Deteksi Stunting"
+            },
+            {
+              "en": "Elderly Mitigation And Fall Prevention System",
+              "id": "Sistem Mitigasi dan Pencegahan Jatuh pada Lansia"
+            },
+            {
+              "en": "In Home Patient Bed With Auxiliary Modes",
+              "id": "Tempat Tidur Pasien di Rumah dengan Mode Tambahan"
+            }
+          ],
+          [
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Industrial License, Technology Readiness Level-7",
+              "id": "Lisensi Industri, Tingkat Kesiapan Teknologi 7"
+            },
+            {
+              "en": "Technology Readiness Level-6, License",
+              "id": "Tingkat Kesiapan Teknologi 6, Lisensi"
+            },
+            {
+              "en": "Technology Readiness Level-5",
+              "id": "Tingkat Kesiapan Teknologi 5"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "TELE-USG",
+              "id": "TELE-USG"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Safe-Human Model for Leakage Gas",
+              "id": "Model Manusia Aman untuk Kebocoran Gas"
+            },
+            {
+              "en": "Pressure Ulcer Healing Therapy",
+              "id": "Terapi Penyembuhan Luka Tekan"
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-5, ITB Collab.",
+              "id": "Tingkat Kesiapan Teknologi 5, Kolaborasi ITB"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Technology Readiness Level-3, International Collab.",
+              "id": "Tingkat Kesiapan Teknologi 3, Kolaborasi Internasional"
+            },
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "ien": {
+    "name": {
+      "en": "Dien Rahmawati, S.Si., M.T.",
+      "id": "Dien Rahmawati, S.Si., M.T."
+    },
+    "roles": [
+      {
+        "en": "Lecturer",
+        "id": "Dosen"
+      },
+      {
+        "en": "Telkom University",
+        "id": "Telkom University"
+      }
+    ],
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=ZtsLwmcAAAAJ&amp;hl=id",
+      "sinta": "https://sinta.kemdikbud.go.id/authors/profile/6678718",
+      "linkedin": "https://www.linkedin.com/in/dien-rahmawati/"
+    },
+    "tables": [
+      {
+        "title": {
+          "en": "Educational Background",
+          "id": "Latar Belakang Pendidikan"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Level",
+              "id": "Jenjang"
+            },
+            {
+              "en": "Major",
+              "id": "Jurusan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "S1",
+              "id": "S1"
+            },
+            {
+              "en": "Electronics and Instrumentation, Universitas Gadjah Mada",
+              "id": "Elektronika dan Instrumentasi, Universitas Gadjah Mada"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S2",
+              "id": "S2"
+            },
+            {
+              "en": "Electrical Engineering, Institut Teknologi Bandung",
+              "id": "Teknik Elektro, Institut Teknologi Bandung"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Career Track",
+          "id": "Rekam Jejak Karier"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Period",
+              "id": "Periode"
+            },
+            {
+              "en": "Description",
+              "id": "Keterangan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "2018-Now",
+              "id": "2018-Sekarang"
+            },
+            {
+              "en": "Lecturer of Electrical Engineering Study Program",
+              "id": "Dosen Program Studi Teknik Elektro"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Research & Publication",
+          "id": "Riset & Publikasi"
+        },
+        "rows": [
+          [
+            {
+              "en": "Yrs.",
+              "id": "Tahun"
+            },
+            {
+              "en": "2020-2027",
+              "id": "2020-2027"
+            },
+            {
+              "en": "2022-2029",
+              "id": "2022-2029"
+            }
+          ],
+          [
+            {
+              "en": "No./Themes",
+              "id": "No./Tema"
+            },
+            {
+              "en": "HEALTH DIAGNOSTICS DEVICES",
+              "id": "PERANGKAT DIAGNOSTIK KESEHATAN"
+            },
+            {
+              "en": "HEALTH AIDS",
+              "id": "ALAT BANTU KESEHATAN"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "id": "Tumbuh Kembang Balita & Deteksi Stunting"
+            },
+            {
+              "en": "Medicine Box",
+              "id": "Kotak Obat"
+            }
+          ],
+          [
+            {
+              "en": "Industrial License, Technology Readiness Level-7",
+              "id": "Lisensi Industri, Tingkat Kesiapan Teknologi 7"
+            },
+            {
+              "en": "Technology Readiness Level-4",
+              "id": "Tingkat Kesiapan Teknologi 4"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "whm": {
+    "name": {
+      "en": "Wahmisari Priharti, M.Sc., Ph.D.",
+      "id": "Wahmisari Priharti, M.Sc., Ph.D."
+    },
+    "roles": [
+      {
+        "en": "Lecturer",
+        "id": "Dosen"
+      },
+      {
+        "en": "Telkom University",
+        "id": "Telkom University"
+      }
+    ],
+    "links": {
+      "scholar": "https://scholar.google.com.my/citations?user=R6dw5-0AAAAJ&amp;hl=en",
+      "sinta": "https://sinta.kemdikbud.go.id/authors/profile/6692392",
+      "linkedin": "https://www.linkedin.com/in/wahmisari-priharti-ab632b308/"
+    },
+    "tables": [
+      {
+        "title": {
+          "en": "Educational Background",
+          "id": "Latar Belakang Pendidikan"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Level",
+              "id": "Jenjang"
+            },
+            {
+              "en": "Major",
+              "id": "Jurusan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "S1",
+              "id": "S1"
+            },
+            {
+              "en": "Applied Physics, Universiti Kebangsaan Malaysia",
+              "id": "Fisika Terapan, Universiti Kebangsaan Malaysia"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S2",
+              "id": "S2"
+            },
+            {
+              "en": "Applied Physics, Universiti Kebangsaan Malaysia",
+              "id": "Fisika Terapan, Universiti Kebangsaan Malaysia"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "S3",
+              "id": "S3"
+            },
+            {
+              "en": "Applied Physics, Universiti Kebangsaan Malaysia",
+              "id": "Fisika Terapan, Universiti Kebangsaan Malaysia"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Career Track",
+          "id": "Rekam Jejak Karier"
+        },
+        "rows": [
+          [
+            {
+              "en": "No",
+              "id": "No"
+            },
+            {
+              "en": "Period",
+              "id": "Periode"
+            },
+            {
+              "en": "Description",
+              "id": "Keterangan"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "2021-2024",
+              "id": "2021-2024"
+            },
+            {
+              "en": "Secretary of Electrical Engineering Study Program",
+              "id": "Sekretaris Program Studi Teknik Elektro"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "2023-Now",
+              "id": "2023-Sekarang"
+            },
+            {
+              "en": "Head of AAE Laboratory",
+              "id": "Kepala Laboratorium AAE"
+            }
+          ]
+        ]
+      },
+      {
+        "title": {
+          "en": "Research & Publication",
+          "id": "Riset & Publikasi"
+        },
+        "rows": [
+          [
+            {
+              "en": "Yrs.",
+              "id": "Tahun"
+            },
+            {
+              "en": "2020-2028",
+              "id": "2020-2028"
+            },
+            {
+              "en": "2022-2029",
+              "id": "2022-2029"
+            },
+            {
+              "en": "2020-2026",
+              "id": "2020-2026"
+            }
+          ],
+          [
+            {
+              "en": "No./Themes",
+              "id": "No./Tema"
+            },
+            {
+              "en": "IN/OUT-BUILDING INTEGRATED HEALTH MONITORING SYSTEM",
+              "id": "SISTEM PEMANTAUAN KESEHATAN TERPADU DALAM/LUAR RUANGAN"
+            },
+            {
+              "en": "HEALTH AIDS",
+              "id": "ALAT BANTU KESEHATAN"
+            },
+            {
+              "en": "HEALTH DIAGNOSTICS DEVICES",
+              "id": "PERANGKAT DIAGNOSTIK KESEHATAN"
+            }
+          ],
+          [
+            {
+              "en": "1",
+              "id": "1"
+            },
+            {
+              "en": "Safe-Human Model For Leakage Gas",
+              "id": "Model Manusia Aman untuk Kebocoran Gas"
+            },
+            {
+              "en": "Pressure Ulcer Healing Therapy",
+              "id": "Terapi Penyembuhan Luka Tekan"
+            },
+            {
+              "en": "Pressure Ulcer Level Classification",
+              "id": "Klasifikasi Tingkat Luka Tekan"
+            }
+          ],
+          [
+            {
+              "en": "Technology Readiness Level-3, International Collab.",
+              "id": "Tingkat Kesiapan Teknologi 3, Kolaborasi Internasional"
+            },
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            },
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            }
+          ],
+          [
+            {
+              "en": "2",
+              "id": "2"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Infus Dose Monitoring System",
+              "id": "Sistem Pemantauan Dosis Infus"
+            },
+            {
+              "en": "Skin Cancer Classification",
+              "id": "Klasifikasi Kanker Kulit"
+            }
+          ],
+          [
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Technology Readiness Level-3",
+              "id": "Tingkat Kesiapan Teknologi 3"
+            },
+            {
+              "en": "Technology Readiness Level-2",
+              "id": "Tingkat Kesiapan Teknologi 2"
+            }
+          ],
+          [
+            {
+              "en": "3",
+              "id": "3"
+            },
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Pain Management System",
+              "id": "Sistem Manajemen Nyeri"
+            }
+          ],
+          [
+            {
+              "en": "",
+              "id": ""
+            },
+            {
+              "en": "Technology Readiness Level-3",
+              "id": "Tingkat Kesiapan Teknologi 3"
+            },
+            {
+              "en": "",
+              "id": ""
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}
