@@ -1,3 +1,4 @@
+import { COE_BHT_LINKS } from "@configs/site";
 import brandLogo from "@data/assets/coe-bht-logo-on-dark.svg";
 import { Menu } from "lucide-react";
 import Image from "next/image";
@@ -106,11 +107,18 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             className="hidden h-8 bg-primary-foreground/30 md:block"
             orientation="vertical"
           />
-          <Image
-            alt={t(ui.telkomUniversity, locale)}
-            className="hidden h-9 w-auto md:block"
-            src={images["telu.png"]}
-          />
+          <a
+            className="hidden shrink-0 md:block"
+            href={COE_BHT_LINKS.telkomUniversity[locale]}
+            rel="noreferrer"
+            target="_blank"
+          >
+            <Image
+              alt={t(ui.telkomUniversity, locale)}
+              className="h-9 w-auto"
+              src={images["telu.png"]}
+            />
+          </a>
           <Sheet>
             <SheetTrigger
               render={

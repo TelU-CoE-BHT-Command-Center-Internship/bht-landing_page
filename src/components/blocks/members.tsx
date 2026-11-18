@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
-import { home, hrefs, type MemberRow, members, t } from "@/lib/content";
+import { home, hrefs, type MemberRow, members, t, ui } from "@/lib/content";
 
 const initials = (name: string) =>
   name
@@ -88,6 +88,16 @@ export function MembersBlock({
           ))}
         </AutoCarousel>
       )}
+      {layout === "carousel" ? (
+        <Button
+          className="w-fit"
+          nativeButton={false}
+          render={<Link href={hrefs.members(locale)} />}
+          variant="outline"
+        >
+          {t(ui.seeAllMembers, locale)}
+        </Button>
+      ) : null}
     </Section>
   );
 }

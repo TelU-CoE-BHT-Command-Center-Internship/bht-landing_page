@@ -1,13 +1,19 @@
 import Image from "next/image";
-import { AutoCarousel } from "@/components/blocks/auto-carousel";
+import { MarqueeRow } from "@/components/blocks/marquee-row";
 import { Section } from "@/components/blocks/section";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
-import { domesticPartners, internationalPartners } from "@/lib/assets";
-import { home, t } from "@/lib/content";
+import { partnerRows } from "@/lib/assets";
+import { home, t, ui } from "@/lib/content";
 
-// All partner logos in one moving carousel, each marked as domestic or international.
+const rowLabel = {
+  universities: ui.partnersUniversities,
+  hospitals: ui.partnersHospitals,
+};
+
+// Partners in rows by kind (universities, hospitals and associations). Each row glides on its own, the first to the left, the
+// next to the right, and so on. A badge on each logo keeps the old site's split into domestic and international.
 export function PartnersBlock({
   anchor,
   locale,
@@ -18,37 +24,45 @@ export function PartnersBlock({
   tone?: "plain" | "muted";
 }) {
   const partners = home.partners;
-  const logos = [
-    ...domesticPartners.map((logo) => ({
-      ...logo,
-      group: t(partners.domestic, locale),
-    })),
-    ...internationalPartners.map((logo) => ({
-      ...logo,
-      group: t(partners.international, locale),
-    })),
-  ];
 
   return (
     <Section anchor={anchor} title={t(partners.heading, locale)} tone={tone}>
-      <AutoCarousel
-        basis="basis-1/2 sm:basis-1/3 lg:basis-1/4"
-        delay={2800}
-        label={t(partners.heading, locale)}
-      >
-        {logos.map((logo) => (
-          <Card className="h-full" key={logo.name}>
-            <CardContent className="flex h-full flex-col items-center justify-between gap-4">
-              <Image
-                alt={logo.name}
-                className="h-24 w-full object-contain"
-                src={logo.image}
-              />
-              <Badge variant="outline">{logo.group}</Badge>
-            </CardContent>
-          </Card>
+      <div className="flex flex-col gap-8">
+        {partnerRows.map((row, rowIndex) => (
+          <div className="flex flex-col gap-3" key={row.id}>
+            <h3 className="text-lg font-semibold text-primary">
+              {t(rowLabel[row.id], locale)}
+            </h3>
+            <MarqueeRow
+              direction={rowIndex % 2 === 0 ? "left" : "right"}
+              label={t(rowLabel[row.id], locale)}
+              speed={rowIndex % 2 === 0 ? 0.8 : 0.6}
+            >
+              {row.logos.map((logo) => (
+                <Card className="h-full" key={logo.name}>
+                  <CardContent className="flex h-full flex-col items-center justify-between gap-4">
+                    <Image
+                      alt={logo.name}
+                      className="h-24 w-full object-contain"
+                      src={logo.image}
+                    />
+                    <Badge variant="outline">
+                      {t(
+                        partners[
+                          logo.group === "domestic"
+                            ? "domestic"
+                            : "international"
+                        ],
+                        locale,
+                      )}
+                    </Badge>
+                  </CardContent>
+                </Card>
+              ))}
+            </MarqueeRow>
+          </div>
         ))}
-      </AutoCarousel>
+      </div>
     </Section>
   );
 }

@@ -1,6 +1,7 @@
 import { COE_BHT_PRIMARY_LOCATION, MAP_STYLE_URL } from "@configs/site";
-import { ExternalLink, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { Section } from "@/components/blocks/section";
+import { LinkButtons } from "@/components/layout/link-buttons";
 import { LocationMapClient } from "@/components/map/location-map-client";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -70,45 +71,24 @@ export function ContactBlock({
                 </a>
               </p>
             ))}
-            <div className="flex flex-wrap gap-3 pt-2">
-              <Button
-                nativeButton={false}
-                render={
-                  <a
-                    href={contact.instagram}
-                    rel="noreferrer"
-                    target="_blank"
-                  />
-                }
-                variant="outline"
-              >
-                <ExternalLink data-icon="inline-start" />
-                {t(ui.instagramLabel, locale)}
-              </Button>
-              <Button
-                nativeButton={false}
-                render={
-                  <a href={contact.whatsapp} rel="noreferrer" target="_blank" />
-                }
-                variant="outline"
-              >
-                <MessageCircle data-icon="inline-start" />
-                {t(ui.whatsappLabel, locale)}
-              </Button>
-              <Button
-                nativeButton={false}
-                render={
-                  <a
-                    href={COE_BHT_PRIMARY_LOCATION.directionsHref}
-                    rel="noreferrer"
-                    target="_blank"
-                  />
-                }
-                variant="outline"
-              >
-                <MapPin data-icon="inline-start" />
-                {t(ui.directions, locale)}
-              </Button>
+            <div className="flex flex-col gap-3 pt-2">
+              <LinkButtons locale={locale} />
+              <div>
+                <Button
+                  nativeButton={false}
+                  render={
+                    <a
+                      href={COE_BHT_PRIMARY_LOCATION.directionsHref}
+                      rel="noreferrer"
+                      target="_blank"
+                    />
+                  }
+                  variant="outline"
+                >
+                  <MapPin data-icon="inline-start" />
+                  {t(ui.directions, locale)}
+                </Button>
+              </div>
             </div>
           </CardContent>
         </Card>

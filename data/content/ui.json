@@ -135,12 +135,24 @@
     "en": "Contact CoE BHT",
     "id": "Hubungi CoE BHT"
   },
-  "notFoundTitle": {
-    "en": "Page not found",
-    "id": "Halaman tidak ditemukan"
-  },
   "activities": {
     "en": "Activities",
     "id": "Kegiatan"
+  },
+  "universityPage": {
+    "en": "University Page",
+    "id": "Laman Universitas"
+  },
+  "partnersUniversities": {
+    "en": "Universities",
+    "id": "Universitas"
+  },
+  "partnersHospitals": {
+    "en": "Hospitals & Associations",
+    "id": "Rumah Sakit & Asosiasi"
+  },
+  "seeAllMembers": {
+    "en": "See all members",
+    "id": "Lihat semua anggota"
   }
 }

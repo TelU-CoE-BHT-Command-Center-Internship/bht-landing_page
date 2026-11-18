@@ -5,6 +5,8 @@ import { memberProfiles, t } from "@/lib/content";
 
 type Params = Promise<{ slug: string }>;
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Object.keys(memberProfiles).map((slug) => ({ slug }));
 }

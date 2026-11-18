@@ -1,8 +1,7 @@
-import { COE_BHT_LINKS } from "@configs/site";
 import brandLogo from "@data/assets/coe-bht-logo-on-dark.svg";
 import Image from "next/image";
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
+import { LinkButtons } from "@/components/layout/link-buttons";
 import { Separator } from "@/components/ui/separator";
 import type { Locale } from "@/i18n/locales";
 import { home, hrefs, t, ui } from "@/lib/content";
@@ -33,42 +32,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               {contact.emails[1] ?? contact.emails[0]}
             </a>
           </p>
-          <div className="flex flex-wrap gap-2">
-            <Button
-              nativeButton={false}
-              render={
-                <a href={contact.instagram} rel="noreferrer" target="_blank" />
-              }
-              size="sm"
-              variant="secondary"
-            >
-              {t(ui.instagramLabel, locale)}
-            </Button>
-            <Button
-              nativeButton={false}
-              render={
-                <a href={contact.whatsapp} rel="noreferrer" target="_blank" />
-              }
-              size="sm"
-              variant="secondary"
-            >
-              {t(ui.whatsappLabel, locale)}
-            </Button>
-            <Button
-              nativeButton={false}
-              render={
-                <a
-                  href={COE_BHT_LINKS.telkomUniversity[locale]}
-                  rel="noreferrer"
-                  target="_blank"
-                />
-              }
-              size="sm"
-              variant="secondary"
-            >
-              {t(ui.telkomUniversity, locale)}
-            </Button>
-          </div>
+          <LinkButtons locale={locale} size="sm" variant="secondary" />
         </div>
       </div>
       <Separator className="bg-primary-foreground/20" />
