@@ -29,7 +29,11 @@ export function ProjectsBlock({
   return (
     <Section anchor={anchor} title={t(data.heading, locale)} tone={tone}>
       <AutoCarousel
-        basis={data.items.length > 1 ? "basis-full lg:basis-1/2" : "basis-full"}
+        basis={
+          data.items.length > 1
+            ? "basis-[calc(100%-32px)] lg:basis-[calc(50%-16px)]"
+            : "basis-[calc(100%-32px)]"
+        }
         delay={6000}
         label={t(data.heading, locale)}
       >

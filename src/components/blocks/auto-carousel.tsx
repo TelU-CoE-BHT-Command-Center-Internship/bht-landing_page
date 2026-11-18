@@ -20,6 +20,10 @@ type AutoCarouselProps = {
   label: string;
 };
 
+// The viewport reaches past the text column by this much (16 px, the gap between two cards), and the first card is placed at
+// that distance, so cards that leave or enter fade out in the margin instead of being cut at a hard edge.
+const edgeOffset = () => 16;
+
 // The slides are repeated until there are at least this many, so that the ring can close even when only a few items exist.
 const MIN_SLIDES = 8;
 
@@ -27,7 +31,7 @@ const MIN_SLIDES = 8;
 // last slide comes the first, and dragging backwards from the first reaches the last. Repeated slides are hidden from screen
 // readers and the keyboard. It pauses under the pointer and while focused, and stays still for visitors who ask for reduced motion.
 export function AutoCarousel({
-  basis = "basis-full md:basis-1/2 lg:basis-1/3",
+  basis = "basis-[calc(100%-32px)] md:basis-[calc(50%-16px)] lg:basis-[calc(33.333%-10.67px)]",
   children,
   delay = 4500,
   label,
@@ -53,10 +57,13 @@ export function AutoCarousel({
   return (
     <Carousel
       aria-label={label}
-      opts={{ align: "start", dragFree: false, loop: items.length > 1 }}
+      opts={{ align: edgeOffset, dragFree: false, loop: items.length > 1 }}
       plugins={plugins}
     >
-      <CarouselContent className="cursor-grab select-none active:cursor-grabbing [&_img]:pointer-events-none">
+      <CarouselContent
+        className="cursor-grab select-none active:cursor-grabbing [&_img]:pointer-events-none"
+        viewportClassName="-mx-4 [mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-32px),transparent)]"
+      >
         {Array.from({ length: copies }, (_, copy) =>
           items.map((item, index) => (
             <CarouselItem

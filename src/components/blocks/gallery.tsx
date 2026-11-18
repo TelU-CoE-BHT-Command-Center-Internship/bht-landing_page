@@ -87,7 +87,7 @@ export function GalleryBlock({
         </div>
       ) : (
         <AutoCarousel
-          basis="basis-full md:basis-1/2 xl:basis-2/5"
+          basis="basis-[calc(100%-32px)] md:basis-[calc(50%-16px)] xl:basis-[calc(40%-12.8px)]"
           label={t(home.training.heading, locale)}
         >
           {items.map((item) => (
