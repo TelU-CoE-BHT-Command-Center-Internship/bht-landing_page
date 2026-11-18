@@ -20,8 +20,12 @@ type AutoCarouselProps = {
   label: string;
 };
 
-// A shadcn Carousel that moves by itself and loops, with no limit on the number of items. It pauses while the pointer or
-// keyboard focus is on it, and does not move at all for visitors who ask for reduced motion.
+// The slides are repeated until there are at least this many, so that the ring can close even when only a few items exist.
+const MIN_SLIDES = 8;
+
+// A shadcn Carousel that moves by itself, can be dragged with the mouse or a finger, and turns in an endless circle: after the
+// last slide comes the first, and dragging backwards from the first reaches the last. Repeated slides are hidden from screen
+// readers and the keyboard. It pauses under the pointer and while focused, and stays still for visitors who ask for reduced motion.
 export function AutoCarousel({
   basis = "basis-full md:basis-1/2 lg:basis-1/3",
   children,
@@ -29,6 +33,7 @@ export function AutoCarousel({
   label,
 }: AutoCarouselProps) {
   const items = Children.toArray(children);
+  const copies = items.length > 1 ? Math.ceil(MIN_SLIDES / items.length) : 1;
   const plugins = useMemo(() => {
     if (
       typeof window !== "undefined" &&
@@ -48,18 +53,22 @@ export function AutoCarousel({
   return (
     <Carousel
       aria-label={label}
-      opts={{ align: "start", loop: items.length > 1 }}
+      opts={{ align: "start", dragFree: false, loop: items.length > 1 }}
       plugins={plugins}
     >
-      <CarouselContent>
-        {items.map((item, index) => (
-          <CarouselItem
-            className={cn(basis)}
-            key={(item as { key?: string }).key ?? index}
-          >
-            {item}
-          </CarouselItem>
-        ))}
+      <CarouselContent className="cursor-grab select-none active:cursor-grabbing [&_img]:pointer-events-none">
+        {Array.from({ length: copies }, (_, copy) =>
+          items.map((item, index) => (
+            <CarouselItem
+              aria-hidden={copy > 0 ? true : undefined}
+              className={cn(basis)}
+              inert={copy > 0 ? true : undefined}
+              key={`${copy}-${(item as { key?: string }).key ?? index}`}
+            >
+              {item}
+            </CarouselItem>
+          )),
+        )}
       </CarouselContent>
       {items.length > 1 ? (
         <div className="mt-5 flex justify-center gap-3">
