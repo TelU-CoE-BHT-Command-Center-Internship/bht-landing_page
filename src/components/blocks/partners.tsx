@@ -5,7 +5,7 @@ import { partnerLogos } from "@/lib/assets";
 import { home, t } from "@/lib/content";
 import { titleCase } from "@/lib/text";
 
-// All partner logos in one full-width band that glides to the left, a dot between logos (the ribbon of the AILO site).
+// All partner logos in one full-width band that glides to the left, plain logos with even spacing.
 export function PartnersBlock({
   anchor,
   locale,
@@ -33,15 +33,11 @@ export function PartnersBlock({
       <div className="w-full bg-accent py-6">
         <MarqueeRow label={heading} speed={0.7}>
           {partnerLogos.map((logo) => (
-            <div className="flex items-center gap-10 pr-10" key={logo.name}>
+            <div className="flex items-center pr-16" key={logo.name}>
               <Image
                 alt={logo.name}
                 className="h-14 w-auto max-w-48 object-contain"
                 src={logo.image}
-              />
-              <span
-                aria-hidden="true"
-                className="size-2 shrink-0 rounded-full bg-brand-red"
               />
             </div>
           ))}

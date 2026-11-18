@@ -4,8 +4,8 @@
     "id": "Center of Excellence Biomedical & Healthcare Technology"
   },
   "skipToContent": {
-    "en": "Skip to main content",
-    "id": "Lewati ke konten utama"
+    "en": "Skip to Main Content",
+    "id": "Lewati ke Konten Utama"
   },
   "homeLabel": {
     "en": "CoE BHT home",
@@ -128,8 +128,8 @@
     "id": "Buka BHT-Nexus"
   },
   "backHome": {
-    "en": "Back to home",
-    "id": "Kembali ke beranda"
+    "en": "Back to Home",
+    "id": "Kembali ke Beranda"
   },
   "contactUs": {
     "en": "Contact CoE BHT",
@@ -144,7 +144,7 @@
     "id": "Laman Universitas"
   },
   "seeAllMembers": {
-    "en": "See all members",
-    "id": "Lihat semua anggota"
+    "en": "See All Members",
+    "id": "Lihat Semua Anggota"
   }
 }

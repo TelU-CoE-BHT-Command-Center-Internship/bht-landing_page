@@ -23,7 +23,7 @@ export function AboutBlock({
         <Image
           alt={t(home.contact.name, locale)}
           className="mx-auto h-auto w-full max-w-xs"
-          src={images["logo-badge-soft.svg"]}
+          src={images["logo-badge-hex.svg"]}
         />
         <div className="flex flex-col gap-6">
           <Card>
@@ -54,15 +54,17 @@ export function AboutBlock({
               </dl>
             </CardContent>
           </Card>
-          {about.paragraphs.map((paragraph) => (
-            <p
-              className="leading-relaxed text-muted-foreground"
-              key={paragraph.en}
-            >
-              {t(paragraph, locale)}
-            </p>
-          ))}
         </div>
+      </div>
+      <div className="flex flex-col gap-6">
+        {about.paragraphs.map((paragraph) => (
+          <p
+            className="leading-relaxed text-muted-foreground"
+            key={paragraph.en}
+          >
+            {t(paragraph, locale)}
+          </p>
+        ))}
       </div>
     </Section>
   );

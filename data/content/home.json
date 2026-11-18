@@ -1,36 +1,36 @@
 {
   "menu": [
     {
-      "en": "HOME",
-      "id": "BERANDA"
+      "en": "Home",
+      "id": "Beranda"
     },
     {
-      "en": "ABOUT",
-      "id": "TENTANG"
+      "en": "About",
+      "id": "Tentang"
     },
     {
-      "en": "TRAINING/SEMINAR",
-      "id": "PELATIHAN/SEMINAR"
+      "en": "Training/Seminar",
+      "id": "Pelatihan/Seminar"
     },
     {
-      "en": "RESEARCH",
-      "id": "RISET"
+      "en": "Research",
+      "id": "Riset"
     },
     {
-      "en": "COMMUNITY SERVICE",
-      "id": "PENGABDIAN KEPADA MASYARAKAT"
+      "en": "Community Service",
+      "id": "Pengabdian kepada Masyarakat"
     },
     {
-      "en": "PARTNERS",
-      "id": "MITRA"
+      "en": "Partners",
+      "id": "Mitra"
     },
     {
-      "en": "MEMBERS",
-      "id": "ANGGOTA"
+      "en": "Members",
+      "id": "Anggota"
     },
     {
-      "en": "CONTACT",
-      "id": "KONTAK"
+      "en": "Contact",
+      "id": "Kontak"
     }
   ],
   "hero": {
@@ -39,12 +39,12 @@
       "id": "Center of Excellence"
     },
     "title": {
-      "en": "BIOMEDICAL & HEALTHCARE TECHNOLOGY",
-      "id": "BIOMEDICAL & HEALTHCARE TECHNOLOGY"
+      "en": "Biomedical & Healthcare Technology",
+      "id": "Biomedical & Healthcare Technology"
     },
     "institution": {
-      "en": "TELKOM UNIVERSITY",
-      "id": "TELKOM UNIVERSITY"
+      "en": "Telkom University",
+      "id": "Telkom University"
     },
     "rotating": [
       {
@@ -138,7 +138,7 @@
           "id": "Keahlian"
         },
         "value": {
-          "en": "Biomedical Instrumentation, Innovative therapeutic design, ICT for Healthcare solutions, Techno-economic analysis of healthcare technology, Social engineering for health promotions, Social & psychological well-being engineering",
+          "en": "Biomedical Instrumentation, Innovative Therapeutic Design, ICT for Healthcare Solutions, Techno-economic Analysis of Healthcare Technology, Social Engineering for Health Promotions, Social & Psychological Well-being Engineering",
           "id": "Instrumentasi Biomedis, Desain terapi inovatif, TIK untuk solusi layanan kesehatan, Analisis tekno-ekonomi teknologi kesehatan, Rekayasa sosial untuk promosi kesehatan, Rekayasa kesejahteraan sosial dan psikologis"
         },
         "list": [
@@ -147,24 +147,24 @@
             "id": "Biomedical Instrumentation"
           },
           {
-            "en": "Innovative therapeutic design",
-            "id": "Desain terapi inovatif"
+            "en": "Innovative Therapeutic Design",
+            "id": "Innovative Therapeutic Design"
           },
           {
-            "en": "ICT for Healthcare solutions",
-            "id": "TIK untuk solusi layanan kesehatan"
+            "en": "ICT for Healthcare Solutions",
+            "id": "ICT for Healthcare Solutions"
           },
           {
-            "en": "Techno-economic analysis of healthcare technology",
-            "id": "Analisis tekno-ekonomi teknologi kesehatan"
+            "en": "Techno-economic Analysis of Healthcare Technology",
+            "id": "Techno-economic Analysis of Healthcare Technology"
           },
           {
-            "en": "Social engineering for health promotions",
-            "id": "Rekayasa sosial untuk promosi kesehatan"
+            "en": "Social Engineering for Health Promotions",
+            "id": "Social Engineering for Health Promotions"
           },
           {
-            "en": "Social & psychological well-being engineering",
-            "id": "Social & psychological well-being engineering"
+            "en": "Social & Psychological Well-being Engineering",
+            "id": "Social & Psychological Well-being Engineering"
           }
         ]
       }
@@ -186,14 +186,14 @@
   },
   "training": {
     "heading": {
-      "en": "TRAINING/SEMINAR",
-      "id": "PELATIHAN/SEMINAR"
+      "en": "Training/Seminar",
+      "id": "Pelatihan/Seminar"
     },
     "items": [
       {
         "title": {
-          "en": "Seminar Nasional Biomedical & Healthcare Technology",
-          "id": "Seminar Nasional Biomedical & Healthcare Technology"
+          "en": "Seminar Nasional Biomedical & Healthcare Technolog",
+          "id": "Seminar Nasional Biomedical & Healthcare Technolog"
         },
         "status": {
           "en": "Closed",
@@ -203,8 +203,8 @@
       },
       {
         "title": {
-          "en": "Basic Training Ultrasonography (USG)",
-          "id": "Pelatihan Dasar Ultrasonografi (USG)"
+          "en": "Basic Training Ultrasonography (USG",
+          "id": "Pelatihan Dasar Ultrasonografi (USG"
         },
         "status": {
           "en": "Coming Soon",
@@ -214,8 +214,8 @@
       },
       {
         "title": {
-          "en": "A Short Course on How to Develop a Telemedicine System",
-          "id": "Kursus Singkat Cara Mengembangkan Sistem Telemedisin"
+          "en": "A Short Course on How to Develop a Telemedicine Syste",
+          "id": "Kursus Singkat Cara Mengembangkan Sistem Telemedisi"
         },
         "status": {
           "en": "Coming Soon",
@@ -227,8 +227,8 @@
   },
   "research": {
     "heading": {
-      "en": "RESEARCH",
-      "id": "RISET"
+      "en": "Research",
+      "id": "Riset"
     },
     "items": [
       {
@@ -237,8 +237,8 @@
           "id": "Tahun ke-2"
         },
         "title": {
-          "en": "Tide Eye - AI/IoT-powered Airborne System for Monitoring Water Level and Tidal Floods in North Coast of Central Java.",
-          "id": "Tide Eye - Sistem Udara Berbasis AI/IoT untuk Memantau Tinggi Muka Air dan Banjir Rob di Pantai Utara Jawa Tengah."
+          "en": "Tide Eye - AI/IoT-powered Airborne System for Monitoring Water Level and Tidal Floods in North Coast of Central Java",
+          "id": "Tide Eye - Sistem Udara Berbasis AI/IoT untuk Memantau Tinggi Muka Air dan Banjir Rob di Pantai Utara Jawa Tengah"
         },
         "fields": [
           {
@@ -309,8 +309,8 @@
           "id": "Tahun ke-1"
         },
         "title": {
-          "en": "An Innovative System of Fall Risk Mitigation in the Elderly to Improve Their Life Expectancy.",
-          "id": "Sistem Inovatif Mitigasi Risiko Jatuh pada Lansia untuk Meningkatkan Harapan Hidup Mereka."
+          "en": "An Innovative System of Fall Risk Mitigation in the Elderly to Improve Their Life Expectancy",
+          "id": "Sistem Inovatif Mitigasi Risiko Jatuh pada Lansia untuk Meningkatkan Harapan Hidup Mereka"
         },
         "fields": [
           {
@@ -391,8 +391,8 @@
           "id": "Tahun ke-1"
         },
         "title": {
-          "en": "PLAN: Portable Low-cost AI-guided Tool for Assistive Navigation of Vision-impaired People.",
-          "id": "PLAN: Alat Portabel Berbiaya Rendah Berpemandu AI untuk Navigasi Penyandang Tunanetra."
+          "en": "PLAN: Portable Low-cost AI-guided Tool for Assistive Navigation of Vision-impaired People",
+          "id": "PLAN: Alat Portabel Berbiaya Rendah Berpemandu AI untuk Navigasi Penyandang Tunanetra"
         },
         "fields": [
           {
@@ -453,8 +453,8 @@
           "id": "Tahun ke-1"
         },
         "title": {
-          "en": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-2045",
-          "id": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-2045"
+          "en": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-204",
+          "id": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-204"
         },
         "fields": [
           {
@@ -503,15 +503,15 @@
   },
   "community": {
     "heading": {
-      "en": "COMMUNITY SERVICE",
-      "id": "PENGABDIAN KEPADA MASYARAKAT"
+      "en": "Community Service",
+      "id": "Pengabdian kepada Masyarakat"
     },
     "items": [
       {
         "year": null,
         "title": {
-          "en": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung.",
-          "id": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung."
+          "en": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung",
+          "id": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung"
         },
         "fields": [
           {
@@ -540,8 +540,8 @@
   },
   "partners": {
     "heading": {
-      "en": "PARTNERS",
-      "id": "MITRA"
+      "en": "Partners",
+      "id": "Mitra"
     },
     "domestic": {
       "en": "Domestic Partner",
@@ -591,12 +591,12 @@
       "id": "Tidak ada foto"
     },
     "viewProfile": {
-      "en": "View profile",
-      "id": "Lihat profil"
+      "en": "View Profile",
+      "id": "Lihat Profil"
     },
     "back": {
       "en": "Back to Members",
-      "id": "Kembali ke anggota"
+      "id": "Kembali ke Anggota"
     }
   }
 }
