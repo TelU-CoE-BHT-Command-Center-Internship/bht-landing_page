@@ -23,7 +23,7 @@ export function AboutBlock({
         <Image
           alt={t(home.contact.name, locale)}
           className="mx-auto h-auto w-full max-w-xs"
-          src={images["logo-badge.png"]}
+          src={images["logo-badge-soft.svg"]}
         />
         <div className="flex flex-col gap-6">
           <Card>

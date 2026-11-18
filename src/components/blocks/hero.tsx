@@ -1,5 +1,6 @@
+import { ArrowDown } from "lucide-react";
 import Image from "next/image";
-import { Badge } from "@/components/ui/badge";
+import { RotatingText } from "@/components/blocks/rotating-text";
 import { Button } from "@/components/ui/button";
 import {
   Carousel,
@@ -11,46 +12,54 @@ import {
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, t } from "@/lib/content";
+import { titleCase } from "@/lib/text";
 
 type HeroData = typeof home.hero;
 
+// Fills the screen below the header. Order of the words follows the old site: Center of Excellence, the name, Telkom University,
+// the typed line, Learn More. Capitals are not used: the name reads as a title.
 function Slide({ hero, locale }: { hero: HeroData; locale: Locale }) {
   return (
-    <div className="relative isolate flex min-h-[34rem] items-center overflow-hidden text-white">
+    <div className="relative isolate flex min-h-[calc(100svh-4.25rem)] items-center overflow-hidden text-white">
       <Image
         alt=""
-        className="-z-10 object-cover"
+        className="hero-drift -z-20 object-cover"
         fill
         priority
         sizes="100vw"
         src={images[hero.image]}
       />
-      <div className="absolute inset-0 -z-10 bg-primary/75" />
-      <div className="mx-auto flex w-full max-w-6xl flex-col items-start gap-5 px-4 py-20 sm:px-6">
-        <p className="text-lg font-medium tracking-wide">
-          {t(hero.eyebrow, locale)}
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-primary/90 via-primary/55 to-primary/10" />
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-gradient-to-t from-primary/70 to-transparent" />
+      <div className="mx-auto flex w-full max-w-6xl flex-col items-start gap-6 px-4 py-24 sm:px-6">
+        <p className="animate-in fade-in slide-in-from-bottom-3 flex items-center gap-3 text-sm font-semibold tracking-[0.2em] text-white/85 duration-700 sm:text-base">
+          <span aria-hidden="true" className="h-px w-10 bg-highlight" />
+          {titleCase(t(hero.institution, locale))}
         </p>
-        <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl">
-          {t(hero.title, locale)}
-        </h1>
-        <p className="text-xl font-semibold tracking-wide">
-          {t(hero.institution, locale)}
-        </p>
-        <div className="flex flex-wrap gap-2">
-          {hero.rotating.map((phrase) => (
-            <Badge key={phrase.en} variant="secondary">
-              {t(phrase, locale)}
-            </Badge>
-          ))}
+        <div className="animate-in fade-in slide-in-from-bottom-4 flex flex-col gap-2 delay-150 duration-700">
+          <p className="text-xl font-medium text-white/90 sm:text-2xl">
+            {t(hero.eyebrow, locale)}
+          </p>
+          <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight text-balance sm:text-6xl lg:text-7xl">
+            {titleCase(t(hero.title, locale))}
+          </h1>
         </div>
-        <Button
-          nativeButton={false}
-          render={<a href={hero.cta.href} />}
-          size="lg"
-          variant="secondary"
-        >
-          {t(hero.cta.label, locale)}
-        </Button>
+        <div className="animate-in fade-in delay-300 duration-700">
+          <RotatingText
+            phrases={hero.rotating.map((phrase) => t(phrase, locale))}
+          />
+        </div>
+        <div className="animate-in fade-in slide-in-from-bottom-2 delay-500 duration-700">
+          <Button
+            nativeButton={false}
+            render={<a href={hero.cta.href} />}
+            size="lg"
+            variant="highlight"
+          >
+            {t(hero.cta.label, locale)}
+            <ArrowDown data-icon="inline-end" />
+          </Button>
+        </div>
       </div>
     </div>
   );

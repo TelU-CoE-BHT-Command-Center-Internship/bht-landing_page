@@ -1,12 +1,12 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Button } from "@/components/ui/button";
+import { Languages } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import type { Locale } from "@/i18n/locales";
 import { alternatePath } from "@/lib/content";
 
-// Switches to the same page in the other language: a link, so it needs no state of its own.
+// A segmented switch, ID and EN, with a language icon. Choosing the other side opens the same page in that language.
 export function LanguageToggle({
   label,
   locale,
@@ -15,28 +15,33 @@ export function LanguageToggle({
   locale: Locale;
 }) {
   const pathname = usePathname();
-  const other = alternatePath(pathname);
-  const options: { code: Locale; text: string; href: string }[] = [
-    { code: "id", text: "ID", href: locale === "id" ? pathname : other },
-    { code: "en", text: "EN", href: locale === "en" ? pathname : other },
-  ];
+  const router = useRouter();
 
   return (
-    <nav aria-label={label} className="flex items-center gap-1">
-      {options.map((option) => (
-        <Button
-          aria-current={option.code === locale ? "true" : undefined}
-          key={option.code}
-          nativeButton={false}
-          render={
-            <Link hrefLang={option.code} href={option.href} prefetch={false} />
-          }
-          size="sm"
-          variant={option.code === locale ? "secondary" : "ghost"}
-        >
-          {option.text}
-        </Button>
-      ))}
-    </nav>
+    <div className="flex items-center gap-2 text-primary-foreground">
+      <Languages aria-hidden="true" className="size-4 opacity-80" />
+      <ToggleGroup
+        aria-label={label}
+        className="rounded-full border border-primary-foreground/30 p-0.5"
+        onValueChange={(value) => {
+          const next = value[0] as Locale | undefined;
+          if (next && next !== locale) router.push(alternatePath(pathname));
+        }}
+        spacing={0}
+        value={[locale]}
+      >
+        {(["id", "en"] as const).map((code) => (
+          <ToggleGroupItem
+            className="h-7 rounded-full! px-3 text-xs font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground aria-pressed:bg-primary-foreground aria-pressed:text-primary"
+            key={code}
+            lang={code}
+            size="sm"
+            value={code}
+          >
+            {code.toUpperCase()}
+          </ToggleGroupItem>
+        ))}
+      </ToggleGroup>
+    </div>
   );
 }

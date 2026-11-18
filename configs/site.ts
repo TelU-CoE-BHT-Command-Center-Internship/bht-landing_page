@@ -36,6 +36,6 @@ export const COE_BHT_NEXUS_URL = process.env.NEXT_PUBLIC_NEXUS_URL ?? "";
 
 // The old CoE BHT site lists funding amounts on its research cards (kept as it shows them). The public data rule
 // of 2026-09-15 says funding amounts are not public: set this to false to hide every amount in one place.
-export const SHOW_FUNDING = true;
+export const SHOW_FUNDING = false;
 
 export const MAP_STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";

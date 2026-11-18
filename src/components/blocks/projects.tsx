@@ -1,4 +1,5 @@
 import { SHOW_FUNDING } from "@configs/site";
+import { AutoCarousel } from "@/components/blocks/auto-carousel";
 import { Section } from "@/components/blocks/section";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -7,7 +8,8 @@ import { home, t } from "@/lib/content";
 
 type Source = "research" | "community";
 
-// Cards with a year or status badge, a title and labelled facts (funder, scheme, leader, team, partner).
+// A carousel of cards with a year badge, a title and labelled facts (funder, scheme, leader, team, partner).
+// Funding amounts are hidden when SHOW_FUNDING is false.
 export function ProjectsBlock({
   anchor,
   locale,
@@ -23,9 +25,13 @@ export function ProjectsBlock({
 
   return (
     <Section anchor={anchor} title={t(data.heading, locale)} tone={tone}>
-      <div className="grid gap-6 md:grid-cols-2">
+      <AutoCarousel
+        basis={data.items.length > 1 ? "basis-full lg:basis-1/2" : "basis-full"}
+        delay={6000}
+        label={t(data.heading, locale)}
+      >
         {data.items.map((project) => (
-          <Card key={project.title.en}>
+          <Card className="h-full" key={project.title.en}>
             <CardHeader>
               {project.year ? (
                 <Badge className="w-fit" variant="secondary">
@@ -57,7 +63,7 @@ export function ProjectsBlock({
             </CardContent>
           </Card>
         ))}
-      </div>
+      </AutoCarousel>
     </Section>
   );
 }

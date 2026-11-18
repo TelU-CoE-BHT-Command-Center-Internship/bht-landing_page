@@ -1,16 +1,10 @@
 import Image from "next/image";
+import { AutoCarousel } from "@/components/blocks/auto-carousel";
 import { Section } from "@/components/blocks/section";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 import {
   Dialog,
   DialogContent,
@@ -91,20 +85,14 @@ export function GalleryBlock({
           ))}
         </div>
       ) : (
-        <Carousel opts={{ align: "start" }}>
-          <CarouselContent>
-            {items.map((item) => (
-              <CarouselItem
-                className="md:basis-1/2 lg:basis-1/3"
-                key={item.title.en}
-              >
-                <Poster item={item} locale={locale} />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+        <AutoCarousel
+          basis="basis-full md:basis-1/2 xl:basis-2/5"
+          label={t(home.training.heading, locale)}
+        >
+          {items.map((item) => (
+            <Poster item={item} key={item.title.en} locale={locale} />
+          ))}
+        </AutoCarousel>
       )}
     </Section>
   );

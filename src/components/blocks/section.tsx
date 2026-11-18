@@ -1,3 +1,4 @@
+import { titleCase } from "@/lib/text";
 import { cn } from "@/lib/utils";
 
 type SectionProps = {
@@ -26,7 +27,7 @@ export function Section({
             id={`${anchor}-title`}
             className="text-2xl font-bold tracking-tight text-primary md:text-3xl"
           >
-            {title}
+            {titleCase(title)}
           </h2>
         ) : null}
         {children}

@@ -1,5 +1,5 @@
 import heroBg from "@data/assets/old-site/hero-bg.png";
-import logoBadge from "@data/assets/old-site/logo-badge.png";
+import logoBadge from "@data/assets/old-site/logo-badge-soft.svg";
 import hts from "@data/assets/old-site/members/hts.jpg";
 import ien from "@data/assets/old-site/members/ien.jpg";
 import mkh from "@data/assets/old-site/members/mkh.jpeg";
@@ -9,7 +9,7 @@ import whm from "@data/assets/old-site/members/whm.jpg";
 import posterSemnas from "@data/assets/old-site/poster-semnas.png";
 import posterTelemedicine from "@data/assets/old-site/poster-telemedicine.png";
 import posterUsg from "@data/assets/old-site/poster-usg.png";
-import telu from "@data/assets/old-site/telu.png";
+import telu from "@data/assets/old-site/telu-white.png";
 import ipegeri from "@data/assets/partners/domestic/ipegeri.png";
 import itb from "@data/assets/partners/domestic/Logo ITB_COLOR_2026_SVG.svg";
 import unpad from "@data/assets/partners/domestic/logo-unpad1.png";
@@ -22,7 +22,7 @@ import type { StaticImageData } from "next/image";
 // File names in data/content/*.json point at these imports. Add an image here to make it usable from the content files.
 export const images: Record<string, StaticImageData> = {
   "hero-bg.png": heroBg,
-  "logo-badge.png": logoBadge,
+  "logo-badge-soft.svg": logoBadge,
   "telu.png": telu,
   "poster-semnas.png": posterSemnas,
   "poster-usg.png": posterUsg,

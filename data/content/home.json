@@ -97,9 +97,10 @@
           "id": "Ketua"
         },
         "value": {
-          "en": "Ir. Miftadi Sudjai, M,Sc., Ph.D.",
-          "id": "Ir. Miftadi Sudjai, M,Sc., Ph.D."
-        }
+          "en": "Dr. Hesty Susanti, S.T., M.T.",
+          "id": "Dr. Hesty Susanti, S.T., M.T."
+        },
+        "overriddenFrom": true
       },
       {
         "label": {

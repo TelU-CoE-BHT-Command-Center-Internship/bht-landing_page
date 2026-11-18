@@ -12,7 +12,12 @@ export function MembersPage({ locale }: { locale: Locale }) {
           locale={locale}
         />
       </div>
-      <MembersBlock anchor="members" locale={locale} tone="plain" />
+      <MembersBlock
+        anchor="members"
+        layout="grid"
+        locale={locale}
+        tone="plain"
+      />
     </main>
   );
 }

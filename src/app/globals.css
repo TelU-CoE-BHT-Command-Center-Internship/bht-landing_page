@@ -98,7 +98,7 @@
     @apply font-sans;
     min-width: 320px;
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 4.5rem;
   }
   body {
     @apply bg-background text-foreground antialiased;
@@ -108,5 +108,30 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Hero motion: the photo drifts in slowly, the text rises in turn. Switched off for reduced motion. */
+@keyframes hero-drift {
+  from {
+    transform: scale(1.12);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-caret {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-drift {
+    animation: hero-drift 18s ease-out both;
+  }
+  .hero-caret {
+    animation: hero-caret 1s steps(1) infinite;
   }
 }
