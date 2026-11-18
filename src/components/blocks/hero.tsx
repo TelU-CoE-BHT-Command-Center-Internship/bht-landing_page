@@ -20,7 +20,7 @@ type HeroData = typeof home.hero;
 // the typed line, Learn More. Capitals are not used: the name reads as a title.
 function Slide({ hero, locale }: { hero: HeroData; locale: Locale }) {
   return (
-    <div className="relative isolate flex -mt-[4.25rem] min-h-svh items-center pt-[4.25rem] overflow-hidden text-white">
+    <div className="relative isolate flex -mt-16 min-h-svh items-center pt-16 overflow-hidden text-white">
       <Image
         alt=""
         className="hero-drift -z-20 object-cover"
