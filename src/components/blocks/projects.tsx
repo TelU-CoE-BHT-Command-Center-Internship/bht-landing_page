@@ -1,9 +1,12 @@
 import { SHOW_FUNDING } from "@configs/site";
+import Image from "next/image";
 import { AutoCarousel } from "@/components/blocks/auto-carousel";
 import { Section } from "@/components/blocks/section";
+import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
+import { images } from "@/lib/assets";
 import { home, t } from "@/lib/content";
 
 type Source = "research" | "community";
@@ -31,7 +34,19 @@ export function ProjectsBlock({
         label={t(data.heading, locale)}
       >
         {data.items.map((project) => (
-          <Card className="h-full" key={project.title.en}>
+          <Card className="h-full overflow-hidden pt-0" key={project.title.en}>
+            {project.image ? (
+              <AspectRatio ratio={16 / 7}>
+                <Image
+                  alt=""
+                  aria-hidden="true"
+                  className="object-cover"
+                  fill
+                  sizes="(min-width: 1024px) 45vw, 90vw"
+                  src={images[project.image]}
+                />
+              </AspectRatio>
+            ) : null}
             <CardHeader>
               {project.year ? (
                 <Badge className="w-fit" variant="secondary">

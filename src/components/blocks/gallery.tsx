@@ -75,7 +75,7 @@ export function GalleryBlock({
   return (
     <Section
       anchor={anchor}
-      backdrop={images["poster-usg.png"]}
+      backdrop={images["ultrasound-training.webp"]}
       title={t(home.training.heading, locale)}
       tone={tone}
     >

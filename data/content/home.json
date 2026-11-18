@@ -63,7 +63,7 @@
       },
       "href": "#about"
     },
-    "image": "hero-bg.png"
+    "image": "lab-hero.jpg"
   },
   "about": {
     "heading": {
@@ -301,7 +301,8 @@
               "id": "University of Wollongong (UOW) Australia"
             }
           }
-        ]
+        ],
+        "image": "tide-eye.webp"
       },
       {
         "year": {
@@ -383,7 +384,8 @@
               "id": "Dinas Sosial PPGL, F-Keperawatan UNPAD, Rehabilitasi Medik RSHS, IPEGERI"
             }
           }
-        ]
+        ],
+        "image": "healthy-ageing.webp"
       },
       {
         "year": {
@@ -445,7 +447,8 @@
               "id": "Thanh Le Hoang, Willy Anugrah Cahyadi,& Dien Rahmawati"
             }
           }
-        ]
+        ],
+        "image": "assistive-navigation.webp"
       },
       {
         "year": {
@@ -497,7 +500,8 @@
               "id": "Husneni Mukhtar, Dita Puspitasari, & Suto Setiyadi"
             }
           }
-        ]
+        ],
+        "image": "elder-rehabilitation.webp"
       }
     ]
   },
@@ -534,7 +538,8 @@
               "id": "2023"
             }
           }
-        ]
+        ],
+        "image": null
       }
     ]
   },
