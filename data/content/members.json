@@ -1,6 +1,6 @@
 {
   "heading": {
-    "en": "Member",
+    "en": "Members",
     "id": "Anggota"
   },
   "columns": {
@@ -13,7 +13,7 @@
       "id": "Nama"
     },
     "competence": {
-      "en": "Mapping Competance",
+      "en": "Mapping Competence",
       "id": "Pemetaan Kompetensi"
     },
     "major": {
@@ -25,15 +25,15 @@
     {
       "no": "1",
       "name": {
-        "en": "Ir. Miftadi Sudjai, M,Sc., Ph.D.",
-        "id": "Ir. Miftadi Sudjai, M,Sc., Ph.D."
+        "en": "Ir. Miftadi Sudjai, M.Sc., Ph.D.",
+        "id": "Ir. Miftadi Sudjai, M.Sc., Ph.D."
       },
       "competence": {
         "en": "Wireless Communication Networks, Telemedicine Networks & Healthcare Apps, & Techno-economic Analysis & Regulation of HealthTech",
         "id": "Jaringan Komunikasi Nirkabel, Jaringan Telemedisin & Aplikasi Layanan Kesehatan, serta Analisis Tekno-ekonomi & Regulasi Teknologi Kesehatan"
       },
       "major": {
-        "en": "Telecomunication",
+        "en": "Telecommunication",
         "id": "Teknik Telekomunikasi"
       },
       "slug": null,
@@ -47,7 +47,7 @@
         "id": "Prof. Dr. Achmad Rizal"
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Biomedical Signal Processing",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Biomedical Signal Processing",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Pengolahan Sinyal Biomedis"
       },
       "major": {
@@ -61,11 +61,11 @@
     {
       "no": "3",
       "name": {
-        "en": "Dr. Eng. Willy Anugrah C., S.T., M.T.",
-        "id": "Dr. Eng. Willy Anugrah C., S.T., M.T."
+        "en": "Dr. Eng. Willy Anugrah Cahyadi, S.T., M.T.",
+        "id": "Dr. Eng. Willy Anugrah Cahyadi, S.T., M.T."
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Social and Psychological Wellbeing of Ageing society and Disability",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Social and Psychological Well-being of Ageing society and Disability",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Kesejahteraan Sosial dan Psikologis Masyarakat Lanjut Usia dan Penyandang Disabilitas"
       },
       "major": {
@@ -83,7 +83,7 @@
         "id": "Husneni Mukhtar, S.Si., M.T., Ph.D."
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Social and Psychological Wellbeing of Ageing society and Disability",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Social and Psychological Well-being of Ageing society and Disability",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Kesejahteraan Sosial dan Psikologis Masyarakat Lanjut Usia dan Penyandang Disabilitas"
       },
       "major": {
@@ -101,7 +101,7 @@
         "id": "Dr. Hesty Susanti, S.T., M.T."
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
       },
       "major": {
@@ -119,7 +119,7 @@
         "id": "Dita Puspitasari, S.T., B.Sc., M.T."
       },
       "competence": {
-        "en": "Medical Rehabilitation Engineering & Ultrasound Diagnostics.",
+        "en": "Medical Rehabilitation Engineering & Ultrasound Diagnostics",
         "id": "Teknik Rehabilitasi Medis & Diagnostik Ultrasonografi."
       },
       "major": {
@@ -133,11 +133,11 @@
     {
       "no": "7",
       "name": {
-        "en": "Suto Setiyadi, S.T.,M.T.",
-        "id": "Suto Setiyadi, S.T.,M.T."
+        "en": "Suto Setiyadi, S.T., M.T.",
+        "id": "Suto Setiyadi, S.T., M.T."
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
       },
       "major": {
@@ -151,11 +151,11 @@
     {
       "no": "7",
       "name": {
-        "en": "dr. FENTY ALIA, M.Kes.A3M.",
-        "id": "dr. FENTY ALIA, M.Kes.A3M."
+        "en": "dr. Fenty Alia, M.Kes., A3M.",
+        "id": "dr. Fenty Alia, M.Kes., A3M."
       },
       "competence": {
-        "en": "National Medicinal Resources (Bio-diversity) Database, National Anthropometry & Genetic Database, and Social & Psychological Wellbeing of Ageing society and Disability",
+        "en": "National Medicinal Resources (Bio-diversity) Database, National Anthropometry & Genetic Database, and Social & Psychological Well-being of Ageing society and Disability",
         "id": "Basis Data Sumber Daya Obat Nasional (Keanekaragaman Hayati), Basis Data Antropometri & Genetik Nasional, serta Kesejahteraan Sosial dan Psikologis Masyarakat Lanjut Usia dan Penyandang Disabilitas"
       },
       "major": {
@@ -173,7 +173,7 @@
         "id": "Dien Rahmawati, S.Si., M.T."
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
       },
       "major": {
@@ -191,7 +191,7 @@
         "id": "Wahmisari Priharti, M.Sc., Ph.D."
       },
       "competence": {
-        "en": "Biomedical Instrumentations, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
+        "en": "Biomedical Instrumentation, Medical Imaging & Image Processing, & Ultrasound Diagnostics",
         "id": "Instrumentasi Biomedis, Pencitraan Medis & Pengolahan Citra, serta Diagnostik Ultrasonografi"
       },
       "major": {

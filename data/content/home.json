@@ -21,11 +21,11 @@
       "id": "PENGABDIAN KEPADA MASYARAKAT"
     },
     {
-      "en": "PARTNER",
+      "en": "PARTNERS",
       "id": "MITRA"
     },
     {
-      "en": "MEMBER",
+      "en": "MEMBERS",
       "id": "ANGGOTA"
     },
     {
@@ -128,7 +128,7 @@
           "id": "Sub Bidang Fokus"
         },
         "value": {
-          "en": "Intelligent Biomedical Engineering,Digital Healthcare System,Psychological Well-being.",
+          "en": "Intelligent Biomedical Engineering, Digital Healthcare System, Psychological Well-being.",
           "id": "Teknik Biomedis Cerdas, Sistem Layanan Kesehatan Digital, Kesejahteraan Psikologis."
         }
       },
@@ -138,13 +138,13 @@
           "id": "Keahlian"
         },
         "value": {
-          "en": "Biomedical Instrumentations, Innovative therapeutic design, ICT for Healthcare solutions, Techno-economic analysis of healthcare technology, Social engineering for health promotions, Social & psychological wellbeing engineering",
+          "en": "Biomedical Instrumentation, Innovative therapeutic design, ICT for Healthcare solutions, Techno-economic analysis of healthcare technology, Social engineering for health promotions, Social & psychological well-being engineering",
           "id": "Instrumentasi Biomedis, Desain terapi inovatif, TIK untuk solusi layanan kesehatan, Analisis tekno-ekonomi teknologi kesehatan, Rekayasa sosial untuk promosi kesehatan, Rekayasa kesejahteraan sosial dan psikologis"
         },
         "list": [
           {
-            "en": "Biomedical Instrumentations",
-            "id": "Instrumentasi Biomedis"
+            "en": "Biomedical Instrumentation",
+            "id": "Biomedical Instrumentation"
           },
           {
             "en": "Innovative therapeutic design",
@@ -163,8 +163,8 @@
             "id": "Rekayasa sosial untuk promosi kesehatan"
           },
           {
-            "en": "Social & psychological wellbeing engineering",
-            "id": "Rekayasa kesejahteraan sosial dan psikologis"
+            "en": "Social & psychological well-being engineering",
+            "id": "Social & psychological well-being engineering"
           }
         ]
       }
@@ -175,7 +175,7 @@
         "id": "Berikut adalah informasi tentang Center of Excellence (CoE) Biomedical & Healthcare Technology Telkom University:"
       },
       {
-        "en": "This CoE will focus on research and innovation in biomedical engineering and healthcare technology, emphasizing the socio-economic and psychological wellbeing of patients or communities.",
+        "en": "This CoE will focus on research and innovation in biomedical engineering and healthcare technology, emphasizing the socio-economic and psychological well-being of patients or communities.",
         "id": "CoE ini akan berfokus pada riset dan inovasi di bidang teknik biomedis dan teknologi layanan kesehatan, dengan penekanan pada kesejahteraan sosial-ekonomi dan psikologis pasien atau masyarakat."
       },
       {
@@ -253,7 +253,7 @@
           },
           {
             "label": {
-              "en": "Skema",
+              "en": "Scheme",
               "id": "Skema"
             },
             "value": {
@@ -267,8 +267,8 @@
               "id": "Ketua"
             },
             "value": {
-              "en": "Assoc.Prof. Le Chung Tran",
-              "id": "Assoc.Prof. Le Chung Tran"
+              "en": "Assoc. Prof. Le Chung Tran",
+              "id": "Assoc. Prof. Le Chung Tran"
             }
           },
           {
@@ -277,8 +277,8 @@
               "id": "Ko-Ketua"
             },
             "value": {
-              "en": "Miftadi S",
-              "id": "Miftadi S"
+              "en": "Miftadi Sudjai",
+              "id": "Miftadi Sudjai"
             }
           },
           {
@@ -325,7 +325,7 @@
           },
           {
             "label": {
-              "en": "Skema",
+              "en": "Scheme",
               "id": "Skema"
             },
             "value": {
@@ -349,8 +349,8 @@
               "id": "Anggota Tim"
             },
             "value": {
-              "en": "Willy AC, Wahmisari Priharti, Dien Rahmawati, Suto Setiyadi, Heru Syah Putra, Hesty Susanti, & Than Le Hoang",
-              "id": "Willy AC, Wahmisari Priharti, Dien Rahmawati, Suto Setiyadi, Heru Syah Putra, Hesty Susanti, & Than Le Hoang"
+              "en": "Willy Anugrah Cahyadi, Wahmisari Priharti, Dien Rahmawati, Suto Setiyadi, Heru Syah Putra, Hesty Susanti, & Thanh Le Hoang",
+              "id": "Willy Anugrah Cahyadi, Wahmisari Priharti, Dien Rahmawati, Suto Setiyadi, Heru Syah Putra, Hesty Susanti, & Thanh Le Hoang"
             }
           },
           {
@@ -391,8 +391,8 @@
           "id": "Tahun ke-1"
         },
         "title": {
-          "en": "PLAN : Poertable Low-cost AI-guided Tool for Assistive Navigation of Vision-impaired People.",
-          "id": "PLAN : Alat Portabel Berbiaya Rendah Berpemandu AI untuk Navigasi Penyandang Tunanetra."
+          "en": "PLAN: Portable Low-cost AI-guided Tool for Assistive Navigation of Vision-impaired People.",
+          "id": "PLAN: Alat Portabel Berbiaya Rendah Berpemandu AI untuk Navigasi Penyandang Tunanetra."
         },
         "fields": [
           {
@@ -407,7 +407,7 @@
           },
           {
             "label": {
-              "en": "Skema",
+              "en": "Scheme",
               "id": "Skema"
             },
             "value": {
@@ -463,13 +463,13 @@
               "id": "Pendana"
             },
             "value": {
-              "en": "DRTPM.",
-              "id": "DRTPM."
+              "en": "DRTPM",
+              "id": "DRTPM"
             }
           },
           {
             "label": {
-              "en": "Skema",
+              "en": "Scheme",
               "id": "Skema"
             },
             "value": {
@@ -540,7 +540,7 @@
   },
   "partners": {
     "heading": {
-      "en": "PARTNER",
+      "en": "PARTNERS",
       "id": "MITRA"
     },
     "domestic": {
@@ -583,7 +583,7 @@
   },
   "labels": {
     "members": {
-      "en": "Member",
+      "en": "Members",
       "id": "Anggota"
     },
     "noImage": {
@@ -595,7 +595,7 @@
       "id": "Lihat profil"
     },
     "back": {
-      "en": "Back to members",
+      "en": "Back to Members",
       "id": "Kembali ke anggota"
     }
   }

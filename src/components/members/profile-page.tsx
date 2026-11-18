@@ -22,32 +22,42 @@ import {
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, hrefs, memberProfiles, members, t, ui } from "@/lib/content";
+import { titleCase } from "@/lib/text";
 
 export function MemberBreadcrumb({
   locale,
   current,
 }: {
   locale: Locale;
-  current: string;
+  current?: string;
 }) {
+  // On the members page itself the list ends at "Members"; on a profile page it ends at the person's name.
   return (
     <Breadcrumb>
       <BreadcrumbList>
         <BreadcrumbItem>
           <BreadcrumbLink render={<Link href={hrefs.home(locale)} />}>
-            {t(ui.homeLabel, locale)}
+            {titleCase(t(home.menu[0], locale))}
           </BreadcrumbLink>
         </BreadcrumbItem>
         <BreadcrumbSeparator />
         <BreadcrumbItem>
-          <BreadcrumbLink render={<Link href={hrefs.members(locale)} />}>
-            {t(members.heading, locale)}
-          </BreadcrumbLink>
+          {current ? (
+            <BreadcrumbLink render={<Link href={hrefs.members(locale)} />}>
+              {t(members.heading, locale)}
+            </BreadcrumbLink>
+          ) : (
+            <BreadcrumbPage>{t(members.heading, locale)}</BreadcrumbPage>
+          )}
         </BreadcrumbItem>
-        <BreadcrumbSeparator />
-        <BreadcrumbItem>
-          <BreadcrumbPage>{current}</BreadcrumbPage>
-        </BreadcrumbItem>
+        {current ? (
+          <>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbPage>{current}</BreadcrumbPage>
+            </BreadcrumbItem>
+          </>
+        ) : null}
       </BreadcrumbList>
     </Breadcrumb>
   );
