@@ -67,7 +67,7 @@ export function GalleryBlock({
 }: {
   anchor: string;
   layout?: "carousel" | "grid";
-  tone?: "plain" | "muted";
+  tone?: "plain" | "muted" | "dark";
   locale: Locale;
 }) {
   const items = home.training.items;
@@ -75,6 +75,7 @@ export function GalleryBlock({
   return (
     <Section
       anchor={anchor}
+      backdrop={images["poster-usg.png"]}
       title={t(home.training.heading, locale)}
       tone={tone}
     >

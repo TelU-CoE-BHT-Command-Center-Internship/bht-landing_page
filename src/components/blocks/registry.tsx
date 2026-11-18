@@ -19,6 +19,9 @@ export function renderBlock(
 ) {
   const key = `${block.type}-${block.anchor}`;
   const tone = index % 2 === 1 ? "plain" : "muted";
+  // Training/Seminar and Members are dark bands over a blurred photo
+  const dark =
+    block.type === "gallery" || block.type === "members" ? "dark" : tone;
 
   switch (block.type) {
     case "hero":
@@ -38,7 +41,7 @@ export function renderBlock(
           anchor={block.anchor}
           key={key}
           layout={block.layout === "grid" ? "grid" : "carousel"}
-          tone={tone}
+          tone={dark}
           locale={locale}
         />
       );
@@ -67,7 +70,7 @@ export function renderBlock(
           anchor={block.anchor}
           key={key}
           locale={locale}
-          tone={tone}
+          tone={dark}
         />
       );
     case "contact":

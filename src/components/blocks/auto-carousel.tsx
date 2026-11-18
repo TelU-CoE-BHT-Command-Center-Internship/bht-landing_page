@@ -63,8 +63,8 @@ export function AutoCarousel({
       </CarouselContent>
       {items.length > 1 ? (
         <div className="mt-5 flex justify-center gap-3">
-          <CarouselPrevious className="static inset-auto my-0 translate-y-0" />
-          <CarouselNext className="static inset-auto my-0 translate-y-0" />
+          <CarouselPrevious className="static inset-auto my-0 translate-y-0 text-foreground" />
+          <CarouselNext className="static inset-auto my-0 translate-y-0 text-foreground" />
         </div>
       ) : null}
     </Carousel>

@@ -63,10 +63,15 @@ export function MembersBlock({
   anchor: string;
   layout?: "carousel" | "grid";
   locale: Locale;
-  tone?: "plain" | "muted";
+  tone?: "plain" | "muted" | "dark";
 }) {
   return (
-    <Section anchor={anchor} title={t(members.heading, locale)} tone={tone}>
+    <Section
+      anchor={anchor}
+      backdrop={images["hero-bg.png"]}
+      title={t(members.heading, locale)}
+      tone={tone}
+    >
       {layout === "grid" ? (
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {members.rows.map((member) => (
@@ -90,7 +95,7 @@ export function MembersBlock({
       )}
       {layout === "carousel" ? (
         <Button
-          className="w-fit"
+          className="w-fit text-foreground"
           nativeButton={false}
           render={<Link href={hrefs.members(locale)} />}
           variant="outline"
