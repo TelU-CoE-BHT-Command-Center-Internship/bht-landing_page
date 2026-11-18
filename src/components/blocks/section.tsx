@@ -37,12 +37,12 @@ export function Section({
           <Image
             alt=""
             aria-hidden="true"
-            className="-z-20 scale-125 object-cover opacity-70 blur-2xl"
+            className="-z-20 scale-110 object-cover blur-sm"
             fill
             sizes="100vw"
             src={backdrop}
           />
-          <div className="absolute inset-0 -z-10 bg-primary/80" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-b from-primary/85 via-primary/65 to-primary/85" />
         </>
       ) : null}
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 sm:px-6">

@@ -23,16 +23,16 @@ import assistiveNavigation from "@data/assets/stock/assistive-navigation.webp";
 import elderRehabilitation from "@data/assets/stock/elder-rehabilitation.webp";
 import healthyAgeing from "@data/assets/stock/healthy-ageing.webp";
 import labHero from "@data/assets/stock/lab-hero.jpg";
-import labTeam from "@data/assets/stock/lab-team.webp";
+import medicalTraining from "@data/assets/stock/medical-training.webp";
+import researchCollaboration from "@data/assets/stock/research-collaboration.webp";
 import tideEye from "@data/assets/stock/tide-eye.webp";
-import ultrasoundTraining from "@data/assets/stock/ultrasound-training.webp";
 import type { StaticImageData } from "next/image";
 
 // File names in data/content/*.json point at these imports. Add an image here to make it usable from the content files.
 export const images: Record<string, StaticImageData> = {
   "lab-hero.jpg": labHero,
-  "lab-team.webp": labTeam,
-  "ultrasound-training.webp": ultrasoundTraining,
+  "medical-training.webp": medicalTraining,
+  "research-collaboration.webp": researchCollaboration,
   "tide-eye.webp": tideEye,
   "healthy-ageing.webp": healthyAgeing,
   "assistive-navigation.webp": assistiveNavigation,

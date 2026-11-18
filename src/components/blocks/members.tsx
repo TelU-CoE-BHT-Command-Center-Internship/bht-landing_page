@@ -68,7 +68,7 @@ export function MembersBlock({
   return (
     <Section
       anchor={anchor}
-      backdrop={images["lab-team.webp"]}
+      backdrop={images["research-collaboration.webp"]}
       title={t(members.heading, locale)}
       tone={tone}
     >
