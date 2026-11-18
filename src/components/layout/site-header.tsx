@@ -46,7 +46,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   );
 
   return (
-    <header className="sticky top-0 z-50 border-t-4 border-brand-red bg-primary text-primary-foreground">
+    <header className="sticky top-0 z-50 border-t-4 border-b border-brand-red border-b-primary-foreground/10 bg-primary/75 text-primary-foreground backdrop-blur-md">
       <div className="flex h-16 w-full items-center gap-4 px-4 sm:px-6 lg:px-8">
         <a
           aria-label={t(ui.homeLabel, locale)}

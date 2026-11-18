@@ -1,68 +1,52 @@
 import Image from "next/image";
 import { MarqueeRow } from "@/components/blocks/marquee-row";
-import { Section } from "@/components/blocks/section";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
-import { partnerRows } from "@/lib/assets";
-import { home, t, ui } from "@/lib/content";
+import { partnerLogos } from "@/lib/assets";
+import { home, t } from "@/lib/content";
+import { titleCase } from "@/lib/text";
 
-const rowLabel = {
-  universities: ui.partnersUniversities,
-  hospitals: ui.partnersHospitals,
-};
-
-// Partners in rows by kind (universities, hospitals and associations). Each row glides on its own, the first to the left, the
-// next to the right, and so on. A badge on each logo keeps the old site's split into domestic and international.
+// All partner logos in one full-width band that glides to the left, a dot between logos (the ribbon of the AILO site).
 export function PartnersBlock({
   anchor,
   locale,
-  tone,
 }: {
   anchor: string;
   locale: Locale;
   tone?: "plain" | "muted";
 }) {
-  const partners = home.partners;
+  const heading = titleCase(t(home.partners.heading, locale));
 
   return (
-    <Section anchor={anchor} title={t(partners.heading, locale)} tone={tone}>
-      <div className="flex flex-col gap-8">
-        {partnerRows.map((row, rowIndex) => (
-          <div className="flex flex-col gap-3" key={row.id}>
-            <h3 className="text-lg font-semibold text-primary">
-              {t(rowLabel[row.id], locale)}
-            </h3>
-            <MarqueeRow
-              direction={rowIndex % 2 === 0 ? "left" : "right"}
-              label={t(rowLabel[row.id], locale)}
-              speed={rowIndex % 2 === 0 ? 0.8 : 0.6}
-            >
-              {row.logos.map((logo) => (
-                <Card className="h-full" key={logo.name}>
-                  <CardContent className="flex h-full flex-col items-center justify-between gap-4">
-                    <Image
-                      alt={logo.name}
-                      className="h-24 w-full object-contain"
-                      src={logo.image}
-                    />
-                    <Badge variant="outline">
-                      {t(
-                        partners[
-                          logo.group === "domestic"
-                            ? "domestic"
-                            : "international"
-                        ],
-                        locale,
-                      )}
-                    </Badge>
-                  </CardContent>
-                </Card>
-              ))}
-            </MarqueeRow>
-          </div>
-        ))}
+    <section
+      aria-labelledby={`${anchor}-title`}
+      className="bg-background pt-16 md:pt-20"
+      id={anchor}
+    >
+      <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
+        <h2
+          className="text-2xl font-bold tracking-tight text-primary md:text-3xl"
+          id={`${anchor}-title`}
+        >
+          {heading}
+        </h2>
       </div>
-    </Section>
+      <div className="w-full bg-accent py-6">
+        <MarqueeRow label={heading} speed={0.7}>
+          {partnerLogos.map((logo) => (
+            <div className="flex items-center gap-10 pr-10" key={logo.name}>
+              <Image
+                alt={logo.name}
+                className="h-14 w-auto max-w-48 object-contain"
+                src={logo.image}
+              />
+              <span
+                aria-hidden="true"
+                className="size-2 shrink-0 rounded-full bg-brand-red"
+              />
+            </div>
+          ))}
+        </MarqueeRow>
+      </div>
+    </section>
   );
 }

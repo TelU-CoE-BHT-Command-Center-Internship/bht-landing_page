@@ -23,14 +23,14 @@ type MarqueeRowProps = {
 // are repeated until the row is long enough to loop; the repeats are hidden from screen readers. It pauses under the pointer,
 // can be dragged, and stands still for visitors who ask for reduced motion.
 export function MarqueeRow({
-  basis = "basis-1/2 sm:basis-1/3 lg:basis-1/5",
+  basis = "basis-auto",
   children,
   direction = "left",
   label,
   speed = 0.8,
 }: MarqueeRowProps) {
   const items = Children.toArray(children);
-  const copies = Math.max(1, Math.ceil(8 / Math.max(items.length, 1)));
+  const copies = Math.max(1, Math.ceil(14 / Math.max(items.length, 1)));
   const plugins = useMemo(() => {
     if (
       typeof window !== "undefined" &&

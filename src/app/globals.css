@@ -99,7 +99,7 @@
     min-width: 320px;
     scroll-behavior: smooth;
     scroll-padding-top: 4.5rem;
-    overscroll-behavior-y: none;
+    background-color: var(--primary);
   }
   body {
     @apply bg-background text-foreground antialiased;

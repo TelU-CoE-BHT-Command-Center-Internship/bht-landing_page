@@ -44,52 +44,15 @@ export const brandIcons = {
   university: teluBlue,
 };
 
-export type PartnerLogo = {
-  name: string;
-  image: StaticImageData;
-  group: "domestic" | "international";
-};
+export type PartnerLogo = { name: string; image: StaticImageData };
 
-// Partners sorted into rows by what kind of organization they are. Each row moves on its own in the partners block.
-export const partnerRows: {
-  id: "universities" | "hospitals";
-  logos: PartnerLogo[];
-}[] = [
-  {
-    id: "universities",
-    logos: [
-      { name: "Universitas Padjadjaran", image: unpad, group: "domestic" },
-      { name: "Institut Teknologi Bandung", image: itb, group: "domestic" },
-      {
-        name: "Universiti Teknologi Malaysia",
-        image: utm,
-        group: "international",
-      },
-      {
-        name: "University of Wollongong Australia",
-        image: uow,
-        group: "international",
-      },
-      {
-        name: "Universiti Malaysia Pahang Al-Sultan Abdullah",
-        image: umpsa,
-        group: "international",
-      },
-    ],
-  },
-  {
-    id: "hospitals",
-    logos: [
-      {
-        name: "RSUP Dr. Hasan Sadikin Bandung",
-        image: rshs,
-        group: "domestic",
-      },
-      {
-        name: "Ikatan Perawat Gerontik Indonesia (IPEGERI)",
-        image: ipegeri,
-        group: "domestic",
-      },
-    ],
-  },
+// Partner logos in the order they appear in the band: universities first, then the hospital and the association.
+export const partnerLogos: PartnerLogo[] = [
+  { name: "Universitas Padjadjaran", image: unpad },
+  { name: "Institut Teknologi Bandung", image: itb },
+  { name: "Universiti Teknologi Malaysia", image: utm },
+  { name: "University of Wollongong Australia", image: uow },
+  { name: "Universiti Malaysia Pahang Al-Sultan Abdullah", image: umpsa },
+  { name: "RSUP Dr. Hasan Sadikin Bandung", image: rshs },
+  { name: "Ikatan Perawat Gerontik Indonesia (IPEGERI)", image: ipegeri },
 ];
