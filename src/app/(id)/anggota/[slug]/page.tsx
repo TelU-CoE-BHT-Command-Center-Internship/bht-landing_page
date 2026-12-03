@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProfilePage } from "@/components/pages/profile-page";
-import { memberProfiles, t } from "@/lib/content";
+import { hrefs, memberProfiles, t } from "@/lib/content";
+import { pageAlternates } from "@/lib/metadata";
 
 type Params = Promise<{ slug: string }>;
 
@@ -18,7 +19,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const profile = memberProfiles[slug];
-  return { title: profile ? t(profile.name, "id") : undefined };
+  return {
+    title: profile ? t(profile.name, "id") : undefined,
+    alternates: pageAlternates("id", (l) => hrefs.member(l, slug)),
+  };
 }
 
 export default async function Page({ params }: { params: Params }) {

@@ -23,27 +23,15 @@ import {
 } from "@/components/ui/sheet";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
-import { home, hrefs, layout, t, ui } from "@/lib/content";
-import { titleCase } from "@/lib/text";
-
-type NavLink = { label: string; href: string };
-type Entry = NavLink | { label: string; items: NavLink[] };
+import { hrefs, t, ui } from "@/lib/content";
+import { navEntries } from "@/lib/navigation";
 
 const triggerClass =
   "bg-transparent text-primary-foreground hover:bg-primary-foreground/10 focus:bg-primary-foreground/10 data-popup-open:bg-primary-foreground/10 data-open:bg-primary-foreground/10";
 
-// Menu: the old site's entries in title case. Training/Seminar, Research and Community Service sit under one group, Activities.
 export function SiteHeader({ locale }: { locale: Locale }) {
   const base = hrefs.home(locale);
-  const link = (entry: { menu?: number; anchor?: string }): NavLink => ({
-    label: titleCase(t(home.menu[entry.menu ?? 0], locale)),
-    href: `${base}#${entry.anchor ?? "top"}`,
-  });
-  const entries: Entry[] = layout.nav.map((entry) =>
-    entry.items
-      ? { label: t(ui.activities, locale), items: entry.items.map(link) }
-      : link(entry),
-  );
+  const entries = navEntries(locale);
 
   return (
     <header className="sticky top-0 z-50 border-b border-primary-foreground/10 bg-primary/75 text-primary-foreground backdrop-blur-md">

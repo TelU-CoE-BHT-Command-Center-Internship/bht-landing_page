@@ -19,4 +19,8 @@ export const COE_BHT_LINKS = {
 // Set NEXT_PUBLIC_NEXUS_URL at build time (Vercel project setting) to show an "Open BHT-Nexus" button.
 export const COE_BHT_NEXUS_URL = process.env.NEXT_PUBLIC_NEXUS_URL ?? "";
 
+// Public address of this site, used in canonical links, the link preview, the site map and robots.txt.
+export const COE_BHT_SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://coe-bht.vercel.app";
+
 export const MAP_STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";
