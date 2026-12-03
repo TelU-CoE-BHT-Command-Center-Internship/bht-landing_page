@@ -1,1 +1,2 @@
-export type Locale = "en" | "id";
+export const LOCALES = ["id", "en"] as const;
+export type Locale = (typeof LOCALES)[number];

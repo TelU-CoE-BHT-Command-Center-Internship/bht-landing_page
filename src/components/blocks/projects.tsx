@@ -1,3 +1,4 @@
+import { CAROUSEL_DELAY_MS } from "@configs/motion";
 import Image from "next/image";
 import { AutoCarousel } from "@/components/shared/auto-carousel";
 import { Section } from "@/components/shared/section";
@@ -32,7 +33,7 @@ export function ProjectsBlock({
             ? "basis-[calc(100%-32px)] lg:basis-[calc(50%-16px)]"
             : "basis-[calc(100%-32px)]"
         }
-        delay={6000}
+        delay={CAROUSEL_DELAY_MS.projects}
         label={t(data.heading, locale)}
       >
         {data.items.map((project) => (

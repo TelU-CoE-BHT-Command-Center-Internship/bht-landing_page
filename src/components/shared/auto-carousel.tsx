@@ -1,5 +1,10 @@
 "use client";
 
+import {
+  CAROUSEL_DELAY_MS,
+  CAROUSEL_EDGE_OFFSET_PX,
+  CAROUSEL_MIN_SLIDES,
+} from "@configs/motion";
 import Autoplay from "embla-carousel-autoplay";
 import { Children, useMemo } from "react";
 import {
@@ -20,12 +25,9 @@ type AutoCarouselProps = {
   label: string;
 };
 
-// The viewport reaches past the text column by this much (16 px, the gap between two cards), and the first card is placed at
+// The viewport reaches past the text column by the edge offset (the gap between two cards), and the first card is placed at
 // that distance, so cards that leave or enter fade out in the margin instead of being cut at a hard edge.
-const edgeOffset = () => 16;
-
-// The slides are repeated until there are at least this many, so that the ring can close even when only a few items exist.
-const MIN_SLIDES = 8;
+const edgeOffset = () => CAROUSEL_EDGE_OFFSET_PX;
 
 // A shadcn Carousel that moves by itself, can be dragged with the mouse or a finger, and turns in an endless circle: after the
 // last slide comes the first, and dragging backwards from the first reaches the last. Repeated slides are hidden from screen
@@ -33,11 +35,12 @@ const MIN_SLIDES = 8;
 export function AutoCarousel({
   basis = "basis-[calc(100%-32px)] md:basis-[calc(50%-16px)] lg:basis-[calc(33.333%-10.67px)]",
   children,
-  delay = 4500,
+  delay = CAROUSEL_DELAY_MS.default,
   label,
 }: AutoCarouselProps) {
   const items = Children.toArray(children);
-  const copies = items.length > 1 ? Math.ceil(MIN_SLIDES / items.length) : 1;
+  const copies =
+    items.length > 1 ? Math.ceil(CAROUSEL_MIN_SLIDES / items.length) : 1;
   const plugins = useMemo(() => {
     if (
       typeof window !== "undefined" &&

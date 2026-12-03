@@ -1,5 +1,6 @@
 "use client";
 
+import { MARQUEE_MIN_ITEMS, MARQUEE_SPEED } from "@configs/motion";
 import AutoScroll from "embla-carousel-auto-scroll";
 import { Children, useMemo } from "react";
 import {
@@ -27,10 +28,13 @@ export function MarqueeRow({
   children,
   direction = "left",
   label,
-  speed = 0.8,
+  speed = MARQUEE_SPEED.default,
 }: MarqueeRowProps) {
   const items = Children.toArray(children);
-  const copies = Math.max(1, Math.ceil(14 / Math.max(items.length, 1)));
+  const copies = Math.max(
+    1,
+    Math.ceil(MARQUEE_MIN_ITEMS / Math.max(items.length, 1)),
+  );
   const plugins = useMemo(() => {
     if (
       typeof window !== "undefined" &&

@@ -9,8 +9,10 @@ Needs Node 24.
 ```bash
 npm install
 npm run dev
-npm run lint && npm run typecheck && npm run build
+npm run check:data && npm run lint && npm run typecheck && npm run build
 ```
+
+`npm run check:data` checks every file in `data/content/` and `data/layout/` against its schema in `data/schemas/`, and that image keys, menu entries and member profiles point at something that exists.
 
 ## Folders
 
@@ -25,7 +27,11 @@ npm run lint && npm run typecheck && npm run build
 | `src/lib/`, `src/i18n/` | Content reading, image registry, helpers, languages |
 | `data/layout/` | Menu and order of the home page sections |
 | `data/content/` | Text in both languages, members, partners |
+| `data/schemas/` | JSON Schema of each data file, shared with the BHT-Nexus editor |
 | `data/assets/` | Images |
-| `configs/` | Site settings |
+| `configs/` | Settings: `site.ts` (addresses, map, search preview), `routes.ts` (page addresses), `motion.ts` (timings), `text.ts` (title case words) |
+| `scripts/` | `validate-data.mjs` and the map worker copy |
+
+Rules for the three kinds of file: text, lists and numbers that an editor changes are data in `data/`; values that a developer tunes are settings in `configs/`; `src/` holds logic only. All code comments are in English.
 
 `NEXT_PUBLIC_NEXUS_URL`, set at build time, adds a button that opens BHT-Nexus. `NEXT_PUBLIC_SITE_URL` replaces the public address used in canonical links, the link preview, the site map and `robots.txt`.

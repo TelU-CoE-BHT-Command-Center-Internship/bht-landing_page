@@ -1,11 +1,14 @@
+import { SITE_TITLE_SUFFIX } from "@configs/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { inter } from "@/app/fonts";
 import { Button } from "@/components/ui/button";
-import { ui } from "@/lib/content";
+import { hrefs, ui } from "@/lib/content";
 import "./globals.css";
 
-export const metadata: Metadata = { title: "404 | CoE BHT" };
+export const metadata: Metadata = {
+  title: `${ui.notFoundTitle.en} | ${SITE_TITLE_SUFFIX}`,
+};
 
 // A URL that matches no page at all. It has no site layout, so it offers both home pages by hand.
 export default function GlobalNotFound() {
@@ -20,12 +23,15 @@ export default function GlobalNotFound() {
             {ui.notFoundBody.en} {ui.notFoundBody.id}
           </p>
           <div className="flex gap-3">
-            <Button nativeButton={false} render={<Link href="/en" />}>
+            <Button
+              nativeButton={false}
+              render={<Link href={hrefs.home("en")} />}
+            >
               {ui.languageName.en}
             </Button>
             <Button
               nativeButton={false}
-              render={<Link href="/" />}
+              render={<Link href={hrefs.home("id")} />}
               variant="outline"
             >
               {ui.languageName.id}

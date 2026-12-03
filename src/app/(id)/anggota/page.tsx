@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { MembersPage } from "@/components/pages/members-page";
-import { hrefs, t, ui } from "@/lib/content";
+import { hrefs, members, t, ui } from "@/lib/content";
 import { pageAlternates } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   alternates: pageAlternates("id", hrefs.members),
-  title: "Anggota",
+  title: t(members.heading, "id"),
   description: t(ui.membersPageDescription, "id"),
 };
 

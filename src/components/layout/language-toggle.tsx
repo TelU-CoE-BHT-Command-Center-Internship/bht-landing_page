@@ -3,7 +3,7 @@
 import { Languages } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import type { Locale } from "@/i18n/locales";
+import { LOCALES, type Locale } from "@/i18n/locales";
 import { alternatePath } from "@/lib/content";
 
 // A segmented switch, ID and EN, with a language icon. Choosing the other side opens the same page in that language.
@@ -30,7 +30,7 @@ export function LanguageToggle({
         spacing={0}
         value={[locale]}
       >
-        {(["id", "en"] as const).map((code) => (
+        {LOCALES.map((code) => (
           <ToggleGroupItem
             className="h-7 rounded-full! px-3 text-xs font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground aria-pressed:bg-primary-foreground aria-pressed:text-primary"
             key={code}

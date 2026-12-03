@@ -1,3 +1,4 @@
+import { MARQUEE_SPEED } from "@configs/motion";
 import Image from "next/image";
 import { MarqueeRow } from "@/components/shared/marquee-row";
 import type { Locale } from "@/i18n/locales";
@@ -30,7 +31,7 @@ export function PartnersBlock({
         </h2>
       </div>
       <div className="w-full bg-accent py-6">
-        <MarqueeRow label={heading} speed={0.7}>
+        <MarqueeRow label={heading} speed={MARQUEE_SPEED.partners}>
           {partners.map((logo) => (
             <div className="flex items-center pr-16" key={logo.name}>
               <Image

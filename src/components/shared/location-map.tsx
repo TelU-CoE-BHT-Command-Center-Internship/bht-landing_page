@@ -2,6 +2,7 @@
 
 import "maplibre-gl/dist/maplibre-gl.css";
 
+import { MAP_SETTINGS } from "@configs/site";
 import { useEffect, useRef, useState } from "react";
 
 type MapStatus = "error" | "idle" | "loading" | "ready";
@@ -43,7 +44,7 @@ export function LocationMapClient({
       setStatus("loading");
       loadingTimeout = setTimeout(() => {
         if (!(disposed || loaded)) setStatus("error");
-      }, 30_000);
+      }, MAP_SETTINGS.loadTimeoutMs);
 
       try {
         const maplibre = await import("maplibre-gl");
@@ -55,11 +56,11 @@ export function LocationMapClient({
           container,
           cooperativeGestures: true,
           dragRotate: false,
-          maxZoom: 18,
-          minZoom: 11,
+          maxZoom: MAP_SETTINGS.maxZoom,
+          minZoom: MAP_SETTINGS.minZoom,
           pitchWithRotate: false,
           style: styleUrl,
-          zoom: 16,
+          zoom: MAP_SETTINGS.zoom,
         });
 
         const handleReady = () => {
@@ -86,7 +87,10 @@ export function LocationMapClient({
           "top-left",
         );
 
-        marker = new maplibre.Marker({ color: "#ec3237", scale: 1.05 })
+        marker = new maplibre.Marker({
+          color: MAP_SETTINGS.markerColor,
+          scale: MAP_SETTINGS.markerScale,
+        })
           .setLngLat([longitude, latitude])
           .addTo(map);
         const markerElement = marker.getElement();
@@ -119,7 +123,7 @@ export function LocationMapClient({
         observer.disconnect();
         void initializeMap();
       },
-      { rootMargin: "400px 0px" },
+      { rootMargin: MAP_SETTINGS.preloadMargin },
     );
     observer.observe(container);
 

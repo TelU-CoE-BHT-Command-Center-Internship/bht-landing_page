@@ -1,3 +1,4 @@
+import { ROUTES } from "@configs/routes";
 import home from "@data/content/home.json";
 import profiles from "@data/content/member-profiles.json";
 import members from "@data/content/members.json";
@@ -29,23 +30,23 @@ export const memberProfiles = profiles as Record<string, Profile>;
 export { home, layout, members, partners, ui };
 
 export const hrefs = {
-  home: (locale: Locale) => (locale === "id" ? "/" : "/en"),
-  members: (locale: Locale) => (locale === "id" ? "/anggota" : "/en/members"),
-  member: (locale: Locale, slug: string) =>
-    locale === "id" ? `/anggota/${slug}` : `/en/members/${slug}`,
-  nexus: (locale: Locale) => (locale === "id" ? "/nexus" : "/en/nexus"),
+  home: (locale: Locale) => ROUTES.home[locale],
+  members: (locale: Locale) => ROUTES.members[locale],
+  member: (locale: Locale, slug: string) => `${ROUTES.members[locale]}/${slug}`,
+  nexus: (locale: Locale) => ROUTES.nexus[locale],
 };
 
-// The same page in the other language, for the language switch.
+// The same page in the other language, for the language switch. Pages under a route keep their rest of the path.
 export function alternatePath(pathname: string): string {
-  if (pathname === "/") return "/en";
-  if (pathname === "/en") return "/";
-  if (pathname.startsWith("/en/members"))
-    return pathname.replace("/en/members", "/anggota");
-  if (pathname.startsWith("/anggota"))
-    return pathname.replace("/anggota", "/en/members");
-  if (pathname === "/en/nexus") return "/nexus";
-  if (pathname === "/nexus") return "/en/nexus";
+  for (const [name, route] of Object.entries(ROUTES)) {
+    if (pathname === route.id) return route.en;
+    if (pathname === route.en) return route.id;
+    if (name === "home") continue;
+    if (pathname.startsWith(`${route.id}/`))
+      return route.en + pathname.slice(route.id.length);
+    if (pathname.startsWith(`${route.en}/`))
+      return route.id + pathname.slice(route.en.length);
+  }
   return pathname.startsWith("/en")
     ? pathname.slice(3) || "/"
     : `/en${pathname}`;

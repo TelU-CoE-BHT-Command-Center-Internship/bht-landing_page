@@ -1,5 +1,6 @@
 "use client";
 
+import { TYPING_MS } from "@configs/motion";
 import { useEffect, useState } from "react";
 
 // The old site's typed line: it types each phrase, holds it, deletes it and moves on. Plain text, not a button or a badge.
@@ -17,9 +18,9 @@ export function RotatingText({ phrases }: { phrases: string[] }) {
   useEffect(() => {
     if (still) return;
     const phrase = phrases[phraseIndex] ?? "";
-    let delay = deleting ? 35 : 70;
-    if (!deleting && typed === phrase.length) delay = 1800;
-    if (deleting && typed === 0) delay = 350;
+    let delay = deleting ? TYPING_MS.erase : TYPING_MS.type;
+    if (!deleting && typed === phrase.length) delay = TYPING_MS.hold;
+    if (deleting && typed === 0) delay = TYPING_MS.pause;
 
     const timer = setTimeout(() => {
       if (!deleting && typed < phrase.length) setTyped(typed + 1);

@@ -1,3 +1,5 @@
+import { CAROUSEL_DELAY_MS } from "@configs/motion";
+import { NAME_TITLES } from "@configs/text";
 import type { StaticImageData } from "next/image";
 import Link from "next/link";
 import { AutoCarousel } from "@/components/shared/auto-carousel";
@@ -10,9 +12,11 @@ import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, hrefs, type MemberRow, members, t, ui } from "@/lib/content";
 
+const titlePattern = new RegExp(`\\b(${NAME_TITLES.join("|")})\\.?`, "g");
+
 const initials = (name: string) =>
   name
-    .replace(/\b(Prof|Dr|Ir|dr|Eng|Assoc)\.?/g, "")
+    .replace(titlePattern, "")
     .split(/[\s,.]+/)
     .filter((part) => /^[A-Z]/.test(part))
     .slice(0, 2)
@@ -86,7 +90,10 @@ export function MembersBlock({
           ))}
         </div>
       ) : (
-        <AutoCarousel delay={3800} label={t(members.heading, locale)}>
+        <AutoCarousel
+          delay={CAROUSEL_DELAY_MS.members}
+          label={t(members.heading, locale)}
+        >
           {members.rows.map((member) => (
             <MemberCard
               key={`${member.no}-${member.name.en}`}
