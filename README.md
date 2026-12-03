@@ -28,4 +28,4 @@ npm run lint && npm run typecheck && npm run build
 | `data/assets/` | Images |
 | `configs/` | Site settings |
 
-`NEXT_PUBLIC_NEXUS_URL`, set at build time, adds a button that opens BHT-Nexus.
+`NEXT_PUBLIC_NEXUS_URL`, set at build time, adds a button that opens BHT-Nexus. `NEXT_PUBLIC_SITE_URL` replaces the public address used in canonical links, the link preview, the site map and `robots.txt`.

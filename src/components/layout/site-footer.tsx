@@ -5,6 +5,7 @@ import { LinkButtons } from "@/components/shared/link-buttons";
 import { Separator } from "@/components/ui/separator";
 import type { Locale } from "@/i18n/locales";
 import { home, hrefs, t, ui } from "@/lib/content";
+import { navEntries } from "@/lib/navigation";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const contact = home.contact;
@@ -35,6 +36,22 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <LinkButtons locale={locale} size="sm" variant="secondary" />
         </div>
       </div>
+      <nav
+        aria-label={t(ui.mainNavigation, locale)}
+        className="mx-auto flex w-full max-w-6xl flex-wrap gap-x-6 gap-y-2 px-4 pb-8 text-sm sm:px-6"
+      >
+        {navEntries(locale)
+          .flatMap((entry) => ("items" in entry ? entry.items : entry))
+          .map((item) => (
+            <a
+              className="underline-offset-4 hover:underline"
+              href={item.href}
+              key={item.href}
+            >
+              {item.label}
+            </a>
+          ))}
+      </nav>
       <Separator className="bg-primary-foreground/20" />
       <p className="mx-auto w-full max-w-6xl px-4 py-4 text-xs text-primary-foreground/80 sm:px-6">
         © {new Date().getFullYear()} {t(ui.rights, locale)}

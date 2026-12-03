@@ -1,12 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { SiteDocument } from "@/components/layout/site-document";
-import { home, t, ui } from "@/lib/content";
+import { siteMetadata } from "@/lib/metadata";
 import "../globals.css";
 
-export const metadata: Metadata = {
-  title: { default: t(ui.siteName, "id"), template: "%s | CoE BHT" },
-  description: t(home.about.paragraphs[1], "id"),
-};
+export const metadata: Metadata = siteMetadata("id");
 
 export const viewport: Viewport = {
   colorScheme: "light",
