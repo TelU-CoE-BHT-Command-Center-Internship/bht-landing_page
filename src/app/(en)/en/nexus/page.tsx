@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { NexusNotice } from "@/components/nexus-notice";
+import { NexusNotice } from "@/components/pages/nexus-notice";
 import { t, ui } from "@/lib/content";
 
 export const metadata: Metadata = {

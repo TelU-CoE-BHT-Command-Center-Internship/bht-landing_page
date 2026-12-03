@@ -1,6 +1,7 @@
 import home from "@data/content/home.json";
 import profiles from "@data/content/member-profiles.json";
 import members from "@data/content/members.json";
+import partners from "@data/content/partners.json";
 import ui from "@data/content/ui.json";
 import layout from "@data/layout/home.json";
 import type { Locale } from "@/i18n/locales";
@@ -25,7 +26,7 @@ export type Profile = {
 };
 
 export const memberProfiles = profiles as Record<string, Profile>;
-export { home, layout, members, ui };
+export { home, layout, members, partners, ui };
 
 export const hrefs = {
   home: (locale: Locale) => (locale === "id" ? "/" : "/en"),

@@ -199,7 +199,7 @@
           "en": "Closed",
           "id": "Ditutup"
         },
-        "poster": "poster-semnas.png"
+        "poster": "national-seminar.png"
       },
       {
         "title": {
@@ -210,7 +210,7 @@
           "en": "Coming Soon",
           "id": "Segera Hadir"
         },
-        "poster": "poster-usg.png"
+        "poster": "ultrasound-training.png"
       },
       {
         "title": {
@@ -221,7 +221,7 @@
           "en": "Coming Soon",
           "id": "Segera Hadir"
         },
-        "poster": "poster-telemedicine.png"
+        "poster": "telemedicine-course.png"
       }
     ]
   },

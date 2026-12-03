@@ -6,22 +6,24 @@ import { MembersBlock } from "@/components/blocks/members";
 import { PartnersBlock } from "@/components/blocks/partners";
 import { ProjectsBlock } from "@/components/blocks/projects";
 import type { Locale } from "@/i18n/locales";
+import { images } from "@/lib/assets";
 import { layout } from "@/lib/content";
 
-type Block = (typeof layout.blocks)[number];
+type Block = (typeof layout.blocks)[number] & {
+  source?: string;
+  layout?: string;
+  tone?: string;
+  backdrop?: string;
+};
 
 // data/layout/home.json is an ordered list of blocks. This maps each block type to its component, so the order, the
 // anchors and the options (source, layout) can change without touching code. The BHT-Nexus editor will write that file.
-export function renderBlock(
-  block: Block & { source?: string; layout?: string },
-  index: number,
-  locale: Locale,
-) {
+export function renderBlock(block: Block, index: number, locale: Locale) {
   const key = `${block.type}-${block.anchor}`;
   const tone = index % 2 === 1 ? "plain" : "muted";
-  // Training/Seminar and Members are dark bands over a blurred photo
-  const dark =
-    block.type === "gallery" || block.type === "members" ? "dark" : tone;
+  // a block marked "dark" in the layout file is a navy band over a blurred photo
+  const band = block.tone === "dark" ? "dark" : tone;
+  const backdrop = block.backdrop ? images[block.backdrop] : undefined;
 
   switch (block.type) {
     case "hero":
@@ -39,9 +41,10 @@ export function renderBlock(
       return (
         <GalleryBlock
           anchor={block.anchor}
+          backdrop={backdrop}
           key={key}
           layout={block.layout === "grid" ? "grid" : "carousel"}
-          tone={dark}
+          tone={band}
           locale={locale}
         />
       );
@@ -56,21 +59,15 @@ export function renderBlock(
         />
       );
     case "partners":
-      return (
-        <PartnersBlock
-          anchor={block.anchor}
-          key={key}
-          locale={locale}
-          tone={tone}
-        />
-      );
+      return <PartnersBlock anchor={block.anchor} key={key} locale={locale} />;
     case "members":
       return (
         <MembersBlock
           anchor={block.anchor}
+          backdrop={backdrop}
           key={key}
           locale={locale}
-          tone={dark}
+          tone={band}
         />
       );
     case "contact":

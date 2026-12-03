@@ -51,7 +51,9 @@
       "type": "gallery",
       "anchor": "training",
       "source": "training",
-      "layout": "carousel"
+      "layout": "carousel",
+      "tone": "dark",
+      "backdrop": "medical-training.webp"
     },
     {
       "type": "projects",
@@ -69,7 +71,9 @@
     },
     {
       "type": "members",
-      "anchor": "members"
+      "anchor": "members",
+      "tone": "dark",
+      "backdrop": "research-collaboration.webp"
     },
     {
       "type": "contact",

@@ -1,6 +1,6 @@
 import { ArrowDown } from "lucide-react";
 import Image from "next/image";
-import { RotatingText } from "@/components/blocks/rotating-text";
+import { RotatingText } from "@/components/shared/rotating-text";
 import { Button } from "@/components/ui/button";
 import {
   Carousel,

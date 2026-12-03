@@ -1,7 +1,6 @@
-import { SHOW_FUNDING } from "@configs/site";
 import Image from "next/image";
-import { AutoCarousel } from "@/components/blocks/auto-carousel";
-import { Section } from "@/components/blocks/section";
+import { AutoCarousel } from "@/components/shared/auto-carousel";
+import { Section } from "@/components/shared/section";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -12,7 +11,6 @@ import { home, t } from "@/lib/content";
 type Source = "research" | "community";
 
 // A carousel of cards with a year badge, a title and labelled facts (funder, scheme, leader, team, partner).
-// Funding amounts are hidden when SHOW_FUNDING is false.
 export function ProjectsBlock({
   anchor,
   locale,
@@ -63,21 +61,19 @@ export function ProjectsBlock({
             </CardHeader>
             <CardContent>
               <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[9rem_1fr]">
-                {project.fields
-                  .filter((field) => SHOW_FUNDING || field.label.en !== "Fund")
-                  .map((field) => (
-                    <div
-                      className="contents"
-                      key={`${field.label.en}-${field.value.en}`}
-                    >
-                      <dt className="font-semibold text-primary">
-                        {t(field.label, locale)}
-                      </dt>
-                      <dd className="text-muted-foreground">
-                        {t(field.value, locale)}
-                      </dd>
-                    </div>
-                  ))}
+                {project.fields.map((field) => (
+                  <div
+                    className="contents"
+                    key={`${field.label.en}-${field.value.en}`}
+                  >
+                    <dt className="font-semibold text-primary">
+                      {t(field.label, locale)}
+                    </dt>
+                    <dd className="text-muted-foreground">
+                      {t(field.value, locale)}
+                    </dd>
+                  </div>
+                ))}
               </dl>
             </CardContent>
           </Card>

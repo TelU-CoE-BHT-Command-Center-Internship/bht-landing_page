@@ -1,5 +1,5 @@
 import { COE_BHT_LINKS } from "@configs/site";
-import brandLogo from "@data/assets/coe-bht-logo-on-dark.svg";
+import brandLogo from "@data/assets/brand/logo-on-dark.svg";
 import { Menu } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -116,7 +116,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             <Image
               alt={t(ui.telkomUniversity, locale)}
               className="h-9 w-auto"
-              src={images["telu.png"]}
+              src={images["university-logo-white.png"]}
             />
           </a>
           <Sheet>

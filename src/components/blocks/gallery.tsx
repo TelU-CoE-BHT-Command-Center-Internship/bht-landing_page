@@ -1,6 +1,6 @@
-import Image from "next/image";
-import { AutoCarousel } from "@/components/blocks/auto-carousel";
-import { Section } from "@/components/blocks/section";
+import Image, { type StaticImageData } from "next/image";
+import { AutoCarousel } from "@/components/shared/auto-carousel";
+import { Section } from "@/components/shared/section";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -61,11 +61,13 @@ function Poster({ item, locale }: { item: GalleryItem; locale: Locale }) {
 // Posters or photos with a lightbox. The carousel layout takes any number of items.
 export function GalleryBlock({
   anchor,
+  backdrop,
   layout = "carousel",
   tone,
   locale,
 }: {
   anchor: string;
+  backdrop?: StaticImageData;
   layout?: "carousel" | "grid";
   tone?: "plain" | "muted" | "dark";
   locale: Locale;
@@ -75,7 +77,7 @@ export function GalleryBlock({
   return (
     <Section
       anchor={anchor}
-      backdrop={images["medical-training.webp"]}
+      backdrop={backdrop}
       title={t(home.training.heading, locale)}
       tone={tone}
     >

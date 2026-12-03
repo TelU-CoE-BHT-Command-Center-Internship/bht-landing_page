@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Universitas Padjadjaran",
+    "image": "unpad.png"
+  },
+  {
+    "name": "Institut Teknologi Bandung",
+    "image": "itb.svg"
+  },
+  {
+    "name": "Universiti Teknologi Malaysia",
+    "image": "utm.png"
+  },
+  {
+    "name": "University of Wollongong Australia",
+    "image": "uow.svg"
+  },
+  {
+    "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+    "image": "umpsa.png"
+  },
+  {
+    "name": "RSUP Dr. Hasan Sadikin Bandung",
+    "image": "rshs.png"
+  },
+  {
+    "name": "Ikatan Perawat Gerontik Indonesia (IPEGERI)",
+    "image": "ipegeri.png"
+  }
+]

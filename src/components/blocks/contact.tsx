@@ -1,8 +1,8 @@
 import { COE_BHT_PRIMARY_LOCATION, MAP_STYLE_URL } from "@configs/site";
 import { Mail, MapPin, Phone } from "lucide-react";
-import { Section } from "@/components/blocks/section";
-import { LinkButtons } from "@/components/layout/link-buttons";
-import { LocationMapClient } from "@/components/map/location-map-client";
+import { LinkButtons } from "@/components/shared/link-buttons";
+import { LocationMapClient } from "@/components/shared/location-map";
+import { Section } from "@/components/shared/section";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";

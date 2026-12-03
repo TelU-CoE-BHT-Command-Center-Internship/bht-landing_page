@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { inter } from "@/app/fonts";
 import { Button } from "@/components/ui/button";
+import { ui } from "@/lib/content";
 import "./globals.css";
 
 export const metadata: Metadata = { title: "404 | CoE BHT" };
@@ -13,22 +14,21 @@ export default function GlobalNotFound() {
       <body>
         <main className="mx-auto flex min-h-screen w-full max-w-xl flex-col justify-center gap-6 px-4">
           <h1 className="text-3xl font-bold text-primary">
-            Page not found / Halaman tidak ditemukan
+            {ui.notFoundTitle.en} / {ui.notFoundTitle.id}
           </h1>
           <p className="text-muted-foreground">
-            The page you opened does not exist. Halaman yang Anda buka tidak
-            ada.
+            {ui.notFoundBody.en} {ui.notFoundBody.id}
           </p>
           <div className="flex gap-3">
             <Button nativeButton={false} render={<Link href="/en" />}>
-              English
+              {ui.languageName.en}
             </Button>
             <Button
               nativeButton={false}
               render={<Link href="/" />}
               variant="outline"
             >
-              Indonesia
+              {ui.languageName.id}
             </Button>
           </div>
         </main>

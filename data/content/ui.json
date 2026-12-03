@@ -146,5 +146,17 @@
   "seeAllMembers": {
     "en": "See All Members",
     "id": "Lihat Semua Anggota"
+  },
+  "notFoundTitle": {
+    "en": "Page not found",
+    "id": "Halaman tidak ditemukan"
+  },
+  "notFoundBody": {
+    "en": "The page you opened does not exist.",
+    "id": "Halaman yang Anda buka tidak ada."
+  },
+  "languageName": {
+    "en": "English",
+    "id": "Indonesia"
   }
 }

@@ -1,6 +1,7 @@
+import type { StaticImageData } from "next/image";
 import Link from "next/link";
-import { AutoCarousel } from "@/components/blocks/auto-carousel";
-import { Section } from "@/components/blocks/section";
+import { AutoCarousel } from "@/components/shared/auto-carousel";
+import { Section } from "@/components/shared/section";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -56,11 +57,13 @@ function MemberCard({ locale, member }: { locale: Locale; member: MemberRow }) {
 // "carousel" moves by itself (home page), "grid" lists everyone (the members page).
 export function MembersBlock({
   anchor,
+  backdrop,
   layout = "carousel",
   locale,
   tone,
 }: {
   anchor: string;
+  backdrop?: StaticImageData;
   layout?: "carousel" | "grid";
   locale: Locale;
   tone?: "plain" | "muted" | "dark";
@@ -68,7 +71,7 @@ export function MembersBlock({
   return (
     <Section
       anchor={anchor}
-      backdrop={images["research-collaboration.webp"]}
+      backdrop={backdrop}
       title={t(members.heading, locale)}
       tone={tone}
     >

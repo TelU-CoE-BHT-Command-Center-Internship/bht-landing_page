@@ -1,8 +1,8 @@
 import Image from "next/image";
-import { MarqueeRow } from "@/components/blocks/marquee-row";
+import { MarqueeRow } from "@/components/shared/marquee-row";
 import type { Locale } from "@/i18n/locales";
-import { partnerLogos } from "@/lib/assets";
-import { home, t } from "@/lib/content";
+import { images } from "@/lib/assets";
+import { home, partners, t } from "@/lib/content";
 import { titleCase } from "@/lib/text";
 
 // All partner logos in one full-width band that glides to the left, plain logos with even spacing.
@@ -12,7 +12,6 @@ export function PartnersBlock({
 }: {
   anchor: string;
   locale: Locale;
-  tone?: "plain" | "muted";
 }) {
   const heading = titleCase(t(home.partners.heading, locale));
 
@@ -32,12 +31,12 @@ export function PartnersBlock({
       </div>
       <div className="w-full bg-accent py-6">
         <MarqueeRow label={heading} speed={0.7}>
-          {partnerLogos.map((logo) => (
+          {partners.map((logo) => (
             <div className="flex items-center pr-16" key={logo.name}>
               <Image
                 alt={logo.name}
                 className="h-14 w-auto max-w-48 object-contain"
-                src={logo.image}
+                src={images[logo.image]}
               />
             </div>
           ))}

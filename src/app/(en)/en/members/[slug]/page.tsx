@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ProfilePage } from "@/components/members/profile-page";
+import { ProfilePage } from "@/components/pages/profile-page";
 import { memberProfiles, t } from "@/lib/content";
 
 type Params = Promise<{ slug: string }>;

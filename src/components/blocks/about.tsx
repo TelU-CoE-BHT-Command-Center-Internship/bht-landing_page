@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Section } from "@/components/blocks/section";
+import { Section } from "@/components/shared/section";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
@@ -23,7 +23,7 @@ export function AboutBlock({
         <Image
           alt={t(home.contact.name, locale)}
           className="mx-auto h-auto w-full max-w-xs"
-          src={images["logo-badge-hex.svg"]}
+          src={images["logo-badge.svg"]}
         />
         <div className="flex flex-col gap-6">
           <Card>

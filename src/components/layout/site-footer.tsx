@@ -1,7 +1,7 @@
-import brandLogo from "@data/assets/coe-bht-logo-on-dark.svg";
+import brandLogo from "@data/assets/brand/logo-on-dark.svg";
 import Image from "next/image";
 import Link from "next/link";
-import { LinkButtons } from "@/components/layout/link-buttons";
+import { LinkButtons } from "@/components/shared/link-buttons";
 import { Separator } from "@/components/ui/separator";
 import type { Locale } from "@/i18n/locales";
 import { home, hrefs, t, ui } from "@/lib/content";
