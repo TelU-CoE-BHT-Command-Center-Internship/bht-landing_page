@@ -12,6 +12,8 @@ npm run dev
 npm run check:data && npm run lint && npm run typecheck && npm run build
 ```
 
+To keep the packages out of this folder, run in Podman instead: `podman compose -f compose.dev.yaml up` starts the site on port 3000; the checks command is in `compose.dev.yaml`.
+
 `npm run check:data` checks every file in `data/content/` and `data/layout/` against its schema in `data/schemas/`, and that image keys, menu entries and member profiles point at something that exists.
 
 ## Folders
