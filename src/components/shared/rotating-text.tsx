@@ -18,7 +18,7 @@ export function RotatingText({ phrases }: { phrases: string[] }) {
   useEffect(() => {
     if (still) return;
     const phrase = phrases[phraseIndex] ?? "";
-    let delay = deleting ? TYPING_MS.erase : TYPING_MS.type;
+    let delay: number = deleting ? TYPING_MS.erase : TYPING_MS.type;
     if (!deleting && typed === phrase.length) delay = TYPING_MS.hold;
     if (deleting && typed === 0) delay = TYPING_MS.pause;
 
