@@ -14,6 +14,7 @@
       "!dist",
       "!build",
       "!src/components/ui",
+      "!data/content",
       "!.claude"
     ]
   },
