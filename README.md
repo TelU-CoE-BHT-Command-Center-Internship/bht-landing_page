@@ -28,7 +28,7 @@ npm run check:data && npm run lint && npm run typecheck && npm run build
 | `data/layout/` | Menu and order of the home page sections |
 | `data/content/` | Text in both languages, members, partners |
 | `data/schemas/` | JSON Schema of each data file, shared with the BHT-Nexus editor |
-| `data/assets/` | Images |
+| `data/assets/` | Images, any folder. A file name is its key in the content files, so it is unique and lower case; `npm run assets` (run before dev, build and typecheck) lists them in `src/lib/assets.generated.ts` |
 | `configs/` | Settings: `site.ts` (addresses, map, search preview), `routes.ts` (page addresses), `motion.ts` (timings), `text.ts` (title case words) |
 | `scripts/` | `validate-data.mjs` and the map worker copy |
 

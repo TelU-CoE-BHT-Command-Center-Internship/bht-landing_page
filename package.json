@@ -8,14 +8,16 @@
     "npm": ">=11.0.0 <12.0.0"
   },
   "scripts": {
-    "predev": "node scripts/copy-maplibre-worker.mjs",
+    "assets": "node scripts/generate-assets.mjs",
+    "predev": "npm run assets && node scripts/copy-maplibre-worker.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/copy-maplibre-worker.mjs",
+    "prebuild": "npm run assets && node scripts/copy-maplibre-worker.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "biome check",
     "check:data": "node scripts/validate-data.mjs",
     "format": "biome format --write",
+    "pretypecheck": "npm run assets",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {

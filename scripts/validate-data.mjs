@@ -3,6 +3,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";
+import { IMAGE_NAME, listImages } from "./image-files.mjs";
 
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const problems = [];
@@ -40,12 +41,13 @@ for (const [dir, file, schemaName] of sources) {
       problems.push(`${path}${e.instancePath}: ${e.message}`);
 }
 
-// Image keys: every string that looks like an image file name must be a key of the registry in src/lib/assets.ts.
-const registry = readFileSync("src/lib/assets.ts", "utf8");
-const known = new Set(
-  [...registry.matchAll(/^\s+"([^"]+)":/gm)].map((m) => m[1]),
-);
-const imagePattern = /^[a-z0-9-]+\.(png|jpe?g|webp|svg)$/;
+// Image keys: every string that looks like an image file name must be the name of a file in data/assets.
+let known = new Set();
+try {
+  known = new Set(listImages().map((image) => image.key));
+} catch (error) {
+  problems.push(error.message);
+}
 const walk = (value, path, visit) => {
   if (typeof value === "string") visit(value, path);
   else if (value && typeof value === "object")
@@ -54,8 +56,8 @@ const walk = (value, path, visit) => {
 };
 for (const [path, content] of Object.entries(data))
   walk(content, path, (text, at) => {
-    if (imagePattern.test(text) && !known.has(text))
-      problems.push(`${at}: image "${text}" is not in src/lib/assets.ts`);
+    if (IMAGE_NAME.test(text) && !known.has(text))
+      problems.push(`${at}: image "${text}" is not a file in data/assets`);
   });
 
 // References between files.

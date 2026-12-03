@@ -3,6 +3,7 @@ node_modules/
 next-env.d.ts
 *.tsbuildinfo
 public/maplibre/
+src/lib/assets.generated.ts
 
 # agent and skill folders are never pushed
 .claude/
