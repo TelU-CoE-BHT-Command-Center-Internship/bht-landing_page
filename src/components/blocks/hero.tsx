@@ -16,8 +16,7 @@ import { titleCase } from "@/lib/text";
 
 type HeroData = typeof home.hero;
 
-// Fills the screen below the header. Order of the words follows the old site: Center of Excellence, the name, Telkom University,
-// the typed line, Learn More. Capitals are not used: the name reads as a title.
+// Fills the screen below the header. Word order follows the old site; the name reads as a title, no capitals.
 function Slide({ hero, locale }: { hero: HeroData; locale: Locale }) {
   return (
     <div className="relative isolate flex -mt-16 min-h-svh items-center pt-16 overflow-hidden text-white">

@@ -25,14 +25,14 @@ export const COE_BHT_SITE_URL =
 
 export const MAP_STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";
 
-// Search and link preview: the title of a page is followed by this name, and Open Graph wants a language and region code.
+// Search and link preview: the page title is followed by this name; Open Graph needs a language and region code.
 export const SITE_TITLE_SUFFIX = "CoE BHT";
 export const OPEN_GRAPH_LOCALES = { id: "id_ID", en: "en_US" } as const;
 
 // Colour of the browser bar on phones, the primary navy of src/app/globals.css.
 export const THEME_COLOR = "#08285c";
 
-// The contact map: zoom levels, how long it may take to load, how early before it scrolls into view it starts loading, and the pin.
+// Contact map: zoom levels, load timeout, how early it loads before scrolling into view, and the pin.
 export const MAP_SETTINGS = {
   zoom: 16,
   minZoom: 11,

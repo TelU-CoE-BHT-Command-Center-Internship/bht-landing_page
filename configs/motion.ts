@@ -13,7 +13,7 @@ export const CAROUSEL_MIN_SLIDES = 8;
 // How far the carousel viewport reaches past the text column, in pixels: the gap between two cards.
 export const CAROUSEL_EDGE_OFFSET_PX = 16;
 
-// The partner logo band: pixels per frame at about 60 frames a second, and the least number of logos in the row before it loops.
+// Partner logo band: pixels per frame at about 60 fps, and the least number of logos before the row loops.
 export const MARQUEE_SPEED = { default: 0.8, partners: 0.7 } as const;
 export const MARQUEE_MIN_ITEMS = 14;
 

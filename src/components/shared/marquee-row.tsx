@@ -20,9 +20,8 @@ type MarqueeRowProps = {
   basis?: string;
 };
 
-// One row of logos that glides without stopping, left or right. A shadcn Carousel with the Embla auto-scroll plugin. The items
-// are repeated until the row is long enough to loop; the repeats are hidden from screen readers. It pauses under the pointer,
-// can be dragged, and stands still for visitors who ask for reduced motion.
+// A row of logos gliding left or right: a shadcn Carousel with the Embla auto-scroll plugin. Items repeat until the row can loop
+// (repeats hidden from screen readers). It pauses on hover, can be dragged and stays still under reduced motion.
 export function MarqueeRow({
   basis = "basis-auto",
   children,

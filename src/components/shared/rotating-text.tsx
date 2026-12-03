@@ -3,8 +3,8 @@
 import { TYPING_MS } from "@configs/motion";
 import { useEffect, useState } from "react";
 
-// The old site's typed line: it types each phrase, holds it, deletes it and moves on. Plain text, not a button or a badge.
-// Screen readers get all phrases at once. With reduced motion the phrases are listed without typing.
+// The old site's typed line: types a phrase, holds it, deletes it, moves on. Screen readers get all phrases at once;
+// with reduced motion they are listed without typing.
 export function RotatingText({ phrases }: { phrases: string[] }) {
   const [phraseIndex, setPhraseIndex] = useState(0);
   const [typed, setTyped] = useState(0);

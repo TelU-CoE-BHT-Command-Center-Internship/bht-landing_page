@@ -1,6 +1,5 @@
-// Checks every file in data/content and data/layout against its schema in data/schemas, then checks what a schema cannot:
-// image keys exist in the image registry, menu positions and anchors point at something, member slugs have a profile.
-// The BHT-Nexus editor validates the files it writes with the same schemas. Run: npm run check:data
+// Checks data/content and data/layout against the schemas in data/schemas, then what a schema cannot: image keys exist,
+// menu positions and anchors resolve, member slugs have a profile. The BHT-Nexus editor uses the same schemas. Run: npm run check:data
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";

@@ -25,13 +25,11 @@ type AutoCarouselProps = {
   label: string;
 };
 
-// The viewport reaches past the text column by the edge offset (the gap between two cards), and the first card is placed at
-// that distance, so cards that leave or enter fade out in the margin instead of being cut at a hard edge.
+// The viewport reaches past the text column by the edge offset, so cards fade out in the margin, not at a hard edge.
 const edgeOffset = () => CAROUSEL_EDGE_OFFSET_PX;
 
-// A shadcn Carousel that moves by itself, can be dragged with the mouse or a finger, and turns in an endless circle: after the
-// last slide comes the first, and dragging backwards from the first reaches the last. Repeated slides are hidden from screen
-// readers and the keyboard. It pauses under the pointer and while focused, and stays still for visitors who ask for reduced motion.
+// A shadcn Carousel that moves by itself, can be dragged and loops endlessly. Repeated slides are hidden from screen readers.
+// It pauses on hover and focus, and stays still under reduced motion.
 export function AutoCarousel({
   basis = "basis-[calc(100%-32px)] md:basis-[calc(50%-16px)] lg:basis-[calc(33.333%-10.67px)]",
   children,
