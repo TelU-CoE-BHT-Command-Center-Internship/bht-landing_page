@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "layout.schema.json",
+  "title": "Layout of a page: menu and ordered blocks",
+  "type": "object",
+  "properties": {
+    "previewImage": { "$ref": "common.schema.json#/$defs/imageKey" },
+    "nav": {
+      "description": "Menu entries in order. A group holds entries that open as one drop-down.",
+      "type": "array",
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/navLink" },
+          {
+            "type": "object",
+            "properties": {
+              "group": { "type": "string", "minLength": 1 },
+              "items": {
+                "type": "array",
+                "items": { "$ref": "#/$defs/navLink" },
+                "minItems": 1
+              }
+            },
+            "required": ["group", "items"],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "blocks": {
+      "description": "The sections of the page from top to bottom. Items of a gallery or carousel have no upper limit.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/block" },
+      "minItems": 1
+    }
+  },
+  "required": ["previewImage", "nav", "blocks"],
+  "additionalProperties": false,
+  "$defs": {
+    "navLink": {
+      "type": "object",
+      "properties": {
+        "menu": {
+          "description": "Position of the label in menu of home.json.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "anchor": { "$ref": "common.schema.json#/$defs/anchor" }
+      },
+      "required": ["menu", "anchor"],
+      "additionalProperties": false
+    },
+    "block": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "hero",
+            "about",
+            "gallery",
+            "projects",
+            "partners",
+            "members",
+            "contact"
+          ]
+        },
+        "anchor": { "$ref": "common.schema.json#/$defs/anchor" },
+        "source": { "enum": ["training", "research", "community"] },
+        "layout": { "enum": ["carousel", "grid"] },
+        "tone": { "const": "dark" },
+        "backdrop": { "$ref": "common.schema.json#/$defs/imageKey" }
+      },
+      "required": ["type", "anchor"],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "projects" } } },
+          "then": {
+            "required": ["source"],
+            "properties": { "source": { "enum": ["research", "community"] } }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "gallery" } } },
+          "then": { "properties": { "source": { "const": "training" } } }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": { "enum": ["hero", "about", "partners", "contact"] }
+            }
+          },
+          "then": { "properties": { "source": false, "layout": false } }
+        }
+      ]
+    }
+  }
+}

@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   check:
-    name: Lint, types and build
+    name: Data, lint, types and build
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -20,6 +20,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run check:data
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run build

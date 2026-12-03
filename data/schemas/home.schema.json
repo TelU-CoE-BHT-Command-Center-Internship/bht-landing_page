@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "home.schema.json",
+  "title": "Content of the home page sections",
+  "type": "object",
+  "properties": {
+    "menu": {
+      "description": "Menu labels. data/layout/home.json points at a label by its position.",
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/text" },
+      "minItems": 1
+    },
+    "hero": {
+      "type": "object",
+      "properties": {
+        "eyebrow": { "$ref": "common.schema.json#/$defs/text" },
+        "title": { "$ref": "common.schema.json#/$defs/text" },
+        "institution": { "$ref": "common.schema.json#/$defs/text" },
+        "rotating": {
+          "description": "Phrases typed one after the other.",
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/text" },
+          "minItems": 1
+        },
+        "cta": {
+          "type": "object",
+          "properties": {
+            "label": { "$ref": "common.schema.json#/$defs/text" },
+            "href": {
+              "type": "string",
+              "pattern": "^(#[a-z][a-z0-9-]*|https?://.+)$"
+            }
+          },
+          "required": ["label", "href"],
+          "additionalProperties": false
+        },
+        "image": { "$ref": "common.schema.json#/$defs/imageKey" }
+      },
+      "required": [
+        "eyebrow",
+        "title",
+        "institution",
+        "rotating",
+        "cta",
+        "image"
+      ],
+      "additionalProperties": false
+    },
+    "about": {
+      "type": "object",
+      "properties": {
+        "heading": { "$ref": "common.schema.json#/$defs/text" },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "$ref": "common.schema.json#/$defs/text" },
+              "value": { "$ref": "common.schema.json#/$defs/text" },
+              "list": {
+                "description": "Shown as badges in place of the value.",
+                "type": "array",
+                "items": { "$ref": "common.schema.json#/$defs/text" }
+              },
+              "overriddenFrom": {
+                "description": "True when the value was changed on purpose from the old site.",
+                "type": "boolean"
+              }
+            },
+            "required": ["label", "value"],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "paragraphs": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/text" },
+          "minItems": 1
+        }
+      },
+      "required": ["heading", "facts", "paragraphs"],
+      "additionalProperties": false
+    },
+    "training": {
+      "type": "object",
+      "properties": {
+        "heading": { "$ref": "common.schema.json#/$defs/text" },
+        "items": {
+          "description": "Posters with a lightbox. No upper limit.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": { "$ref": "common.schema.json#/$defs/text" },
+              "status": { "$ref": "common.schema.json#/$defs/text" },
+              "poster": { "$ref": "common.schema.json#/$defs/imageKey" }
+            },
+            "required": ["title", "status", "poster"],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": ["heading", "items"],
+      "additionalProperties": false
+    },
+    "research": { "$ref": "#/$defs/projectList" },
+    "community": { "$ref": "#/$defs/projectList" },
+    "partners": {
+      "type": "object",
+      "properties": {
+        "heading": { "$ref": "common.schema.json#/$defs/text" },
+        "domestic": { "$ref": "common.schema.json#/$defs/text" },
+        "international": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "required": ["heading", "domestic", "international"],
+      "additionalProperties": false
+    },
+    "contact": {
+      "type": "object",
+      "properties": {
+        "heading": { "$ref": "common.schema.json#/$defs/text" },
+        "moreInfoTitle": { "$ref": "common.schema.json#/$defs/text" },
+        "intro": { "$ref": "common.schema.json#/$defs/text" },
+        "address": { "$ref": "common.schema.json#/$defs/text" },
+        "name": { "$ref": "common.schema.json#/$defs/text" },
+        "phone": { "type": "string", "pattern": "^[0-9-]+$" },
+        "emails": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+          },
+          "minItems": 1
+        },
+        "instagram": { "type": "string", "pattern": "^https://" },
+        "whatsapp": { "type": "string", "pattern": "^https://" }
+      },
+      "required": [
+        "heading",
+        "moreInfoTitle",
+        "intro",
+        "address",
+        "name",
+        "phone",
+        "emails",
+        "instagram",
+        "whatsapp"
+      ],
+      "additionalProperties": false
+    },
+    "labels": {
+      "type": "object",
+      "properties": {
+        "members": { "$ref": "common.schema.json#/$defs/text" },
+        "noImage": { "$ref": "common.schema.json#/$defs/text" },
+        "viewProfile": { "$ref": "common.schema.json#/$defs/text" },
+        "back": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "required": ["members", "noImage", "viewProfile", "back"],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "menu",
+    "hero",
+    "about",
+    "training",
+    "research",
+    "community",
+    "partners",
+    "contact",
+    "labels"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "projectList": {
+      "type": "object",
+      "properties": {
+        "heading": { "$ref": "common.schema.json#/$defs/text" },
+        "items": {
+          "description": "Cards in a carousel. No upper limit.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "year": {
+                "oneOf": [
+                  { "$ref": "common.schema.json#/$defs/text" },
+                  { "type": "null" }
+                ]
+              },
+              "title": { "$ref": "common.schema.json#/$defs/text" },
+              "fields": {
+                "type": "array",
+                "items": { "$ref": "common.schema.json#/$defs/labelledField" },
+                "minItems": 1
+              },
+              "image": {
+                "oneOf": [
+                  { "$ref": "common.schema.json#/$defs/imageKey" },
+                  { "type": "null" }
+                ]
+              }
+            },
+            "required": ["year", "title", "fields", "image"],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": ["heading", "items"],
+      "additionalProperties": false
+    }
+  }
+}

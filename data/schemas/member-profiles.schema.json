@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "member-profiles.schema.json",
+  "title": "Member profile pages, by profile key",
+  "type": "object",
+  "propertyNames": {
+    "pattern": "^[a-z0-9]+$"
+  },
+  "additionalProperties": {
+    "$ref": "#/$defs/profile"
+  },
+  "$defs": {
+    "profile": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/text"
+          }
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "scholar": {
+              "type": ["string", "null"]
+            },
+            "sinta": {
+              "type": ["string", "null"]
+            },
+            "linkedin": {
+              "type": ["string", "null"]
+            }
+          },
+          "required": ["scholar", "sinta", "linkedin"],
+          "additionalProperties": false
+        },
+        "tables": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "$ref": "common.schema.json#/$defs/text"
+              },
+              "rows": {
+                "description": "The first row is the header row.",
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/cell"
+                  },
+                  "minItems": 1
+                },
+                "minItems": 1
+              }
+            },
+            "required": ["title", "rows"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["name", "roles", "links", "tables"],
+      "additionalProperties": false
+    },
+    "cell": {
+      "title": "Table cell in both languages; empty cells of the old site stay empty",
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": ["en", "id"],
+      "additionalProperties": false
+    }
+  }
+}

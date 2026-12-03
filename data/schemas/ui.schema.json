@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ui.schema.json",
+  "title": "Words of the interface in both languages",
+  "type": "object",
+  "properties": {
+    "siteName": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "skipToContent": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "homeLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "openMenu": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "closeMenu": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "mainNavigation": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "languageLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "nexusLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "telkomUniversity": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "rights": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "posterOpen": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "posterClose": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "carouselPrevious": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "carouselNext": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "directions": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "addressLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "phoneLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "emailLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "instagramLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "whatsappLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "mapLoading": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "mapError": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "mapLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "markerLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "membersPageDescription": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "profileLinks": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "scholar": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "sinta": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "linkedin": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "nexusTitle": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "nexusBody": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "nexusOpen": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "backHome": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "contactUs": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "activities": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "universityPage": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "seeAllMembers": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "notFoundTitle": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "notFoundBody": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "languageName": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "required": [
+    "siteName",
+    "skipToContent",
+    "homeLabel",
+    "openMenu",
+    "closeMenu",
+    "mainNavigation",
+    "languageLabel",
+    "nexusLabel",
+    "telkomUniversity",
+    "rights",
+    "posterOpen",
+    "posterClose",
+    "carouselPrevious",
+    "carouselNext",
+    "directions",
+    "addressLabel",
+    "phoneLabel",
+    "emailLabel",
+    "instagramLabel",
+    "whatsappLabel",
+    "mapLoading",
+    "mapError",
+    "mapLabel",
+    "markerLabel",
+    "membersPageDescription",
+    "profileLinks",
+    "scholar",
+    "sinta",
+    "linkedin",
+    "nexusTitle",
+    "nexusBody",
+    "nexusOpen",
+    "backHome",
+    "contactUs",
+    "activities",
+    "universityPage",
+    "seeAllMembers",
+    "notFoundTitle",
+    "notFoundBody",
+    "languageName"
+  ],
+  "additionalProperties": false
+}

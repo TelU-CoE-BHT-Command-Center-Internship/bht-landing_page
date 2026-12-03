@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "text": {
+      "title": "Text in both languages",
+      "type": "object",
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      },
+      "required": ["en", "id"],
+      "additionalProperties": false
+    },
+    "imageKey": {
+      "title": "Image key",
+      "description": "A key of the image registry in src/lib/assets.ts.",
+      "type": "string",
+      "pattern": "^[a-z0-9-]+\\.(png|jpe?g|webp|svg)$"
+    },
+    "anchor": {
+      "title": "Anchor",
+      "description": "The id of a section of the home page, used by the menu.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "labelledField": {
+      "title": "Label with a value",
+      "type": "object",
+      "properties": {
+        "label": { "$ref": "#/$defs/text" },
+        "value": { "$ref": "#/$defs/text" }
+      },
+      "required": ["label", "value"],
+      "additionalProperties": false
+    }
+  }
+}

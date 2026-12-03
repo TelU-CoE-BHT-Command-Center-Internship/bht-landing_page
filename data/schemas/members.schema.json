@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "members.schema.json",
+  "title": "The member table",
+  "type": "object",
+  "properties": {
+    "heading": { "$ref": "common.schema.json#/$defs/text" },
+    "columns": {
+      "type": "object",
+      "properties": {
+        "no": { "$ref": "common.schema.json#/$defs/text" },
+        "name": { "$ref": "common.schema.json#/$defs/text" },
+        "competence": { "$ref": "common.schema.json#/$defs/text" },
+        "major": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "required": ["no", "name", "competence", "major"],
+      "additionalProperties": false
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "no": { "type": "string" },
+          "name": { "$ref": "common.schema.json#/$defs/text" },
+          "competence": { "$ref": "common.schema.json#/$defs/text" },
+          "major": { "$ref": "common.schema.json#/$defs/text" },
+          "slug": {
+            "description": "Key of the profile in member-profiles.json, or null when the member has no profile page.",
+            "type": ["string", "null"],
+            "pattern": "^[a-z0-9]+$"
+          },
+          "portrait": {
+            "oneOf": [
+              { "$ref": "common.schema.json#/$defs/imageKey" },
+              { "type": "null" }
+            ]
+          },
+          "brokenLink": {
+            "description": "Profile address of the old site that does not open, kept for the record.",
+            "type": ["string", "null"]
+          }
+        },
+        "required": [
+          "no",
+          "name",
+          "competence",
+          "major",
+          "slug",
+          "portrait",
+          "brokenLink"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": ["heading", "columns", "rows"],
+  "additionalProperties": false
+}
