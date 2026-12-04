@@ -16,6 +16,7 @@
     "start": "next start",
     "lint": "biome check",
     "check:data": "node scripts/validate-data.mjs",
+    "check:leaks": "node scripts/check-no-leaks.mjs",
     "audit:deps": "node scripts/audit-dependencies.mjs",
     "format": "biome format --write",
     "pretypecheck": "npm run assets",
