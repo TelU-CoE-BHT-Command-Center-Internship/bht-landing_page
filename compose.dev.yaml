@@ -1,7 +1,7 @@
 # Development container. The source is mounted from this folder; packages and build output live in
 # named volumes inside Podman, so this folder never holds node_modules or .next.
 #   site:   podman compose -f compose.dev.yaml up
-#   checks: podman compose -f compose.dev.yaml run --rm dev sh -c "test -d node_modules/next || npm ci; npm run check:data && npm run lint && npm run typecheck && npm run build"
+#   checks: podman compose -f compose.dev.yaml run --rm dev sh -c "test -d node_modules/next || npm ci; npm run check"
 services:
   dev:
     image: docker.io/library/node:24.18.0-slim

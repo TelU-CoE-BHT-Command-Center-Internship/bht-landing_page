@@ -16,9 +16,11 @@
     "start": "next start",
     "lint": "biome check",
     "check:data": "node scripts/validate-data.mjs",
+    "audit:deps": "node scripts/audit-dependencies.mjs",
     "format": "biome format --write",
     "pretypecheck": "npm run assets",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "check": "npm run check:data && npm run lint && npm run typecheck && npm run build"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",
@@ -31,7 +33,7 @@
     "embla-carousel-react": "8.6.0",
     "lucide-react": "1.74.0",
     "maplibre-gl": "6.10.0",
-    "next": "16.3.8",
+    "next": "16.4.6",
     "postcss": "8.5.33",
     "react": "19.2.4",
     "react-dom": "19.2.4",
