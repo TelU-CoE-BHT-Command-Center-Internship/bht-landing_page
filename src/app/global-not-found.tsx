@@ -25,13 +25,13 @@ export default function GlobalNotFound() {
           <div className="flex gap-3">
             <Button
               nativeButton={false}
-              render={<Link href={hrefs.home("en")} />}
+              render={<Link href={hrefs.home("en")} prefetch={false} />}
             >
               {ui.languageName.en}
             </Button>
             <Button
               nativeButton={false}
-              render={<Link href={hrefs.home("id")} />}
+              render={<Link href={hrefs.home("id")} prefetch={false} />}
               variant="outline"
             >
               {ui.languageName.id}

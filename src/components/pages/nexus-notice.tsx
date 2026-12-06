@@ -14,7 +14,9 @@ export function NexusNotice({ locale }: { locale: Locale }) {
       tabIndex={-1}
     >
       <Alert>
-        <AlertTitle>{t(ui.nexusTitle, locale)}</AlertTitle>
+        <AlertTitle>
+          <h1 className="font-medium">{t(ui.nexusTitle, locale)}</h1>
+        </AlertTitle>
         <AlertDescription>{t(ui.nexusBody, locale)}</AlertDescription>
       </Alert>
       <div className="flex flex-wrap gap-3">
@@ -32,7 +34,7 @@ export function NexusNotice({ locale }: { locale: Locale }) {
         </Button>
         <Button
           nativeButton={false}
-          render={<Link href={hrefs.home(locale)} />}
+          render={<Link href={hrefs.home(locale)} prefetch={false} />}
           variant="outline"
         >
           {t(ui.backHome, locale)}

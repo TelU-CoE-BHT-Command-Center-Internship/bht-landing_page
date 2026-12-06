@@ -1,4 +1,16 @@
-import { TITLE_LOWERCASE_WORDS } from "@configs/text";
+import { NAME_TITLES, TITLE_LOWERCASE_WORDS } from "@configs/text";
+
+const titlePattern = new RegExp(`\\b(${NAME_TITLES.join("|")})\\.?`, "g");
+
+export function initials(name: string): string {
+  return name
+    .replace(titlePattern, "")
+    .split(/[\s,.]+/)
+    .filter((part) => /^[A-Z]/.test(part))
+    .slice(0, 2)
+    .map((part) => part[0])
+    .join("");
+}
 
 // "TRAINING/SEMINAR" -> "Training/Seminar", "PENGABDIAN KEPADA MASYARAKAT" -> "Pengabdian kepada Masyarakat".
 // The old site writes some headings and menu items in capitals; the page shows every heading and menu item in this one style.

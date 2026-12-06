@@ -13,10 +13,15 @@ export function SiteFooter({ locale }: { locale: Locale }) {
   return (
     <footer className="bg-primary text-primary-foreground">
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-[auto_1fr]">
-        <Link aria-label={t(ui.homeLabel, locale)} href={hrefs.home(locale)}>
+        <Link
+          aria-label={t(ui.homeLabel, locale)}
+          className="w-fit rounded-md focus-visible:outline-2 focus-visible:outline-highlight"
+          href={hrefs.home(locale)}
+          prefetch={false}
+        >
           <Image alt="" className="h-20 w-auto" src={brandLogo} />
         </Link>
-        <div className="flex flex-col gap-3 text-sm">
+        <div className="flex min-w-0 flex-col gap-3 break-words text-sm">
           <p>{t(contact.address, locale)}</p>
           <p>
             <a
@@ -43,13 +48,14 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         {navEntries(locale)
           .flatMap((entry) => ("items" in entry ? entry.items : entry))
           .map((item) => (
-            <a
+            <Link
               className="underline-offset-4 hover:underline"
               href={item.href}
               key={item.href}
+              prefetch={false}
             >
               {item.label}
-            </a>
+            </Link>
           ))}
       </nav>
       <Separator className="bg-primary-foreground/20" />

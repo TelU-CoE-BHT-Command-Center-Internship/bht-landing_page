@@ -37,6 +37,7 @@ export function PartnersBlock({
               <Image
                 alt={logo.name}
                 className="h-14 w-auto max-w-48 object-contain"
+                sizes="192px"
                 src={images[logo.image]}
               />
             </div>

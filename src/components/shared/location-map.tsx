@@ -1,7 +1,5 @@
 "use client";
 
-import "maplibre-gl/dist/maplibre-gl.css";
-
 import { MAP_SETTINGS } from "@configs/site";
 import { useEffect, useRef, useState } from "react";
 
@@ -47,6 +45,7 @@ export function LocationMapClient({
       }, MAP_SETTINGS.loadTimeoutMs);
 
       try {
+        await import("maplibre-gl/dist/maplibre-gl.css");
         const maplibre = await import("maplibre-gl");
         if (disposed) return;
 

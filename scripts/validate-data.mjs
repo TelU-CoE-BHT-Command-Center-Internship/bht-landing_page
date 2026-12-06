@@ -88,10 +88,23 @@ if (layout && home) {
       `home.json: the hero button points at ${home.hero.cta.href}, which no block has`,
     );
 }
-if (members && profiles)
+if (members && profiles) {
   for (const row of members.rows)
     if (row.slug && !(row.slug in profiles))
       problems.push(`members.json: slug "${row.slug}" has no profile`);
+  for (const [slug, profile] of Object.entries(profiles)) {
+    for (const table of profile.tables) {
+      const expectedColumns = table.rows[0]?.length ?? 0;
+      for (let i = 1; i < table.rows.length; i += 1) {
+        if (table.rows[i].length !== expectedColumns) {
+          problems.push(
+            `member-profiles.json: ${slug} table "${table.title.en}" row ${i} has ${table.rows[i].length} cells, expected ${expectedColumns}`,
+          );
+        }
+      }
+    }
+  }
+}
 
 if (problems.length) {
   console.error(problems.join("\n"));

@@ -1,27 +1,16 @@
 import { CAROUSEL_DELAY_MS } from "@configs/motion";
-import { NAME_TITLES } from "@configs/text";
-import type { StaticImageData } from "next/image";
+import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import { AutoCarousel } from "@/components/shared/auto-carousel";
 import { Section } from "@/components/shared/section";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, hrefs, type MemberRow, members, t, ui } from "@/lib/content";
-
-const titlePattern = new RegExp(`\\b(${NAME_TITLES.join("|")})\\.?`, "g");
-
-const initials = (name: string) =>
-  name
-    .replace(titlePattern, "")
-    .split(/[\s,.]+/)
-    .filter((part) => /^[A-Z]/.test(part))
-    .slice(0, 2)
-    .map((part) => part[0])
-    .join("");
+import { initials } from "@/lib/text";
 
 function MemberCard({ locale, member }: { locale: Locale; member: MemberRow }) {
   const name = t(member.name, locale);
@@ -31,8 +20,16 @@ function MemberCard({ locale, member }: { locale: Locale; member: MemberRow }) {
     <Card className="h-full">
       <CardHeader className="flex-row items-center gap-4">
         <Avatar className="size-16">
-          {portrait ? <AvatarImage alt={name} src={portrait.src} /> : null}
-          <AvatarFallback>{initials(member.name.en)}</AvatarFallback>
+          {portrait ? (
+            <Image
+              alt={name}
+              className="aspect-square size-full rounded-full object-cover"
+              sizes="64px"
+              src={portrait}
+            />
+          ) : (
+            <AvatarFallback>{initials(member.name.en)}</AvatarFallback>
+          )}
         </Avatar>
         <CardTitle className="leading-snug">{name}</CardTitle>
       </CardHeader>
@@ -45,7 +42,9 @@ function MemberCard({ locale, member }: { locale: Locale; member: MemberRow }) {
           <Button
             className="mt-auto"
             nativeButton={false}
-            render={<Link href={hrefs.member(locale, member.slug)} />}
+            render={
+              <Link href={hrefs.member(locale, member.slug)} prefetch={false} />
+            }
             size="sm"
             variant="outline"
           >
@@ -62,12 +61,14 @@ function MemberCard({ locale, member }: { locale: Locale; member: MemberRow }) {
 export function MembersBlock({
   anchor,
   backdrop,
+  headingLevel = "h2",
   layout = "carousel",
   locale,
   tone,
 }: {
   anchor: string;
   backdrop?: StaticImageData;
+  headingLevel?: "h1" | "h2";
   layout?: "carousel" | "grid";
   locale: Locale;
   tone?: "plain" | "muted" | "dark";
@@ -76,6 +77,7 @@ export function MembersBlock({
     <Section
       anchor={anchor}
       backdrop={backdrop}
+      headingLevel={headingLevel}
       title={t(members.heading, locale)}
       tone={tone}
     >
@@ -93,6 +95,8 @@ export function MembersBlock({
         <AutoCarousel
           delay={CAROUSEL_DELAY_MS.members}
           label={t(members.heading, locale)}
+          nextLabel={t(ui.carouselNext, locale)}
+          prevLabel={t(ui.carouselPrevious, locale)}
         >
           {members.rows.map((member) => (
             <MemberCard
@@ -105,9 +109,9 @@ export function MembersBlock({
       )}
       {layout === "carousel" ? (
         <Button
-          className="w-fit text-foreground"
+          className="w-fit text-foreground focus-visible:border-highlight focus-visible:ring-highlight/80"
           nativeButton={false}
-          render={<Link href={hrefs.members(locale)} />}
+          render={<Link href={hrefs.members(locale)} prefetch={false} />}
           variant="outline"
         >
           {t(ui.seeAllMembers, locale)}

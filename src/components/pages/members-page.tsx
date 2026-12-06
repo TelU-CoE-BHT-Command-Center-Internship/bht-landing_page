@@ -1,5 +1,5 @@
 import { MembersBlock } from "@/components/blocks/members";
-import { MemberBreadcrumb } from "@/components/pages/profile-page";
+import { MemberBreadcrumb } from "@/components/shared/member-breadcrumb";
 import type { Locale } from "@/i18n/locales";
 
 export function MembersPage({ locale }: { locale: Locale }) {
@@ -10,6 +10,7 @@ export function MembersPage({ locale }: { locale: Locale }) {
       </div>
       <MembersBlock
         anchor="members"
+        headingLevel="h1"
         layout="grid"
         locale={locale}
         tone="plain"

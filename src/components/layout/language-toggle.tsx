@@ -32,7 +32,7 @@ export function LanguageToggle({
       >
         {LOCALES.map((code) => (
           <ToggleGroupItem
-            className="h-7 rounded-full! px-3 text-xs font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground aria-pressed:bg-primary-foreground aria-pressed:text-primary"
+            className="h-7 rounded-full! px-3 text-xs font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground focus-visible:border-highlight focus-visible:ring-highlight/80 aria-pressed:bg-primary-foreground aria-pressed:text-primary"
             key={code}
             lang={code}
             size="sm"

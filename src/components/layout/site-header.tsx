@@ -27,7 +27,7 @@ import { hrefs, t, ui } from "@/lib/content";
 import { navEntries } from "@/lib/navigation";
 
 const triggerClass =
-  "bg-transparent text-primary-foreground hover:bg-primary-foreground/10 focus:bg-primary-foreground/10 data-popup-open:bg-primary-foreground/10 data-open:bg-primary-foreground/10";
+  "bg-transparent text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground focus:bg-primary-foreground/10 focus:text-primary-foreground focus-visible:ring-highlight/80 focus-visible:outline-highlight data-popup-open:bg-primary-foreground/15 data-popup-open:hover:bg-primary-foreground/15 data-popup-open:text-primary-foreground data-open:bg-primary-foreground/15 data-open:hover:bg-primary-foreground/15 data-open:focus:bg-primary-foreground/15 data-open:text-primary-foreground";
 
 export function SiteHeader({ locale }: { locale: Locale }) {
   const base = hrefs.home(locale);
@@ -36,13 +36,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   return (
     <header className="sticky top-0 z-50 border-b border-primary-foreground/10 bg-primary/75 text-primary-foreground backdrop-blur-md">
       <div className="flex h-16 w-full items-center gap-4 px-4 sm:px-6 lg:px-8">
-        <a
+        <Link
           aria-label={t(ui.homeLabel, locale)}
-          className="shrink-0"
+          className="shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-highlight"
           href={base}
+          prefetch={false}
         >
           <Image alt="" className="h-12 w-auto" priority src={brandLogo} />
-        </a>
+        </Link>
 
         <NavigationMenu
           aria-label={t(ui.mainNavigation, locale)}
@@ -59,7 +60,9 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                     <ul className="grid w-56 gap-1">
                       {entry.items.map((item) => (
                         <li key={item.href}>
-                          <NavigationMenuLink render={<a href={item.href} />}>
+                          <NavigationMenuLink
+                            render={<Link href={item.href} prefetch={false} />}
+                          >
                             {item.label}
                           </NavigationMenuLink>
                         </li>
@@ -71,7 +74,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                 <NavigationMenuItem key={entry.href}>
                   <NavigationMenuLink
                     className={triggerClass}
-                    render={<a href={entry.href} />}
+                    render={<Link href={entry.href} prefetch={false} />}
                   >
                     {entry.label}
                   </NavigationMenuLink>
@@ -84,7 +87,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
         <div className="ml-auto flex items-center gap-3">
           <LanguageToggle label={t(ui.languageLabel, locale)} locale={locale} />
           <Button
-            className="hidden sm:inline-flex"
+            className="hidden focus-visible:border-highlight focus-visible:ring-highlight/80 sm:inline-flex"
             nativeButton={false}
             render={<Link href={hrefs.nexus(locale)} prefetch={false} />}
             variant="secondary"
@@ -96,7 +99,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             orientation="vertical"
           />
           <a
-            className="hidden shrink-0 md:block"
+            className="hidden shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-highlight md:block"
             href={COE_BHT_LINKS.telkomUniversity[locale]}
             rel="noreferrer"
             target="_blank"
@@ -112,7 +115,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               render={
                 <Button
                   aria-label={t(ui.openMenu, locale)}
-                  className="xl:hidden"
+                  className="text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground focus-visible:border-highlight focus-visible:ring-highlight/80 xl:hidden"
                   size="icon"
                   variant="ghost"
                 />
@@ -120,7 +123,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             >
               <Menu />
             </SheetTrigger>
-            <SheetContent side="right">
+            <SheetContent closeLabel={t(ui.closeMenu, locale)} side="right">
               <SheetTitle className="px-4 pt-4">
                 {t(ui.mainNavigation, locale)}
               </SheetTitle>
@@ -137,11 +140,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                       {entry.items.map((item) => (
                         <SheetClose
                           key={item.href}
+                          nativeButton={false}
                           render={
                             <Button
                               className="justify-start pl-6"
                               nativeButton={false}
-                              render={<a href={item.href} />}
+                              render={
+                                <Link href={item.href} prefetch={false} />
+                              }
                               variant="ghost"
                             />
                           }
@@ -153,11 +159,12 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   ) : (
                     <SheetClose
                       key={entry.href}
+                      nativeButton={false}
                       render={
                         <Button
                           className="justify-start"
                           nativeButton={false}
-                          render={<a href={entry.href} />}
+                          render={<Link href={entry.href} prefetch={false} />}
                           variant="ghost"
                         />
                       }
@@ -167,11 +174,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   ),
                 )}
                 <SheetClose
+                  nativeButton={false}
                   render={
                     <Button
                       className="mt-2"
                       nativeButton={false}
-                      render={<Link href={hrefs.nexus(locale)} />}
+                      render={
+                        <Link href={hrefs.nexus(locale)} prefetch={false} />
+                      }
                       variant="default"
                     />
                   }

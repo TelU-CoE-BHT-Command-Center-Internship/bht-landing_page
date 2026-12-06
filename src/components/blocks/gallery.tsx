@@ -46,11 +46,15 @@ function Poster({ item, locale }: { item: GalleryItem; locale: Locale }) {
           </DialogTrigger>
         </CardContent>
       </Card>
-      <DialogContent className="sm:max-w-3xl">
-        <DialogTitle>{title}</DialogTitle>
+      <DialogContent
+        className="sm:max-w-3xl"
+        closeLabel={t(ui.posterClose, locale)}
+      >
+        <DialogTitle className="pr-8">{title}</DialogTitle>
         <Image
           alt={title}
           className="mx-auto h-auto max-h-[75vh] w-auto rounded-lg object-contain"
+          sizes="(min-width: 768px) 768px, 95vw"
           src={images[item.poster]}
         />
       </DialogContent>
@@ -91,6 +95,8 @@ export function GalleryBlock({
         <AutoCarousel
           basis="basis-[calc(100%-32px)] md:basis-[calc(50%-16px)] xl:basis-[calc(40%-12.8px)]"
           label={t(home.training.heading, locale)}
+          nextLabel={t(ui.carouselNext, locale)}
+          prevLabel={t(ui.carouselPrevious, locale)}
         >
           {items.map((item) => (
             <Poster item={item} key={item.title.en} locale={locale} />

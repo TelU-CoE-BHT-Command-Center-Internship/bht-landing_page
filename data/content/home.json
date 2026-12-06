@@ -144,27 +144,27 @@
         "list": [
           {
             "en": "Biomedical Instrumentation",
-            "id": "Biomedical Instrumentation"
+            "id": "Instrumentasi Biomedis"
           },
           {
             "en": "Innovative Therapeutic Design",
-            "id": "Innovative Therapeutic Design"
+            "id": "Desain Terapi Inovatif"
           },
           {
             "en": "ICT for Healthcare Solutions",
-            "id": "ICT for Healthcare Solutions"
+            "id": "TIK untuk Solusi Layanan Kesehatan"
           },
           {
             "en": "Techno-economic Analysis of Healthcare Technology",
-            "id": "Techno-economic Analysis of Healthcare Technology"
+            "id": "Analisis Tekno-Ekonomi Teknologi Kesehatan"
           },
           {
             "en": "Social Engineering for Health Promotions",
-            "id": "Social Engineering for Health Promotions"
+            "id": "Rekayasa Sosial untuk Promosi Kesehatan"
           },
           {
             "en": "Social & Psychological Well-being Engineering",
-            "id": "Social & Psychological Well-being Engineering"
+            "id": "Rekayasa Kesejahteraan Sosial dan Psikologis"
           }
         ]
       }
@@ -192,7 +192,7 @@
     "items": [
       {
         "title": {
-          "en": "Seminar Nasional Biomedical & Healthcare Technology",
+          "en": "National Seminar on Biomedical & Healthcare Technology",
           "id": "Seminar Nasional Biomedical & Healthcare Technology"
         },
         "status": {
@@ -330,8 +330,8 @@
               "id": "Skema"
             },
             "value": {
-              "en": "Kolaboratif Riset Indonesia-Australia",
-              "id": "Kolaboratif Riset Indonesia-Australia"
+              "en": "Indonesia-Australia Collaborative Research",
+              "id": "Riset Kolaboratif Indonesia-Australia"
             }
           },
           {
@@ -413,8 +413,8 @@
               "id": "Skema"
             },
             "value": {
-              "en": "Kolaboratif Riset Indonesia-Australia",
-              "id": "Kolaboratif Riset Indonesia-Australia"
+              "en": "Indonesia-Australia Collaborative Research",
+              "id": "Riset Kolaboratif Indonesia-Australia"
             }
           },
           {
@@ -443,8 +443,8 @@
               "id": "Anggota Tim"
             },
             "value": {
-              "en": "Thanh Le Hoang, Willy Anugrah Cahyadi,& Dien Rahmawati",
-              "id": "Thanh Le Hoang, Willy Anugrah Cahyadi,& Dien Rahmawati"
+              "en": "Thanh Le Hoang, Willy Anugrah Cahyadi, & Dien Rahmawati",
+              "id": "Thanh Le Hoang, Willy Anugrah Cahyadi, & Dien Rahmawati"
             }
           }
         ],
@@ -456,7 +456,7 @@
           "id": "Tahun ke-1"
         },
         "title": {
-          "en": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-2045",
+          "en": "Design of an Automatic Airbag Device to Reduce Fall-Related Risks in Older Adults Addressing the 2035-2045 Ageing Demographic Challenge",
           "id": "Perancangan Perangkat Airbag Otomatis untuk Mengurangi Risiko Akibat Jatuh pada Lansia dalam Menjawab Tantangan Demografi Lansia Tahun 2035-2045"
         },
         "fields": [
@@ -514,7 +514,7 @@
       {
         "year": null,
         "title": {
-          "en": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung",
+          "en": "GeoGebra Geometry Training for Teachers and Students of SMP Negeri 14 Bandung",
           "id": "Pelatihan GeoGebra dalam Bidang Geometri untuk Guru dan Siswa SMP Negeri 14 Bandung"
         },
         "fields": [
@@ -571,8 +571,8 @@
       "id": "Kunjungi akun Instagram kami untuk informasi lebih lanjut tentang kami, atau hubungi perwakilan kami melalui telepon dan email di bawah ini:"
     },
     "address": {
-      "en": "Jl. Telekomunikasi. 1, Terusan Buahbatu - Bojongsoang, Telkom University, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa Barat 40257",
-      "id": "Jl. Telekomunikasi. 1, Terusan Buahbatu - Bojongsoang, Telkom University, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa Barat 40257"
+      "en": "Jl. Telekomunikasi No. 1, Terusan Buahbatu - Bojongsoang, Telkom University, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa Barat 40257",
+      "id": "Jl. Telekomunikasi No. 1, Terusan Buahbatu - Bojongsoang, Telkom University, Sukapura, Kec. Dayeuhkolot, Kabupaten Bandung, Jawa Barat 40257"
     },
     "phone": "0822-9597-7713",
     "emails": [

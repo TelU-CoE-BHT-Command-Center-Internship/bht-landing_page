@@ -44,6 +44,11 @@ export function LinkButtons({
     <div className="flex flex-wrap gap-2">
       {links.map((link) => (
         <Button
+          className={
+            variant === "secondary"
+              ? "focus-visible:border-highlight focus-visible:ring-highlight/80"
+              : undefined
+          }
           key={link.key}
           nativeButton={false}
           render={<a href={link.href} rel="noreferrer" target="_blank" />}

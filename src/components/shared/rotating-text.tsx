@@ -41,7 +41,10 @@ export function RotatingText({ phrases }: { phrases: string[] }) {
   return (
     <p className="min-h-9 text-xl font-medium text-highlight sm:text-2xl">
       <span className="sr-only">{phrases.join(", ")}</span>
-      <span aria-hidden="true">
+      <span aria-hidden="true" className="hidden motion-reduce:inline">
+        {phrases.join(" / ")}
+      </span>
+      <span aria-hidden="true" className="motion-reduce:hidden">
         {shown}
         {still ? null : (
           <span className="hero-caret ml-0.5 inline-block w-0.5 bg-highlight align-middle">

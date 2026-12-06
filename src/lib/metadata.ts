@@ -7,21 +7,26 @@ import {
 import type { Metadata, Viewport } from "next";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
-import { home, layout, t, ui } from "@/lib/content";
+import { home, hrefs, layout, t, ui } from "@/lib/content";
 
 // Search and link preview data shared by every page of one language.
 export function siteMetadata(locale: Locale): Metadata {
   const { src, width, height } = images[layout.previewImage];
+  const siteName = t(ui.siteName, locale);
+  const description = t(home.about.paragraphs[1], locale);
   return {
     metadataBase: new URL(COE_BHT_SITE_URL),
     title: {
-      default: t(ui.siteName, locale),
+      default: siteName,
       template: `%s | ${SITE_TITLE_SUFFIX}`,
     },
-    description: t(home.about.paragraphs[1], locale),
+    description,
     openGraph: {
       type: "website",
-      siteName: t(ui.siteName, locale),
+      siteName,
+      title: siteName,
+      description,
+      url: hrefs.home(locale),
       locale: OPEN_GRAPH_LOCALES[locale],
       images: [{ url: src, width, height }],
     },

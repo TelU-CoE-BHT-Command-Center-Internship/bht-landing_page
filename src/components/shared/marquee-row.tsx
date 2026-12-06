@@ -34,6 +34,10 @@ export function MarqueeRow({
     1,
     Math.ceil(MARQUEE_MIN_ITEMS / Math.max(items.length, 1)),
   );
+  const copyTags: string[] = [];
+  for (let c = 0; c < copies; c += 1) {
+    copyTags.push(c === 0 ? "primary" : `repeat-${c}`);
+  }
   const plugins = useMemo(() => {
     if (
       typeof window !== "undefined" &&
@@ -58,16 +62,25 @@ export function MarqueeRow({
       plugins={plugins}
     >
       <CarouselContent>
-        {Array.from({ length: copies }, (_, copy) =>
-          items.map((item, index) => (
-            <CarouselItem
-              aria-hidden={copy > 0 ? true : undefined}
-              className={cn(basis)}
-              key={`${copy}-${(item as { key?: string }).key ?? index}`}
-            >
-              {item}
-            </CarouselItem>
-          )),
+        {copyTags.map((copyTag) =>
+          items.map((item) => {
+            const itemKey =
+              typeof item === "object" &&
+              item !== null &&
+              "key" in item &&
+              item.key != null
+                ? String(item.key)
+                : "item";
+            return (
+              <CarouselItem
+                aria-hidden={copyTag !== "primary" ? true : undefined}
+                className={cn(basis)}
+                key={`${copyTag}-${itemKey}`}
+              >
+                {item}
+              </CarouselItem>
+            );
+          }),
         )}
       </CarouselContent>
     </Carousel>

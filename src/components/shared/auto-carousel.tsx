@@ -23,6 +23,8 @@ type AutoCarouselProps = {
   /** Milliseconds between automatic moves. */
   delay?: number;
   label: string;
+  prevLabel?: string;
+  nextLabel?: string;
 };
 
 // The viewport reaches past the text column by the edge offset, so cards fade out in the margin, not at a hard edge.
@@ -35,10 +37,16 @@ export function AutoCarousel({
   children,
   delay = CAROUSEL_DELAY_MS.default,
   label,
+  prevLabel,
+  nextLabel,
 }: AutoCarouselProps) {
   const items = Children.toArray(children);
   const copies =
     items.length > 1 ? Math.ceil(CAROUSEL_MIN_SLIDES / items.length) : 1;
+  const copyTags: string[] = [];
+  for (let c = 0; c < copies; c += 1) {
+    copyTags.push(c === 0 ? "primary" : `repeat-${c}`);
+  }
   const plugins = useMemo(() => {
     if (
       typeof window !== "undefined" &&
@@ -65,23 +73,37 @@ export function AutoCarousel({
         className="cursor-grab select-none active:cursor-grabbing [&_img]:pointer-events-none"
         viewportClassName="-mx-4 [mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-32px),transparent)]"
       >
-        {Array.from({ length: copies }, (_, copy) =>
-          items.map((item, index) => (
-            <CarouselItem
-              aria-hidden={copy > 0 ? true : undefined}
-              className={cn(basis)}
-              inert={copy > 0 ? true : undefined}
-              key={`${copy}-${(item as { key?: string }).key ?? index}`}
-            >
-              {item}
-            </CarouselItem>
-          )),
+        {copyTags.map((copyTag) =>
+          items.map((item) => {
+            const itemKey =
+              typeof item === "object" &&
+              item !== null &&
+              "key" in item &&
+              item.key != null
+                ? String(item.key)
+                : "slide";
+            return (
+              <CarouselItem
+                aria-hidden={copyTag !== "primary" ? true : undefined}
+                className={cn(basis)}
+                key={`${copyTag}-${itemKey}`}
+              >
+                {item}
+              </CarouselItem>
+            );
+          }),
         )}
       </CarouselContent>
       {items.length > 1 ? (
         <div className="mt-5 flex justify-center gap-3">
-          <CarouselPrevious className="static inset-auto my-0 translate-y-0 text-foreground" />
-          <CarouselNext className="static inset-auto my-0 translate-y-0 text-foreground" />
+          <CarouselPrevious
+            className="static inset-auto my-0 translate-y-0 text-foreground"
+            label={prevLabel}
+          />
+          <CarouselNext
+            className="static inset-auto my-0 translate-y-0 text-foreground"
+            label={nextLabel}
+          />
         </div>
       ) : null}
     </Carousel>

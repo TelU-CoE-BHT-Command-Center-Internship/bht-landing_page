@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 type SectionProps = {
   anchor: string;
   title?: string;
+  headingLevel?: "h1" | "h2";
   /** "dark" is a navy band over a blurred copy of the backdrop image, with light text. */
   tone?: "plain" | "muted" | "dark";
   backdrop?: StaticImageData;
@@ -15,11 +16,13 @@ type SectionProps = {
 export function Section({
   anchor,
   backdrop,
+  headingLevel = "h2",
   title,
   tone = "plain",
   children,
 }: SectionProps) {
   const dark = tone === "dark";
+  const Heading = headingLevel;
 
   return (
     <section
@@ -47,7 +50,7 @@ export function Section({
       ) : null}
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 sm:px-6">
         {title ? (
-          <h2
+          <Heading
             id={`${anchor}-title`}
             className={cn(
               "text-2xl font-bold tracking-tight md:text-3xl",
@@ -55,7 +58,7 @@ export function Section({
             )}
           >
             {titleCase(title)}
-          </h2>
+          </Heading>
         ) : null}
         {children}
       </div>

@@ -18,21 +18,21 @@ To keep the packages out of this folder, run in Podman instead: `podman compose 
 
 ## Folders
 
-| Folder | Holds |
-|---|---|
-| `src/app/` | Page addresses, Indonesian under `(id)` and English under `(en)` |
-| `src/components/blocks/` | Home page sections and the list that places them |
-| `src/components/shared/` | Parts used by several sections |
-| `src/components/layout/` | Page frame, header, footer, language switch |
-| `src/components/pages/` | Member list, member profile and BHT-Nexus notice |
-| `src/components/ui/` | Basic elements from shadcn/ui |
-| `src/lib/`, `src/i18n/` | Content reading, image registry, helpers, languages |
-| `data/layout/` | Menu and order of the home page sections |
-| `data/content/` | Text in both languages, members, partners |
-| `data/schemas/` | JSON Schema of each data file, shared with the BHT-Nexus editor |
-| `data/assets/` | Images, any folder. A file name is its key in the content files, so it is unique and lower case; `npm run assets` (run before dev, build and typecheck) lists them in `src/lib/assets.generated.ts` |
-| `configs/` | Settings: `site.ts` (addresses, map, search preview), `routes.ts` (page addresses), `motion.ts` (timings), `text.ts` (title case words) |
-| `scripts/` | `validate-data.mjs` and the map worker copy |
+| Folder                   | Holds                                                                                                                                                                                               |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/app/`               | Shared `[locale]` route tree (`/id/...` rewritten from `/`, `/anggota`, `/nexus`; `/en/...` English) via `src/proxy.ts`                                                                             |
+| `src/components/blocks/` | Home page sections and the list that places them                                                                                                                                                    |
+| `src/components/shared/` | Parts used by several sections                                                                                                                                                                      |
+| `src/components/layout/` | Page frame, header, footer, language switch                                                                                                                                                         |
+| `src/components/pages/`  | Member list, member profile and BHT-Nexus notice                                                                                                                                                    |
+| `src/components/ui/`     | Basic elements from shadcn/ui                                                                                                                                                                       |
+| `src/lib/`, `src/i18n/`  | Content reading, image registry, helpers, languages                                                                                                                                                 |
+| `data/layout/`           | Menu and order of the home page sections                                                                                                                                                            |
+| `data/content/`          | Text in both languages, members, partners                                                                                                                                                           |
+| `data/schemas/`          | JSON Schema of each data file, shared with the BHT-Nexus editor                                                                                                                                     |
+| `data/assets/`           | Images, any folder. A file name is its key in the content files, so it is unique and lower case; `npm run assets` (run before dev, build and typecheck) lists them in `src/lib/assets.generated.ts` |
+| `configs/`               | Settings: `site.ts` (addresses, map, search preview), `routes.ts` (page addresses), `motion.ts` (timings), `text.ts` (title case words)                                                             |
+| `scripts/`               | `validate-data.mjs` and the map worker copy                                                                                                                                                         |
 
 Rules for the three kinds of file: text, lists and numbers that an editor changes are data in `data/`; values that a developer tunes are settings in `configs/`; `src/` holds logic only. All code comments are in English.
 

@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/carousel";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
-import { home, t } from "@/lib/content";
+import { home, t, ui } from "@/lib/content";
 import { titleCase } from "@/lib/text";
 
 type HeroData = typeof home.hero;
@@ -50,6 +50,7 @@ function Slide({ hero, locale }: { hero: HeroData; locale: Locale }) {
         </div>
         <div className="animate-in fade-in slide-in-from-bottom-2 delay-500 duration-700">
           <Button
+            className="focus-visible:border-white focus-visible:ring-white/80"
             nativeButton={false}
             render={<a href={hero.cta.href} />}
             size="lg"
@@ -86,14 +87,17 @@ export function HeroBlock({
     <section id={anchor}>
       <Carousel opts={{ loop: true }}>
         <CarouselContent className="ml-0">
-          {slides.map((hero, index) => (
-            <CarouselItem className="pl-0" key={`${hero.title.en}-${index}`}>
+          {slides.map((hero) => (
+            <CarouselItem className="pl-0" key={hero.title.en}>
               <Slide hero={hero} locale={locale} />
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="left-4" />
-        <CarouselNext className="right-4" />
+        <CarouselPrevious
+          className="left-4"
+          label={t(ui.carouselPrevious, locale)}
+        />
+        <CarouselNext className="right-4" label={t(ui.carouselNext, locale)} />
       </Carousel>
     </section>
   );

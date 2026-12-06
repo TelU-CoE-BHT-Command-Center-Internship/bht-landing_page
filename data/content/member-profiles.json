@@ -70,8 +70,8 @@
           ],
           [
             {
-              "en": "2",
-              "id": "2"
+              "en": "3",
+              "id": "3"
             },
             {
               "en": "S3",
@@ -129,7 +129,7 @@
             },
             {
               "en": "Head of Electronics Devices and Embedded System Laboratory",
-              "id": "Kepala Laboratorium Perangkat Elektronika dan Sistem Embedded"
+              "id": "Kepala Laboratorium Perangkat Elektronika dan Sistem Tertanam"
             }
           ],
           [
@@ -182,7 +182,7 @@
               "id": "No./Tema"
             },
             {
-              "en": "Ultrasound Based-Measurement",
+              "en": "Ultrasound-Based Measurement",
               "id": "Pengukuran Berbasis Ultrasonografi"
             },
             {
@@ -208,7 +208,7 @@
               "id": "Tele-USG"
             },
             {
-              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "en": "Toddler Growth & Stunting Detection",
               "id": "Tumbuh Kembang Balita & Deteksi Stunting"
             },
             {
@@ -221,6 +221,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Technology Readiness Level-5, ITB Collab.",
               "id": "Tingkat Kesiapan Teknologi 5, Kolaborasi ITB"
@@ -249,7 +253,7 @@
             },
             {
               "en": "Wearable 5 Human Vital Signs",
-              "id": "Wearable 5 Tanda Vital Manusia"
+              "id": "Perangkat Pakai 5 Tanda Vital Manusia"
             },
             {
               "en": "Safe-Human Model for Leakage Gas",
@@ -261,6 +265,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "",
               "id": ""
@@ -353,8 +361,8 @@
           ],
           [
             {
-              "en": "2",
-              "id": "2"
+              "en": "3",
+              "id": "3"
             },
             {
               "en": "S3",
@@ -505,8 +513,8 @@
               "id": "Alat Bantu Kesehatan"
             },
             {
-              "en": "Based-Measurement",
-              "id": "Berbasis Pengukuran"
+              "en": "Ultrasound-Based Measurement",
+              "id": "Pengukuran Berbasis Ultrasonografi"
             }
           ],
           [
@@ -515,7 +523,7 @@
               "id": "1"
             },
             {
-              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "en": "Toddler Growth & Stunting Detection",
               "id": "Tumbuh Kembang Balita & Deteksi Stunting"
             },
             {
@@ -532,6 +540,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Industrial License, Technology Readiness Level-7",
               "id": "Lisensi Industri, Tingkat Kesiapan Teknologi 7"
@@ -556,7 +568,7 @@
             },
             {
               "en": "Wearable 5 Human Vital Signs",
-              "id": "Wearable 5 Tanda Vital Manusia"
+              "id": "Perangkat Pakai 5 Tanda Vital Manusia"
             },
             {
               "en": "Safe-Human Model for Leakage Gas",
@@ -565,9 +577,17 @@
             {
               "en": "Pressure Ulcer Healing Therapy",
               "id": "Terapi Penyembuhan Luka Tekan"
+            },
+            {
+              "en": "",
+              "id": ""
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Granted Patent, Technology Readiness Level-6",
               "id": "Paten Diberikan, Tingkat Kesiapan Teknologi 6"
@@ -609,6 +629,10 @@
           ],
           [
             {
+              "en": "",
+              "id": ""
+            },
+            {
               "en": "Technology Readiness Level-2",
               "id": "Tingkat Kesiapan Teknologi 2"
             },
@@ -648,6 +672,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "",
               "id": ""
@@ -740,8 +768,8 @@
           ],
           [
             {
-              "en": "2",
-              "id": "2"
+              "en": "3",
+              "id": "3"
             },
             {
               "en": "S3",
@@ -820,7 +848,7 @@
               "id": "No./Tema"
             },
             {
-              "en": "Ultrasound Based-Measurement",
+              "en": "Ultrasound-Based Measurement",
               "id": "Pengukuran Berbasis Ultrasonografi"
             },
             {
@@ -851,6 +879,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Technology Readiness Level-3",
               "id": "Tingkat Kesiapan Teknologi 3"
@@ -884,6 +916,10 @@
           ],
           [
             {
+              "en": "",
+              "id": ""
+            },
+            {
               "en": "Technology Readiness Level-5, ITB Collab.",
               "id": "Tingkat Kesiapan Teknologi 5, Kolaborasi ITB"
             },
@@ -902,7 +938,7 @@
               "id": "3"
             },
             {
-              "en": "Penusukan Jarum dengan Bantuan USG",
+              "en": "Ultrasound-Guided Needle Insertion",
               "id": "Penusukan Jarum dengan Bantuan USG"
             },
             {
@@ -915,6 +951,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Technology Readiness Level-3",
               "id": "Tingkat Kesiapan Teknologi 3"
@@ -1087,7 +1127,7 @@
               "id": "No./Tema"
             },
             {
-              "en": "Ultrasound Based-Measurement",
+              "en": "Ultrasound-Based Measurement",
               "id": "Pengukuran Berbasis Ultrasonografi"
             },
             {
@@ -1113,7 +1153,7 @@
               "id": ""
             },
             {
-              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "en": "Toddler Growth & Stunting Detection",
               "id": "Tumbuh Kembang Balita & Deteksi Stunting"
             },
             {
@@ -1126,6 +1166,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "",
               "id": ""
@@ -1166,6 +1210,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Technology Readiness Level-5, ITB Collab.",
               "id": "Tingkat Kesiapan Teknologi 5, Kolaborasi ITB"
@@ -1334,7 +1382,7 @@
               "id": "1"
             },
             {
-              "en": "Tumbuh Kembang Balita & Deteksi Stunting",
+              "en": "Toddler Growth & Stunting Detection",
               "id": "Tumbuh Kembang Balita & Deteksi Stunting"
             },
             {
@@ -1343,6 +1391,10 @@
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "Industrial License, Technology Readiness Level-7",
               "id": "Lisensi Industri, Tingkat Kesiapan Teknologi 7"
@@ -1427,8 +1479,8 @@
           ],
           [
             {
-              "en": "2",
-              "id": "2"
+              "en": "3",
+              "id": "3"
             },
             {
               "en": "S3",
@@ -1485,8 +1537,8 @@
               "id": "2023-Sekarang"
             },
             {
-              "en": "Head of AAE Laboratory",
-              "id": "Kepala Laboratorium AAE"
+              "en": "Head of Advanced Electrical Engineering Laboratory",
+              "id": "Kepala Laboratorium Teknik Elektro Lanjut"
             }
           ]
         ]
@@ -1511,8 +1563,8 @@
               "id": "2022-2029"
             },
             {
-              "en": "2020-2026",
-              "id": "2020-2026"
+              "en": "2020-2027",
+              "id": "2020-2027"
             }
           ],
           [
@@ -1553,6 +1605,10 @@
           ],
           [
             {
+              "en": "",
+              "id": ""
+            },
+            {
               "en": "Technology Readiness Level-3, International Collab.",
               "id": "Tingkat Kesiapan Teknologi 3, Kolaborasi Internasional"
             },
@@ -1589,6 +1645,10 @@
               "id": ""
             },
             {
+              "en": "",
+              "id": ""
+            },
+            {
               "en": "Technology Readiness Level-3",
               "id": "Tingkat Kesiapan Teknologi 3"
             },
@@ -1609,9 +1669,17 @@
             {
               "en": "Pain Management System",
               "id": "Sistem Manajemen Nyeri"
+            },
+            {
+              "en": "",
+              "id": ""
             }
           ],
           [
+            {
+              "en": "",
+              "id": ""
+            },
             {
               "en": "",
               "id": ""

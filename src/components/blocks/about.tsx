@@ -19,13 +19,13 @@ export function AboutBlock({
 
   return (
     <Section anchor={anchor} title={t(about.heading, locale)} tone={tone}>
-      <div className="grid gap-8 md:grid-cols-[minmax(0,18rem)_1fr]">
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,18rem)_1fr]">
         <Image
           alt={t(home.contact.name, locale)}
           className="mx-auto h-auto w-full max-w-xs"
           src={images["logo-badge.svg"]}
         />
-        <div className="flex flex-col gap-6">
+        <div className="flex min-w-0 flex-col gap-6">
           <Card>
             <CardContent>
               <dl className="grid gap-4 sm:grid-cols-[10rem_1fr]">
@@ -38,8 +38,11 @@ export function AboutBlock({
                       {"list" in fact && fact.list ? (
                         <ul className="flex flex-wrap gap-2">
                           {fact.list.map((item) => (
-                            <li key={item.en}>
-                              <Badge variant="secondary">
+                            <li className="max-w-full" key={item.en}>
+                              <Badge
+                                className="h-auto max-w-full whitespace-normal py-1 text-left"
+                                variant="secondary"
+                              >
                                 {t(item, locale)}
                               </Badge>
                             </li>

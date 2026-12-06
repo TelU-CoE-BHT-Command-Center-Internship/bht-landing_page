@@ -15,7 +15,9 @@ export function proxy(request: NextRequest) {
         : stripped.startsWith("/members/")
           ? `/anggota${stripped.slice("/members".length)}`
           : stripped;
-    return NextResponse.redirect(new URL(`${target}${search}`, request.url));
+    const url = request.nextUrl.clone();
+    url.pathname = target;
+    return NextResponse.redirect(url, { status: 308 });
   }
 
   if (pathname === "/") {

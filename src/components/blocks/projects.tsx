@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
-import { home, t } from "@/lib/content";
+import { home, t, ui } from "@/lib/content";
 
 type Source = "research" | "community";
 
@@ -35,6 +35,8 @@ export function ProjectsBlock({
         }
         delay={CAROUSEL_DELAY_MS.projects}
         label={t(data.heading, locale)}
+        nextLabel={t(ui.carouselNext, locale)}
+        prevLabel={t(ui.carouselPrevious, locale)}
       >
         {data.items.map((project) => (
           <Card className="h-full overflow-hidden pt-0" key={project.title.en}>

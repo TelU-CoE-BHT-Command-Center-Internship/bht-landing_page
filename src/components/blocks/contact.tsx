@@ -43,7 +43,10 @@ export function ContactBlock({
                 aria-hidden="true"
                 className="mt-1 size-4 shrink-0 text-primary"
               />
-              <span>{t(contact.address, locale)}</span>
+              <span>
+                <span className="sr-only">{t(ui.addressLabel, locale)}: </span>
+                {t(contact.address, locale)}
+              </span>
             </p>
             <p className="flex items-center gap-3">
               <Phone
@@ -54,6 +57,7 @@ export function ContactBlock({
                 className="underline-offset-4 hover:underline"
                 href={`tel:${contact.phone.replace(/-/g, "")}`}
               >
+                <span className="sr-only">{t(ui.phoneLabel, locale)}: </span>
                 {contact.phone}
               </a>
             </p>
@@ -64,9 +68,10 @@ export function ContactBlock({
                   className="size-4 shrink-0 text-primary"
                 />
                 <a
-                  className="underline-offset-4 hover:underline"
+                  className="min-w-0 break-all underline-offset-4 hover:underline"
                   href={`mailto:${email}`}
                 >
+                  <span className="sr-only">{t(ui.emailLabel, locale)}: </span>
                   {email}
                 </a>
               </p>
