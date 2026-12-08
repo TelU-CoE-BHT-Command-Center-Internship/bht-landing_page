@@ -1,6 +1,6 @@
 # Development container. The source is mounted from this folder; packages and build output live in
 # named volumes inside Podman, so this folder never holds node_modules or .next.
-#   site:   podman compose -f compose.dev.yaml up
+#   site:   podman compose -f compose.dev.yaml up   (http://localhost:3002, the backend of BHT-Nexus holds 3000)
 #   checks: podman compose -f compose.dev.yaml run --rm dev sh -c "test -d node_modules/next || npm ci; npm run check"
 services:
   dev:
@@ -8,7 +8,7 @@ services:
     working_dir: /app
     command: sh -c "test -d node_modules/next || npm ci; npm run dev -- --hostname 0.0.0.0"
     ports:
-      - "3000:3000"
+      - "3002:3000"
     volumes:
       - .:/app
       - node_modules:/app/node_modules
