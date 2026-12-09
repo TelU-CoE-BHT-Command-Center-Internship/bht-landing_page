@@ -19,7 +19,7 @@ type HeroData = typeof home.hero;
 // Fills the screen below the header. Word order follows the old site; the name reads as a title, no capitals.
 function Slide({ hero, locale }: { hero: HeroData; locale: Locale }) {
   return (
-    <div className="relative isolate flex -mt-16 min-h-svh items-center pt-16 overflow-hidden text-white">
+    <div className="relative isolate flex min-h-svh items-center pt-16 overflow-hidden text-white">
       <Image
         alt=""
         className="hero-drift -z-20 object-cover"
@@ -75,16 +75,17 @@ export function HeroBlock({
   locale: Locale;
   slides?: HeroData[];
 }) {
+  // Only a hero that opens the page reaches up behind the header; moved lower in the layout it must not cover the block above
   if (slides.length === 1) {
     return (
-      <section id={anchor}>
+      <section className="first:-mt-16" id={anchor}>
         <Slide hero={slides[0]} locale={locale} />
       </section>
     );
   }
 
   return (
-    <section id={anchor}>
+    <section className="first:-mt-16" id={anchor}>
       <Carousel opts={{ loop: true }}>
         <CarouselContent className="ml-0">
           {slides.map((hero) => (

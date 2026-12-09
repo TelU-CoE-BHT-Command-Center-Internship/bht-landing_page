@@ -14,6 +14,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import { removeFromTabOrder } from "@/lib/focus";
 import { cn } from "@/lib/utils";
 
 type AutoCarouselProps = {
@@ -87,6 +88,7 @@ export function AutoCarousel({
                 aria-hidden={copyTag !== "primary" ? true : undefined}
                 className={cn(basis)}
                 key={`${copyTag}-${itemKey}`}
+                ref={copyTag !== "primary" ? removeFromTabOrder : undefined}
               >
                 {item}
               </CarouselItem>
