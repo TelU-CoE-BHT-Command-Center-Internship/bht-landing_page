@@ -31,6 +31,10 @@
     {
       "en": "Contact",
       "id": "Kontak"
+    },
+    {
+      "en": "News",
+      "id": "Berita"
     }
   ],
   "hero": {
@@ -536,6 +540,57 @@
             "value": {
               "en": "2023",
               "id": "2023"
+            }
+          }
+        ],
+        "image": null
+      }
+    ]
+  },
+  "news": {
+    "heading": {
+      "en": "News",
+      "id": "Berita"
+    },
+    "items": [
+      {
+        "year": {
+          "en": "29 September 2026",
+          "id": "29 September 2026"
+        },
+        "title": {
+          "en": "IMTECH-BME 2026 workshops at ITB East Hall",
+          "id": "Workshop IMTECH-BME 2026 di ITB East Hall"
+        },
+        "fields": [
+          {
+            "label": {
+              "en": "Event",
+              "id": "Acara"
+            },
+            "value": {
+              "en": "Two workshops of IMTECH-BME 2026",
+              "id": "Dua workshop IMTECH-BME 2026"
+            }
+          },
+          {
+            "label": {
+              "en": "Topics",
+              "id": "Topik"
+            },
+            "value": {
+              "en": "AI and the Future of Learning: Ethics, Innovation, and Human-Centered Education; AI for Healthcare Technology in Indonesia",
+              "id": "AI and the Future of Learning: Ethics, Innovation, and Human-Centered Education; AI for Healthcare Technology in Indonesia"
+            }
+          },
+          {
+            "label": {
+              "en": "Venue",
+              "id": "Tempat"
+            },
+            "value": {
+              "en": "ITB East Hall, Bandung",
+              "id": "ITB East Hall, Bandung"
             }
           }
         ],

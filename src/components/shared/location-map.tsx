@@ -137,7 +137,8 @@ export function LocationMapClient({
       className="relative h-80 w-full overflow-hidden rounded-xl border bg-muted"
       data-map-status={status}
     >
-      <div className="absolute inset-0" ref={containerRef} />
+      {/* A height, not `absolute`: the MapLibre style sheet sets `position: relative` and wins over Tailwind. */}
+      <div className="size-full" ref={containerRef} />
       {status !== "ready" ? (
         <output className="absolute inset-0 flex items-center justify-center text-sm text-muted-foreground">
           {status === "error" ? errorLabel : loadingLabel}

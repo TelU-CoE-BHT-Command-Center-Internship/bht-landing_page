@@ -106,6 +106,7 @@
     },
     "research": { "$ref": "#/$defs/projectList" },
     "community": { "$ref": "#/$defs/projectList" },
+    "news": { "$ref": "#/$defs/projectList" },
     "partners": {
       "type": "object",
       "properties": {
@@ -168,6 +169,7 @@
     "training",
     "research",
     "community",
+    "news",
     "partners",
     "contact",
     "labels"

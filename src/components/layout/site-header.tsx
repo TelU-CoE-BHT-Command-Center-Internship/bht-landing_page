@@ -27,7 +27,7 @@ import { hrefs, t, ui } from "@/lib/content";
 import { navEntries } from "@/lib/navigation";
 
 const triggerClass =
-  "bg-transparent text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground focus:bg-primary-foreground/10 focus:text-primary-foreground focus-visible:ring-highlight/80 focus-visible:outline-highlight data-popup-open:bg-primary-foreground/15 data-popup-open:hover:bg-primary-foreground/15 data-popup-open:text-primary-foreground data-open:bg-primary-foreground/15 data-open:hover:bg-primary-foreground/15 data-open:focus:bg-primary-foreground/15 data-open:text-primary-foreground";
+  "bg-transparent font-medium text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground focus:bg-primary-foreground/10 focus:text-primary-foreground focus-visible:ring-highlight/80 focus-visible:outline-highlight data-popup-open:bg-primary-foreground/15 data-popup-open:hover:bg-primary-foreground/15 data-popup-open:text-primary-foreground data-open:bg-primary-foreground/15 data-open:hover:bg-primary-foreground/15 data-open:focus:bg-primary-foreground/15 data-open:text-primary-foreground";
 
 export function SiteHeader({ locale }: { locale: Locale }) {
   const base = hrefs.home(locale);

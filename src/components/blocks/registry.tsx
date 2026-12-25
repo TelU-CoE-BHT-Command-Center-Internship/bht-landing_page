@@ -54,7 +54,11 @@ export function renderBlock(block: Block, index: number, locale: Locale) {
           anchor={block.anchor}
           key={key}
           locale={locale}
-          source={block.source === "community" ? "community" : "research"}
+          source={
+            block.source === "community" || block.source === "news"
+              ? block.source
+              : "research"
+          }
           tone={tone}
         />
       );

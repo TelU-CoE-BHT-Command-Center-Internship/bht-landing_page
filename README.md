@@ -12,7 +12,7 @@ npm run dev
 npm run check:data && npm run lint && npm run typecheck && npm run build
 ```
 
-To keep the packages out of this folder, run in Podman instead: `podman compose -f compose.dev.yaml up` starts the site on port 3000; the checks command is in `compose.dev.yaml`.
+To keep the packages out of this folder, run in Podman instead: `podman compose -f compose.dev.yaml up` starts the site on http://localhost:3002; the checks command is in `compose.dev.yaml`.
 
 `npm run check:data` checks every file in `data/content/` and `data/layout/` against its schema in `data/schemas/`, and that image keys, menu entries and member profiles point at something that exists.
 
@@ -20,7 +20,7 @@ To keep the packages out of this folder, run in Podman instead: `podman compose 
 
 | Folder                   | Holds                                                                                                                                                                                               |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `src/app/`               | Shared `[locale]` route tree (`/id/...` rewritten from `/`, `/anggota`, `/nexus`; `/en/...` English) via `src/proxy.ts`                                                                             |
+| `src/app/`               | Shared `[locale]` route tree (`/id/...` rewritten from `/`, `/members`, `/nexus`; `/en/...` English) via `src/proxy.ts`                                                                             |
 | `src/components/blocks/` | Home page sections and the list that places them                                                                                                                                                    |
 | `src/components/shared/` | Parts used by several sections                                                                                                                                                                      |
 | `src/components/layout/` | Page frame, header, footer, language switch                                                                                                                                                         |
