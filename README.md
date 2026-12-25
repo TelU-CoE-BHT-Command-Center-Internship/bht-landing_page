@@ -21,7 +21,7 @@ To keep the packages out of this folder, run in Podman instead: `podman compose 
 `main` is the live site, https://coe-bht.vercel.app. A rule on `main` refuses a direct push. Every change goes through a pull request:
 
 1. Push a branch and open a pull request to `main`.
-2. GitHub runs `.github/workflows/check.yml`: data, lint, types and build. Vercel builds a preview and puts its link in the pull request.
+2. GitHub runs `.github/workflows/check.yml`: data, lint, types and build. Vercel builds a preview and puts its link in the pull request. The preview opens only for a person who is signed in to the Vercel account.
 3. Read the preview, then merge. GitHub allows the merge when the check has passed on a branch that contains the newest `main`. If `main` has moved, press **Update branch** and wait for the check again.
 4. Vercel builds the merge commit and puts it live. The check runs again on `main` and also looks for known vulnerabilities in the packages.
 
