@@ -9,11 +9,26 @@ import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, hrefs, layout, t, ui } from "@/lib/content";
 
+// What a shared link to one page shows. A page that sets its own replaces the one of the layout as a whole.
+export function linkPreview(
+  locale: Locale,
+  page: { title: string; description?: string; url: string },
+): Metadata["openGraph"] {
+  const { src, width, height } = images[layout.previewImage];
+  return {
+    ...page,
+    type: "website",
+    siteName: t(ui.siteName, locale),
+    locale: OPEN_GRAPH_LOCALES[locale],
+    images: [{ url: src, width, height }],
+  };
+}
+
 // Search and link preview data shared by every page of one language.
 export function siteMetadata(locale: Locale): Metadata {
-  const { src, width, height } = images[layout.previewImage];
   const siteName = t(ui.siteName, locale);
-  const description = t(home.about.paragraphs[1], locale);
+  const [first, second = first] = home.about.paragraphs;
+  const description = t(second, locale);
   return {
     metadataBase: new URL(COE_BHT_SITE_URL),
     title: {
@@ -21,15 +36,11 @@ export function siteMetadata(locale: Locale): Metadata {
       template: `%s | ${SITE_TITLE_SUFFIX}`,
     },
     description,
-    openGraph: {
-      type: "website",
-      siteName,
+    openGraph: linkPreview(locale, {
       title: siteName,
       description,
       url: hrefs.home(locale),
-      locale: OPEN_GRAPH_LOCALES[locale],
-      images: [{ url: src, width, height }],
-    },
+    }),
     twitter: { card: "summary_large_image" },
   };
 }

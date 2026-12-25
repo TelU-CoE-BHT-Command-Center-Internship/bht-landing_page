@@ -88,7 +88,11 @@ export function GalleryBlock({
       {layout === "grid" ? (
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item) => (
-            <Poster item={item} key={item.title.en} locale={locale} />
+            <Poster
+              item={item}
+              key={`${item.title.en}-${item.title.id}-${item.poster}`}
+              locale={locale}
+            />
           ))}
         </div>
       ) : (
@@ -99,7 +103,11 @@ export function GalleryBlock({
           prevLabel={t(ui.carouselPrevious, locale)}
         >
           {items.map((item) => (
-            <Poster item={item} key={item.title.en} locale={locale} />
+            <Poster
+              item={item}
+              key={`${item.title.en}-${item.title.id}-${item.poster}`}
+              locale={locale}
+            />
           ))}
         </AutoCarousel>
       )}

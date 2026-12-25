@@ -129,7 +129,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               </SheetTitle>
               <nav
                 aria-label={t(ui.mainNavigation, locale)}
-                className="flex flex-col gap-1 p-4"
+                className="flex min-h-0 flex-col gap-1 overflow-y-auto p-4"
               >
                 {entries.map((entry) =>
                   "items" in entry ? (
