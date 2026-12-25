@@ -1,6 +1,6 @@
+import { cn } from "cn";
 import Image, { type StaticImageData } from "next/image";
 import { titleCase } from "@/lib/text";
-import { cn } from "@/lib/utils";
 
 type SectionProps = {
   anchor: string;

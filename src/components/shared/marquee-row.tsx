@@ -1,6 +1,7 @@
 "use client";
 
 import { MARQUEE_MIN_ITEMS, MARQUEE_SPEED } from "@configs/motion";
+import { cn } from "cn";
 import AutoScroll from "embla-carousel-auto-scroll";
 import { Children, useMemo } from "react";
 import {
@@ -9,7 +10,6 @@ import {
   CarouselItem,
 } from "@/components/ui/carousel";
 import { removeFromTabOrder } from "@/lib/focus";
-import { cn } from "@/lib/utils";
 
 type MarqueeRowProps = {
   children: React.ReactNode;

@@ -1,4 +1,5 @@
 import { CAROUSEL_DELAY_MS } from "@configs/motion";
+import { cn } from "cn";
 import Image from "next/image";
 import { AutoCarousel } from "@/components/shared/auto-carousel";
 import { Section } from "@/components/shared/section";
@@ -8,7 +9,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, t, ui } from "@/lib/content";
-import { cn } from "@/lib/utils";
 
 type Source = "research" | "community" | "news";
 
