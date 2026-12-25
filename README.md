@@ -33,7 +33,7 @@ npm run format       # repairs format and import order
 3. Read the preview, then merge. GitHub allows the merge when the check has passed on a branch that contains the newest `main`. If `main` has moved, press **Update branch** and wait for the check again.
 4. Vercel builds the merge commit and puts it live. The job runs again on `main` and also looks for known weaknesses in the packages.
 
-A pull request opened by the BHT-Nexus content editor (branch `content/...`) works the same way: merging it publishes its text and images on the public site. Closing it without a merge publishes nothing. Its title is the one typed in the editor.
+A pull request opened by the BHT-Nexus content editor (branch `content/...`) works the same way: merging it publishes its text and images on the public site. Closing it without a merge publishes nothing. Its title uses the form `content: <what changes>`, up to 72 characters.
 
 To undo a bad version, open the project `bht-landing-page` in Vercel and press **Instant Rollback** on the production deployment. The free plan goes back one version only. After a rollback Vercel stops putting new merges live. Correct `main` first: press **Revert** on the merged pull request and merge the pull request that this opens. Then press **Manage** on the production deployment in Vercel and promote the newest deployment. New merges go live by themselves again.
 
