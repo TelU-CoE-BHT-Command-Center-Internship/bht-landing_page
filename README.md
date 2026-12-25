@@ -16,6 +16,19 @@ To keep the packages out of this folder, run in Podman instead: `podman compose 
 
 `npm run check:data` checks every file in `data/content/` and `data/layout/` against its schema in `data/schemas/`, and that image keys, menu entries and member profiles point at something that exists.
 
+## Publishing
+
+`main` is the live site, https://coe-bht.vercel.app. A rule on `main` refuses a direct push. Every change goes through a pull request:
+
+1. Push a branch and open a pull request to `main`.
+2. GitHub runs `.github/workflows/check.yml`: data, lint, types and build. Vercel builds a preview and puts its link in the pull request.
+3. Read the preview, then merge. GitHub allows the merge when the check has passed on a branch that contains the newest `main`. If `main` has moved, press **Update branch** and wait for the check again.
+4. Vercel builds the merge commit and puts it live. The check runs again on `main` and also looks for known vulnerabilities in the packages.
+
+A pull request opened by the BHT-Nexus content editor (branch `content/...`) works the same way: merging it publishes its text and images on the public site. Closing it without a merge publishes nothing.
+
+To undo a bad version, open the project `bht-landing-page` in Vercel and press **Instant Rollback** on the production deployment. The free plan goes back one version only. After a rollback Vercel stops putting new merges live. Correct `main` first: press **Revert** on the merged pull request and merge the pull request that this opens. Then press **Manage** on the production deployment in Vercel and promote the newest deployment. New merges go live by themselves again.
+
 ## Folders
 
 | Folder                   | Holds                                                                                                                                                                                               |
