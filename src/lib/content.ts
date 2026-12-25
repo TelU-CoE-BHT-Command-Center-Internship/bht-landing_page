@@ -13,7 +13,6 @@ export type L = { en: string; id: string };
 export const t = (text: L, locale: Locale): string => text[locale];
 
 export type Field = { label: L; value: L };
-export type Project = { year: L | null; title: L; fields: Field[] };
 export type MemberRow = (typeof members.rows)[number];
 export type Profile = {
   name: L;

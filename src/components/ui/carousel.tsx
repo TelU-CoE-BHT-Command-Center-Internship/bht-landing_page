@@ -117,6 +117,7 @@ function Carousel({
         canScrollNext,
       }}
     >
+      {/* biome-ignore lint/a11y/useSemanticElements: the carousel pattern uses this role on a plain element */}
       <div
         onKeyDownCapture={handleKeyDown}
         className={cn("relative", className)}
@@ -160,6 +161,7 @@ function CarouselItem({ className, ...props }: React.ComponentProps<"div">) {
   const { orientation } = useCarousel();
 
   return (
+    // biome-ignore lint/a11y/useSemanticElements: a slide is not a form group
     <div
       role="group"
       aria-roledescription="slide"
@@ -237,11 +239,11 @@ function CarouselNext({
 }
 
 export {
-  type CarouselApi,
   Carousel,
+  type CarouselApi,
   CarouselContent,
   CarouselItem,
-  CarouselPrevious,
   CarouselNext,
+  CarouselPrevious,
   useCarousel,
 };

@@ -7,21 +7,23 @@
     "node": ">=24.0.0 <25.0.0",
     "npm": ">=11.0.0 <12.0.0"
   },
+  "packageManager": "npm@11.16.0",
   "scripts": {
     "assets": "node scripts/generate-assets.mjs",
     "predev": "npm run assets && node scripts/copy-maplibre-worker.mjs",
-    "dev": "next dev",
+    "dev": "next dev --port 3002",
     "prebuild": "npm run assets && node scripts/copy-maplibre-worker.mjs",
     "build": "next build",
-    "start": "next start",
-    "lint": "biome check",
-    "check:data": "node scripts/validate-data.mjs",
-    "check:leaks": "node scripts/check-no-leaks.mjs",
-    "audit:deps": "node scripts/audit-dependencies.mjs",
-    "format": "biome format --write",
+    "start": "next start --port 3002",
+    "lint": "biome check --error-on-warnings",
+    "format": "biome check --write",
     "pretypecheck": "npm run assets",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "npm run check:data && npm run lint && npm run typecheck && npm run build"
+    "test": "npm run check:data",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "check:data": "node scripts/check-data.mjs",
+    "check:leaks": "node scripts/check-leaks.mjs",
+    "audit:deps": "npm audit --audit-level=high"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",
@@ -34,7 +36,6 @@
     "lucide-react": "1.88.0",
     "maplibre-gl": "6.21.0",
     "next": "16.5.0",
-    "postcss": "8.5.34",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

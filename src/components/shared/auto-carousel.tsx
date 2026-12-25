@@ -5,6 +5,7 @@ import {
   CAROUSEL_EDGE_OFFSET_PX,
   CAROUSEL_MIN_SLIDES,
 } from "@configs/motion";
+import { cn } from "cn";
 import Autoplay from "embla-carousel-autoplay";
 import { Children, useMemo } from "react";
 import {
@@ -15,7 +16,6 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { removeFromTabOrder } from "@/lib/focus";
-import { cn } from "@/lib/utils";
 
 type AutoCarouselProps = {
   children: React.ReactNode;

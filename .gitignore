@@ -1,14 +1,23 @@
+# packages, build output and generated files
 node_modules/
 .next/
 next-env.d.ts
 *.tsbuildinfo
-public/maplibre/
-src/lib/assets.generated.ts
+/public/maplibre/
+/src/lib/assets.generated.ts
 
-# agent and skill folders are never pushed
+# secrets and local settings
+.env*
+!.env.example
+*.pem
+.vercel/
+
+# assistant files
 .claude/
-skills-lock.json
+.codex/
+.cursor/
+.opencode/
 AGENTS.md
 CLAUDE.md
-
-.vercel
+GEMINI.md
+skills-lock.json
