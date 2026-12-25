@@ -61,7 +61,7 @@ Rules for the three kinds of file: text, lists and numbers that an editor change
 
 ## Rules
 
-The same rules hold in `bht-landing_page` and `bht-nexus-web`.
+The same rules hold in `landing_page` and `nexus-frontend`.
 
 - Language, names, comments, branches, commits, pull requests and issues: [CONTRIBUTING.md](CONTRIBUTING.md). A direct push to `main` is refused.
 - A pull request is merged when the job `quality` in `.github/workflows/ci.yml` has passed on a branch that contains the newest `main`. The job looks for secrets, then runs lint, types, tests and the build. On `main` it also fails on a package with a known weakness of level high or critical.
