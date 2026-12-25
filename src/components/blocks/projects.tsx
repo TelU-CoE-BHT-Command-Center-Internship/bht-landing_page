@@ -8,6 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Locale } from "@/i18n/locales";
 import { images } from "@/lib/assets";
 import { home, t, ui } from "@/lib/content";
+import { cn } from "@/lib/utils";
 
 type Source = "research" | "community";
 
@@ -40,7 +41,7 @@ export function ProjectsBlock({
       >
         {data.items.map((project) => (
           <Card
-            className="h-full overflow-hidden pt-0"
+            className={cn("h-full", project.image && "pt-0")}
             key={`${project.title.en}-${project.title.id}`}
           >
             {project.image ? (

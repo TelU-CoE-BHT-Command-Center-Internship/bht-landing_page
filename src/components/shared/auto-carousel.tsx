@@ -78,7 +78,7 @@ export function AutoCarousel({
     >
       <CarouselContent
         className="cursor-grab select-none active:cursor-grabbing [&_img]:pointer-events-none"
-        viewportClassName="-mx-4 [mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-32px),transparent)]"
+        viewportClassName="-mx-4 -my-px py-px [mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-32px),transparent)]"
       >
         {copyTags.map((copyTag) =>
           items.map((item) => {
