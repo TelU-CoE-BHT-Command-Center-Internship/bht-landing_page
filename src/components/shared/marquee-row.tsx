@@ -16,6 +16,8 @@ type MarqueeRowProps = {
   /** Direction the logos travel: "left" or "right". */
   direction?: "left" | "right";
   label: string;
+  carouselLabel: string;
+  slideLabel: string;
   /** Pixels per frame, about 60 frames a second. */
   speed?: number;
   basis?: string;
@@ -28,6 +30,8 @@ export function MarqueeRow({
   children,
   direction = "left",
   label,
+  carouselLabel,
+  slideLabel,
   speed = MARQUEE_SPEED.default,
 }: MarqueeRowProps) {
   const items = Children.toArray(children);
@@ -59,6 +63,7 @@ export function MarqueeRow({
   return (
     <Carousel
       aria-label={label}
+      carouselLabel={carouselLabel}
       opts={{ align: "start", dragFree: true, loop: true }}
       plugins={plugins}
     >
@@ -78,6 +83,7 @@ export function MarqueeRow({
                 className={cn(basis)}
                 key={`${copyTag}-${itemKey}`}
                 ref={copyTag !== "primary" ? removeFromTabOrder : undefined}
+                slideLabel={slideLabel}
               >
                 {item}
               </CarouselItem>

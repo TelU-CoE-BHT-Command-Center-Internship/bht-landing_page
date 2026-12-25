@@ -24,6 +24,8 @@ type AutoCarouselProps = {
   /** Milliseconds between automatic moves. */
   delay?: number;
   label: string;
+  carouselLabel: string;
+  slideLabel: string;
   prevLabel?: string;
   nextLabel?: string;
 };
@@ -38,6 +40,8 @@ export function AutoCarousel({
   children,
   delay = CAROUSEL_DELAY_MS.default,
   label,
+  carouselLabel,
+  slideLabel,
   prevLabel,
   nextLabel,
 }: AutoCarouselProps) {
@@ -67,6 +71,7 @@ export function AutoCarousel({
   return (
     <Carousel
       aria-label={label}
+      carouselLabel={carouselLabel}
       opts={{
         align: edgeOffset,
         // Without this, a row that does not loop starts at the viewport edge instead of the text column.
@@ -95,6 +100,7 @@ export function AutoCarousel({
                 className={cn(basis)}
                 key={`${copyTag}-${itemKey}`}
                 ref={copyTag !== "primary" ? removeFromTabOrder : undefined}
+                slideLabel={slideLabel}
               >
                 {item}
               </CarouselItem>
