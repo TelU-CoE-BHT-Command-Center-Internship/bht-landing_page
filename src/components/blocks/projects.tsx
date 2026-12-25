@@ -39,7 +39,10 @@ export function ProjectsBlock({
         prevLabel={t(ui.carouselPrevious, locale)}
       >
         {data.items.map((project) => (
-          <Card className="h-full overflow-hidden pt-0" key={project.title.en}>
+          <Card
+            className="h-full overflow-hidden pt-0"
+            key={`${project.title.en}-${project.title.id}`}
+          >
             {project.image ? (
               <AspectRatio ratio={16 / 7}>
                 <Image
@@ -67,7 +70,7 @@ export function ProjectsBlock({
                 {project.fields.map((field) => (
                   <div
                     className="contents"
-                    key={`${field.label.en}-${field.value.en}`}
+                    key={`${field.label.en}-${field.label.id}-${field.value.en}`}
                   >
                     <dt className="font-semibold text-primary">
                       {t(field.label, locale)}
