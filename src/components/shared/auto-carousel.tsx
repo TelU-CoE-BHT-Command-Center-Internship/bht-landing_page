@@ -67,7 +67,13 @@ export function AutoCarousel({
   return (
     <Carousel
       aria-label={label}
-      opts={{ align: edgeOffset, dragFree: false, loop: items.length > 1 }}
+      opts={{
+        align: edgeOffset,
+        // Without this, a row that does not loop starts at the viewport edge instead of the text column.
+        containScroll: false,
+        dragFree: false,
+        loop: items.length > 1,
+      }}
       plugins={plugins}
     >
       <CarouselContent

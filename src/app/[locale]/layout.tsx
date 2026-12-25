@@ -6,6 +6,8 @@ import { siteMetadata, siteViewport } from "@/lib/metadata";
 import "../globals.css";
 
 export const dynamicParams = false;
+// Every page is made again once a day, so the year in the footer changes without a build.
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));

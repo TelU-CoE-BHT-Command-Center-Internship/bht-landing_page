@@ -1,6 +1,8 @@
 // Checks data/content and data/layout against the schemas in data/schemas, then what a schema cannot: image keys exist,
 // menu positions and anchors resolve, member slugs have a profile. The BHT-Nexus editor uses the same schemas. Run: npm run check:data
+import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
+import { registerHooks } from "node:module";
 import { join } from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";
 import { IMAGE_NAME, listImages } from "./image-files.mjs";
@@ -105,6 +107,25 @@ if (members && profiles) {
     }
   }
 }
+
+// How headings and names are shown. Node does not know the path alias of tsconfig.json.
+registerHooks({
+  resolve: (name, context, next) => ({
+    ...next(name.replace("@configs/text", "../../configs/text.ts"), context),
+    format: "module-typescript",
+  }),
+});
+const { initials, titleCase } = await import("../src/lib/text.ts");
+assert.deepEqual(
+  ["TRAINING/SEMINAR", "Berita CoE BHT", "Riset Dan Inovasi"].map(titleCase),
+  ["Training/Seminar", "Berita CoE BHT", "Riset dan Inovasi"],
+);
+assert.deepEqual(
+  ["Irwan Susanto", "Drajat Wibowo", "Prof. Dr. Ir. Achmad Rizal"].map(
+    initials,
+  ),
+  ["IS", "DW", "AR"],
+);
 
 if (problems.length) {
   console.error(problems.join("\n"));

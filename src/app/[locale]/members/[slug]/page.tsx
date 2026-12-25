@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ProfilePage } from "@/components/pages/profile-page";
 import { pageLocale } from "@/i18n/page-locale";
 import { hrefs, memberProfiles, members, t } from "@/lib/content";
-import { pageAlternates } from "@/lib/metadata";
+import { linkPreview, pageAlternates } from "@/lib/metadata";
 
 export const dynamicParams = false;
 
@@ -24,7 +24,11 @@ export async function generateMetadata({
     title,
     description,
     openGraph: title
-      ? { title, description, url: hrefs.member(locale, slug) }
+      ? linkPreview(locale, {
+          title,
+          description,
+          url: hrefs.member(locale, slug),
+        })
       : undefined,
     alternates: pageAlternates(locale, (l) => hrefs.member(l, slug)),
   };
