@@ -10,7 +10,7 @@ import { images } from "@/lib/assets";
 import { home, t, ui } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
-type Source = "research" | "community";
+type Source = "research" | "community" | "news";
 
 // A carousel of cards with a year badge, a title and labelled facts (funder, scheme, leader, team, partner).
 export function ProjectsBlock({

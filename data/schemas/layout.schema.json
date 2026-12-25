@@ -65,7 +65,7 @@
           ]
         },
         "anchor": { "$ref": "common.schema.json#/$defs/anchor" },
-        "source": { "enum": ["training", "research", "community"] },
+        "source": { "enum": ["training", "research", "community", "news"] },
         "layout": { "enum": ["carousel", "grid"] },
         "tone": { "const": "dark" },
         "backdrop": { "$ref": "common.schema.json#/$defs/imageKey" }
@@ -77,7 +77,9 @@
           "if": { "properties": { "type": { "const": "projects" } } },
           "then": {
             "required": ["source"],
-            "properties": { "source": { "enum": ["research", "community"] } }
+            "properties": {
+              "source": { "enum": ["research", "community", "news"] }
+            }
           }
         },
         {
