@@ -34,10 +34,12 @@ export function ProjectsBlock({
             ? "basis-[calc(100%-32px)] lg:basis-[calc(50%-16px)]"
             : "basis-[calc(100%-32px)]"
         }
+        carouselLabel={t(ui.carouselLabel, locale)}
         delay={CAROUSEL_DELAY_MS.projects}
         label={t(data.heading, locale)}
         nextLabel={t(ui.carouselNext, locale)}
         prevLabel={t(ui.carouselPrevious, locale)}
+        slideLabel={t(ui.slideLabel, locale)}
       >
         {data.items.map((project) => (
           <Card

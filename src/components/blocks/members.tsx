@@ -93,10 +93,12 @@ export function MembersBlock({
         </div>
       ) : (
         <AutoCarousel
+          carouselLabel={t(ui.carouselLabel, locale)}
           delay={CAROUSEL_DELAY_MS.members}
           label={t(members.heading, locale)}
           nextLabel={t(ui.carouselNext, locale)}
           prevLabel={t(ui.carouselPrevious, locale)}
+          slideLabel={t(ui.slideLabel, locale)}
         >
           {members.rows.map((member) => (
             <MemberCard

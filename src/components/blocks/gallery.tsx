@@ -98,9 +98,11 @@ export function GalleryBlock({
       ) : (
         <AutoCarousel
           basis="basis-[calc(100%-32px)] md:basis-[calc(50%-16px)] xl:basis-[calc(40%-12.8px)]"
+          carouselLabel={t(ui.carouselLabel, locale)}
           label={t(home.training.heading, locale)}
           nextLabel={t(ui.carouselNext, locale)}
           prevLabel={t(ui.carouselPrevious, locale)}
+          slideLabel={t(ui.slideLabel, locale)}
         >
           {items.map((item) => (
             <Poster

@@ -23,6 +23,10 @@
     "en": "Main navigation",
     "id": "Navigasi utama"
   },
+  "breadcrumbLabel": {
+    "en": "Breadcrumb",
+    "id": "Jejak halaman"
+  },
   "languageLabel": {
     "en": "Choose language",
     "id": "Pilih bahasa"
@@ -46,6 +50,14 @@
   "posterClose": {
     "en": "Close",
     "id": "Tutup"
+  },
+  "carouselLabel": {
+    "en": "carousel",
+    "id": "karusel"
+  },
+  "slideLabel": {
+    "en": "slide",
+    "id": "slide"
   },
   "carouselPrevious": {
     "en": "Previous",

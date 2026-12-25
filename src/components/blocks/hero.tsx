@@ -86,10 +86,17 @@ export function HeroBlock({
 
   return (
     <section className="first:-mt-16" id={anchor}>
-      <Carousel opts={{ loop: true }}>
+      <Carousel
+        carouselLabel={t(ui.carouselLabel, locale)}
+        opts={{ loop: true }}
+      >
         <CarouselContent className="ml-0">
           {slides.map((hero) => (
-            <CarouselItem className="pl-0" key={hero.title.en}>
+            <CarouselItem
+              className="pl-0"
+              key={hero.title.en}
+              slideLabel={t(ui.slideLabel, locale)}
+            >
               <Slide hero={hero} locale={locale} />
             </CarouselItem>
           ))}

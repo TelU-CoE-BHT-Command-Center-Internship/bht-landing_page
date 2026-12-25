@@ -8,7 +8,7 @@ import {
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
 import type { Locale } from "@/i18n/locales";
-import { home, hrefs, members, t } from "@/lib/content";
+import { home, hrefs, members, t, ui } from "@/lib/content";
 import { titleCase } from "@/lib/text";
 
 export function MemberBreadcrumb({
@@ -20,7 +20,7 @@ export function MemberBreadcrumb({
 }) {
   // On the members page itself the list ends at "Members"; on a profile page it ends at the person's name.
   return (
-    <Breadcrumb>
+    <Breadcrumb label={t(ui.breadcrumbLabel, locale)}>
       <BreadcrumbList>
         <BreadcrumbItem>
           <BreadcrumbLink

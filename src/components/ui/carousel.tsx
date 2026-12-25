@@ -46,10 +46,11 @@ function Carousel({
   opts,
   setApi,
   plugins,
+  carouselLabel,
   className,
   children,
   ...props
-}: React.ComponentProps<"div"> & CarouselProps) {
+}: React.ComponentProps<"div"> & CarouselProps & { carouselLabel: string }) {
   const [carouselRef, api] = useEmblaCarousel(
     {
       ...opts,
@@ -122,7 +123,7 @@ function Carousel({
         onKeyDownCapture={handleKeyDown}
         className={cn("relative", className)}
         role="region"
-        aria-roledescription="carousel"
+        aria-roledescription={carouselLabel}
         data-slot="carousel"
         {...props}
       >
@@ -157,14 +158,18 @@ function CarouselContent({
   );
 }
 
-function CarouselItem({ className, ...props }: React.ComponentProps<"div">) {
+function CarouselItem({
+  className,
+  slideLabel,
+  ...props
+}: React.ComponentProps<"div"> & { slideLabel: string }) {
   const { orientation } = useCarousel();
 
   return (
     // biome-ignore lint/a11y/useSemanticElements: a slide is not a form group
     <div
       role="group"
-      aria-roledescription="slide"
+      aria-roledescription={slideLabel}
       data-slot="carousel-item"
       className={cn(
         "min-w-0 shrink-0 grow-0 basis-full",

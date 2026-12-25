@@ -22,6 +22,9 @@
     "mainNavigation": {
       "$ref": "common.schema.json#/$defs/text"
     },
+    "breadcrumbLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
     "languageLabel": {
       "$ref": "common.schema.json#/$defs/text"
     },
@@ -38,6 +41,12 @@
       "$ref": "common.schema.json#/$defs/text"
     },
     "posterClose": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "carouselLabel": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "slideLabel": {
       "$ref": "common.schema.json#/$defs/text"
     },
     "carouselPrevious": {
@@ -132,12 +141,15 @@
     "openMenu",
     "closeMenu",
     "mainNavigation",
+    "breadcrumbLabel",
     "languageLabel",
     "nexusLabel",
     "telkomUniversity",
     "rights",
     "posterOpen",
     "posterClose",
+    "carouselLabel",
+    "slideLabel",
     "carouselPrevious",
     "carouselNext",
     "directions",
