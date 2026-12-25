@@ -1,6 +1,11 @@
 name: Check
 
 on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  # The BHT-Nexus content editor starts this file by name.
   workflow_dispatch:
 
 permissions:
@@ -22,3 +27,6 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run build
+      # Only on main: a new advisory must not block a pull request that changes text.
+      - run: npm run audit:deps
+        if: github.event_name == 'push'
